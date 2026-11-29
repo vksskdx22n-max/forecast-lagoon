@@ -302,10 +302,12 @@ function giroAtteso(data){   // ultimo aggiornamento del vento che a quest'ora d
   const gg=new Date(t);gg.setHours(0,0,0,0);if(h<8&&dataDi(data)>gg)continue;   // il giro delle 05:30 aggiorna solo il giorno stesso
   if(t<=lim&&(!best||t>best))best=t}
  return best}
+function oreMarea(n){   // v4.00: nel fine settimana il Centro Maree emette meno bollettini: soglia piu' lunga da sabato a lunedi' alle 12
+ const S=D.vecchia_dopo_ore||{},g=n.getDay(),fine=g===6||g===0||(g===1&&n.getHours()<12);return fine&&S.marea_weekend||S.marea}
 function orari(sel){   // orari del vento (previsione) e della marea (bollettino CPSM usato nel grafico) per la fascia scelta
  const V=D.zone.map(ultima).filter(Boolean),W=V.map(v=>quandoTxt(v.generato)).filter(Boolean).sort((a,b)=>a.t-b.t),w=W[0]||null;   // la piu' vecchia fra le zone
  const E=D.zone.map(z=>{const x=m24(sel.data,z.id);return x&&x.emessa}).filter(Boolean),M=E.length?quandoTxt(E[0]):quandoTxt((V[0]||{}).marea_emessa);
- const att=giroAtteso(sel.data),ore=(D.vecchia_dopo_ore||{}).marea,aperta=sel.fine>new Date();
+ const att=giroAtteso(sel.data),ore=oreMarea(new Date()),aperta=sel.fine>new Date();
  return {vento:w&&w.txt,marea:M&&M.txt,ventoVecchio:!!(aperta&&w&&att&&w.t<att-15*6e4),mareaVecchia:!!(aperta&&M&&ore&&(new Date()-M.t)>ore*36e5)}}
 function scala24(zz,min,max){const v=zz.flatMap(z=>z.curva.concat(max&&z.astro?z.astro:[]).filter(p=>p[0]>=z.a&&p[0]<=z.a+1440).map(p=>p[1]));return [Math.min(...v,min??1e9),Math.max(...v,max??-1e9)]}
 function mis24(zona,data){   // v3.74: livello misurato valido per "adesso" (oggi, non più vecchio di 30 minuti)
