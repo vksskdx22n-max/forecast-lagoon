@@ -200,6 +200,10 @@ jobs:
         if: steps.guard.outputs.salta != 'true'
         run: python3 strumenti/prova_verifiche.py      # se fallisce, il sito in linea resta quello di prima
 
+      - name: Prova del verdetto (stessi valori dell'app)
+        if: steps.guard.outputs.salta != 'true'
+        run: python3 strumenti/prova_verdetto.py       # se fallisce, il sito in linea resta quello di prima
+
       - name: Pagine per GitHub Pages
         if: steps.guard.outputs.salta != 'true'
         run: python3 build_site.py
