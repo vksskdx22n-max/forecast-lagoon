@@ -36,7 +36,7 @@ Marea (v1.30): la previsione CPSM (con vento e pressione) si usa sempre quando c
         Se nella finestra il livello varia meno di SOGLIA_FERMA (2 cm/h) il verdetto dice "marea quasi ferma" (morto d'acqua).
 Semaforo (v1.35, scelta di Ennio 20/11/2026): vento medio dell'ora arrotondato all'intero (come lo mostra la pagina), verde fino a 6 nodi,
   giallo da 7 a 12, rosso da 13. (v1.28-1.34: valore non arrotondato, verde < 6, giallo 6-12, rosso da 12.) Le raffiche non cambiano
-          il colore; avviso nel verdetto se una zona supera RAFF_AVVISO (20 nodi).
+          il colore (dalla v1.63 il testo del verdetto non riporta piu' le raffiche dei singoli punti).
 Correnti: stima del modello di Laguna Viva, v = c*f - s*f'/omega (stesse formule del doppio clic di LV 7.25+),
           valore riportato = massimo lungo il canale, in m/s.
 """
@@ -46,7 +46,7 @@ try:
 except ImportError:
     FV = None
 
-VERSIONE = "1.60"   # v1.60: salvata per le ore gia' iniziate la previsione emessa prima di quell'ora ("prima"); v1.59: riflessioni solo con dati ("Da sapere"), niente frase sul mare formato; "Forecast Lagoon" al posto di "Stima"; v1.58: segnalate le fonti essenziali mancanti (onda al largo, bollettino marea); v1.57: correnti nei canali come fasce colorate, dentro lo schermo del telefono; v1.56: salvata la pressione prevista ora per ora (per l'app e la verifica); v1.55: nella tabella dell'onda una sola altezza in cm (quella corretta), senza spiegazioni; v1.54: la forbice delle ore incerte comprende sempre la stima; v1.53: testo delle ore incerte corretto (la stima segue ICON-D2, il piu' alto dei due); v1.52: fasce 05-12, 12-18, 18-24; aggiornamento della fascia in corso (file _agg, esclusi dalla verifica); --solo-marea; storico bollettini CPSM; colmo dell'astronomica al centro del tratto piatto; v1.51: regola di prudenza con la correzione di ECMWF della fascia; v1.50: tre fasce (05-12, 13-18, 19-24), Open-Meteo una volta per giro, PDF sintetico; v1.49: } mancante nel blocco nebbia
+VERSIONE = "1.63"   # v1.63: tolte dal testo del verdetto le raffiche per punto di calcolo (avviso e "Per zona"); v1.62: raffica del verdetto = valore dell'app (massimo della media delle zone, senza nome di zona); controllo strumenti/prova_verdetto.py; v1.61: pagina Previsione con verdetto in 4 righe, spiegazioni richiudibili ("Come è calcolato"), marea con i soli estremi utili alla fascia, riga unica se asciutto, legenda del vento corretta; v1.60: salvata per le ore gia' iniziate la previsione emessa prima di quell'ora ("prima"); v1.59: riflessioni solo con dati ("Da sapere"), niente frase sul mare formato; "Forecast Lagoon" al posto di "Stima"; v1.58: segnalate le fonti essenziali mancanti (onda al largo, bollettino marea); v1.57: correnti nei canali come fasce colorate, dentro lo schermo del telefono; v1.56: salvata la pressione prevista ora per ora (per l'app e la verifica); v1.55: nella tabella dell'onda una sola altezza in cm (quella corretta), senza spiegazioni; v1.54: la forbice delle ore incerte comprende sempre la stima; v1.53: testo delle ore incerte corretto (la stima segue ICON-D2, il piu' alto dei due); v1.52: fasce 05-12, 12-18, 18-24; aggiornamento della fascia in corso (file _agg, esclusi dalla verifica); --solo-marea; storico bollettini CPSM; colmo dell'astronomica al centro del tratto piatto; v1.51: regola di prudenza con la correzione di ECMWF della fascia; v1.50: tre fasce (05-12, 13-18, 19-24), Open-Meteo una volta per giro, PDF sintetico; v1.49: } mancante nel blocco nebbia
 # v1.50: fasce della giornata (scelta di Ennio 23/11/2026). La fascia della sera finisce a mezzanotte: "24:00" = 23:59 interno.
 FINE_GIORNO = dt.time(23, 59)
 PERIODI = [("mattino", 5, 12), ("pomeriggio", 13, 18), ("sera", 19, 23)]
@@ -1419,14 +1419,8 @@ def calcola(giorno, da, a, OM, M, MA, C, CP=([], None), MAR=None, ARIA=None, ENS
     striscia = {"zone": ZONE_VENTO, "ore": s_ore, "riparo": [z for z in RIPARO_BORA if any(r["riparo"] for r in vento[z])], "alba": alba[-5:] if alba else None, "tramonto": tram[-5:] if tram else None,
                 "fonte_marea": fonte_liv, "canale": bocca["canale"] if bocca else None}
     titolo = f"{GIORNI[giorno.weekday()]} {giorno.strftime('%d/%m/%Y')}"
-    per_zona = "; ".join(f"{z} {num(min(r['stima'] for r in vento[z]))}–{num(max(r['stima'] for r in vento[z]))} nodi, "
-                         f"raffiche fino a {num(max_ok(r['raff'] for r in vento[z]))}" for z in ZONE_VENTO)
     verd = [f"Vento da {dir_verd}. Media delle {len(ZONE_VENTO)} zone di pesca: {num(min(stime))}–{num(max(stime))} nodi, "
-            f"raffiche medie fino a {num(max_ok(raffiche))}. Per zona: {per_zona}."]
-    forti = [(z, r) for z in ZONE_VENTO for r in vento[z] if r["raff"] is not None and r["raff"] >= RAFF_AVVISO]   # v1.28
-    if forti:
-        z_f, r_f = max(forti, key=lambda x: x[1]["raff"])
-        verd.append(f"Attenzione: raffiche fino a {num(r_f['raff'])} nodi ({z_f}, {r_f['ora']}); non cambiano il colore, che segue il vento medio.")
+            f"raffiche medie fino a {num(max_ok(raffiche))}."]
     if ore_rip:                                             # v1.26
         verd.append(f"ICON-D2 non copre le ore {', '.join(f'{x:02d}' for x in sorted(ore_rip))}: lì Forecast Lagoon è ICON-2i senza correzione misurata, meno affidabile.")
     if ferma:                                         # v1.29
@@ -1484,6 +1478,46 @@ def calcola(giorno, da, a, OM, M, MA, C, CP=([], None), MAR=None, ARIA=None, ENS
     }
 
 
+# ------------------------------------------------------------------ v1.61: valori del verdetto in 4 righe
+def sintesi_pagina(D):
+    """v1.61: calcola dai dati della previsione i valori mostrati nel verdetto, nella marea e nella pioggia della pagina."""
+    ore = D["striscia"]["ore"]
+    stime = [o["stima"] for o in ore if o.get("stima") is not None]
+    inc = [o for o in ore if o.get("incerta") and o.get("forbice")]
+    raff = [(o["raff"], f"{o['ora']}:00") for o in ore if o.get("raff") is not None]   # v1.62: media delle zone, come l'app
+    mv = re.search(r"Vento da ([^.]+)\.", D["verdetto"].get("testo") or "")
+    M = D["marea"]
+    giorno = re.search(r"(\d\d)/(\d\d)/(\d{4})", D["titolo"])
+    base = dt.date(int(giorno[3]), int(giorno[2]), int(giorno[1]))
+    def minuti(e):
+        if e.get("min_curva") is not None:
+            return e["min_curva"]
+        g, m, hh, mm = map(int, re.match(r"(\d\d)/(\d\d) (\d\d):(\d\d)", e["ora"]).groups())
+        anno = base.year + (1 if (m, base.month) == (1, 12) else -1 if (m, base.month) == (12, 1) else 0)
+        return (dt.date(anno, m, g) - base).days * 1440 + hh * 60 + mm
+    est = sorted(M.get("cpsm") or M.get("estremali") or [], key=minuti)
+    da, a = M["fascia"]
+    dentro = [e for e in est if da <= minuti(e) <= a]
+    prima = [e for e in est if minuti(e) < da][-1:]
+    dopo = [e for e in est if minuti(e) > a][:1]
+    po = (D.get("meteo") or {}).get("pioggia_ore") or []
+    prob = [r[c] for r in po for c in ("prob_D2", "prob_EC") if r.get(c) is not None]
+    mm = [r[c] for r in po for c in ("mm_D2", "mm_2i", "mm_EC") if r.get(c) is not None]
+    def breve(e):
+        return {"tipo": e["tipo"], "ora": e["ora"], "cm": e["cm"], "dentro": e in dentro}
+    return {
+        "soglie": {"verde": VERDE_FINO_A, "rosso": ROSSO_DA},
+        "vento": {"min": min(stime, default=None), "max": max(stime, default=None), "direzione": mv[1] if mv else None,
+                  "incerta": ([min(o["forbice"][0] for o in inc), max(o["forbice"][1] for o in inc)] if inc else None),
+                  "ripiego": D.get("ore_ripiego") or []},
+        "raffica": dict(zip(("kn", "ora"), max(raff, key=lambda x: x[0]))) if raff else None,
+        "marea": {"verdetto": [breve(e) for e in (dentro or dopo)], "elenco": [breve(e) for e in prima + dentro + dopo],
+                  "ferma": bool(M.get("ferma")), "vecchia_h": M.get("cpsm_eta_h") if M.get("cpsm_vecchia") else None,
+                  "fonte": "CPSM" if M.get("cpsm") else "astronomica"},
+        "asciutto": bool(prob and mm) and max(prob) < 20 and max(mm) < 0.2,
+    }
+
+
 # ------------------------------------------------------------------ pagina
 HTML = r"""<!doctype html><html lang="it"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -1502,6 +1536,11 @@ HTML = r"""<!doctype html><html lang="it"><head><meta charset="utf-8">
 .verd{display:flex;gap:16px;align-items:center}.dot{flex:0 0 76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
 .dot.verde{background:var(--verde)}.dot.giallo{background:var(--giallo)}.dot.rosso{background:var(--rosso)}
 .nota{color:var(--mu);font-size:13px;margin-top:10px}
+.vr{display:grid;grid-template-columns:66px 1fr;gap:10px;align-items:center;padding:11px 0;border-top:1px solid #e5eaf0}.vr:first-of-type{border-top:0;padding-top:0}
+.vr>i{font-style:normal;color:var(--mu);font-size:12px}.vr b{font-size:19px;font-variant-numeric:tabular-nums}.vr small{display:block;color:var(--mu);font-size:13px}
+.vr .avv{display:block;color:#a16207;font-size:13.5px;font-weight:600}.vcol{display:flex;flex-wrap:wrap;gap:6px}
+.vcol span{padding:5px 12px;border-radius:10px;font-weight:800;color:#fff;font-size:15px;text-transform:uppercase}.vcol .verde{background:var(--verde)}.vcol .giallo{background:var(--giallo)}.vcol .rosso{background:var(--rosso)}
+details.come{margin-top:10px;border-top:1px solid #e5eaf0;padding-top:8px}details.come summary{cursor:pointer;color:var(--ac);font-size:13px;font-weight:600;padding:4px 0}
 .leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mu);margin:2px 0 8px}.leg i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:4px}
 .tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-bottom:8px}.tab{flex:1;padding:8px;border:1px solid var(--bd);border-radius:8px;text-align:center;color:var(--mu);font-weight:600;cursor:pointer;background:#fff}
 .tab.on{background:#2c5aa0;color:#fff;border-color:#2c5aa0}
@@ -1537,10 +1576,21 @@ const parte=location.hash.replace('#','');if(parte==='p1'||parte==='p2'){documen
 if(location.hash.includes('stampa'))document.body.classList.add('stampa');
 document.title='Previsione '+D.titolo;
 add(h('div',{cls:'hero parte1'},h('div',{cls:'k'},'Previsione meteo-marina · v'+D.versione),h('h1',{},D.titolo+' · '+D.finestra),h('div',{cls:'z'},D.zone)));
-const V=D.verdetto;
-add(h('div',{cls:'card parte1'},h('h2',{},'Verdetto'),h('div',{cls:'verd'},h('div',{cls:'dot '+V.colore},V.colore),h('div',{},V.testo)),
-  (V.andamento||[]).length>1?h('div',{style:'display:flex;gap:6px;flex-wrap:wrap;margin-top:10px'},...V.andamento.map((t,i)=>h('span',{cls:'pill '+t.colore},(i?'dalle '+t.da:t.da+(t.a!==t.da?'–'+t.a:''))+' · '+t.colore))):null,
-  V.nota?h('div',{cls:'nota'},V.nota+((V.andamento||[]).length>1?' Colore del cerchio: il più frequente nelle ore; a parità quello che viene prima.':'')):null));
+const V=D.verdetto,P=D.sintesi;
+const come=(...c)=>h('details',{cls:'come'},h('summary',{},'Come è calcolato'),...c);
+const tipo=e=>e.tipo==='max'?'▲ alta':'▼ bassa';
+(function(){const W=P.vento,R=P.raffica,T=P.marea;
+ const riga=(t,...c)=>h('div',{cls:'vr'},h('i',{},t),h('div',{},...c));
+ add(h('div',{cls:'card parte1'},h('h2',{},'Verdetto'),
+  riga('Semaforo',h('div',{cls:'vcol'},...(V.andamento||[]).map(t=>h('span',{cls:t.colore},t.colore+' '+(t.a!==t.da?t.da+'–'+t.a:t.da))))),
+  riga('Vento',h('b',{},(W.min===W.max?n(W.min,0):n(W.min,0)+'–'+n(W.max,0))+' nodi'),W.direzione?h('small',{},W.direzione):null,
+    W.incerta?h('span',{cls:'avv'},'⚠ Incerto: tra '+n(W.incerta[0],0)+' e '+n(W.incerta[1],0)+' nodi'):null,
+    W.ripiego.length?h('span',{cls:'avv'},'⚠ Meno affidabile alle '+W.ripiego.join(', ')):null),
+  R?riga('Raffica',h('b',{},'fino a '+n(R.kn,0)+' nodi'),h('small',{},'alle '+R.ora)):null,
+  riga('Marea',...T.verdetto.map(e=>h('div',{},h('b',{},tipo(e)+' '+e.cm+' cm'),h('small',{},(e.dentro?'':'dopo la fascia · ')+e.ora))),
+    T.ferma?h('span',{cls:'avv'},'Marea quasi ferma'):null,
+    T.vecchia_h!=null?h('span',{cls:'avv'},'⚠ Bollettino di '+T.vecchia_h+' h prima: meno affidabile'):null),
+  come(h('div',{cls:'nota'},V.testo),V.nota?h('div',{cls:'nota'},V.nota):null)));})();
 const colP=v=>v==null?['#f1f5f9','#64748b']:v<20?['#e6f1fb','#0c447c']:v<40?['#b5d4f4','#0c447c']:v<60?['#85b7eb','#042c53']:v<80?['#378add','#fff']:['#185fa5','#fff'];
 (function(){const S=D.striscia;if(!S||!S.ore.length)return;
   const mx=Math.max(0.3,...S.ore.map(o=>o.corr||0));const cols=S.ore.length;
@@ -1555,21 +1605,21 @@ const colP=v=>v==null?['#f1f5f9','#64748b']:v<20?['#e6f1fb','#0c447c']:v<40?['#b
   if(PO.length===S.ore.length&&PO.some(r=>r.prob_D2!=null))g.append(lab('Pioggia'),...PO.map(r=>{const c=colP(r.prob_D2);
     return h('div',{style:'text-align:center;line-height:1.1'},h('span',{style:`display:inline-block;padding:2px 7px;border-radius:10px;font-weight:700;background:${c[0]};color:${c[1]}`},r.prob_D2==null?'–':r.prob_D2+'%'),h('div',{style:'font-size:10px;color:var(--mu);margin-top:2px',html:r.mm_D2==null?'':n(r.mm_D2)+'<em> mm</em>'}));}));
   add(h('div',{cls:'card parte1'},h('h2',{},'🕐 '+D.finestra+' in breve · media delle zone'),g,
-    h('div',{cls:'nota'},'Vento: MEDIA delle zone di pesca ('+S.zone.join(', ')+'), nodi; colore = semaforo sul vento medio (le raffiche non contano). '+(S.riparo.length?S.riparo.join(', ')+': '+D.testo_riparo+'. ':'')+'Marea: ↑ crescente, ↓ calante, ≈ quasi ferma; cm/h ('+S.fonte_marea+'). '+(((D.meteo||{}).pioggia_ore||[]).some(r=>r.prob_D2!=null)?'Pioggia: probabilità ICON-D2 e mm nell’ora precedente. ':'')
-      +(S.canale?'Corrente: '+S.canale+', m/s, azzurro entra, viola esce (stima del modello). ':'')+(S.alba?'Alba '+S.alba:'')+(S.tramonto?' · tramonto '+S.tramonto:'')+'.')));})();
+    come(h('div',{cls:'nota'},'Vento: MEDIA delle zone di pesca ('+S.zone.join(', ')+'), nodi; colore = semaforo sul vento medio (le raffiche non contano). '+(S.riparo.length?S.riparo.join(', ')+': '+D.testo_riparo+'. ':'')+'Marea: ↑ crescente, ↓ calante, ≈ quasi ferma; cm/h ('+S.fonte_marea+'). '+(((D.meteo||{}).pioggia_ore||[]).some(r=>r.prob_D2!=null)?'Pioggia: probabilità ICON-D2 e mm nell’ora precedente. ':'')
+      +(S.canale?'Corrente: '+S.canale+', m/s, azzurro entra, viola esce (stima del modello). ':'')+(S.alba?'Alba '+S.alba:'')+(S.tramonto?' · tramonto '+S.tramonto:'')+'.'))));})();
 const GV=[['stima','#dc2626',2.6,''],['d2','#f59e0b',1.6,''],['i2','#0d9488',1.6,''],['ec','#7c3aed',1.6,''],['raff','#64748b',1.2,'4 3']];
 function graficoVento(rr){const W=520,H=200,L=26,R=10,T=10,B=22,N=rr.length;if(!N)return null;
  const ymax=Math.max(15,Math.ceil(Math.max(...rr.flatMap(r=>GV.map(g=>r[g[0]]||0)))/5)*5);
  const X=i=>L+(N>1?i/(N-1):.5)*(W-L-R),Y=v=>T+(ymax-v)/ymax*(H-T-B);
  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="font:10px sans-serif;fill:#64748b">`;
- [[0,6,'#dcfce7'],[6,12,'#fef3c7'],[12,ymax,'#fee2e2']].forEach(([a,b,c])=>s+=`<rect x="${L}" y="${Y(b)}" width="${W-L-R}" height="${Y(a)-Y(b)}" fill="${c}" opacity=".7"/>`);
+ [[0,P.soglie.verde+.5,'#dcfce7'],[P.soglie.verde+.5,P.soglie.rosso-.5,'#fef3c7'],[P.soglie.rosso-.5,ymax,'#fee2e2']].forEach(([a,b,c])=>s+=`<rect x="${L}" y="${Y(b)}" width="${W-L-R}" height="${Y(a)-Y(b)}" fill="${c}" opacity=".7"/>`);
  for(let y=0;y<=ymax;y+=5)s+=`<line x1="${L}" x2="${W-R}" y1="${Y(y)}" y2="${Y(y)}" stroke="#e2e8f0"/><text x="4" y="${Y(y)+3}">${y}</text>`;
  rr.forEach((r,i)=>s+=`<text x="${X(i)-6}" y="${H-6}">${r.ora.slice(0,2)}</text>`);
  GV.forEach(([k,c,w,da])=>{const p=rr.map((r,i)=>r[k]==null?null:X(i)+','+Y(r[k])).filter(Boolean);
   s+=`<polyline fill="none" stroke="${c}" stroke-width="${w}" ${da?'stroke-dasharray="'+da+'"':''} points="${p.join(' ')}"/>`;
   if(k==='stima')rr.forEach((r,i)=>s+=`<circle cx="${X(i)}" cy="${Y(r.stima)}" r="3.5" fill="${c}"/>`);});
  return h('div',{html:s+'</svg>'});}
-const LEGV='<span><i style="background:#dc2626;height:4px"></i><b>Forecast Lagoon</b></span><span><i style="background:#f59e0b"></i>ICON-D2</span><span><i style="background:#0d9488"></i>ICON-2i</span><span><i style="background:#7c3aed"></i>ECMWF</span><span><i style="background:repeating-linear-gradient(90deg,#64748b 0 4px,transparent 4px 7px)"></i>raffiche (corrette)</span><span>sfondo: verde sotto 6, giallo 6–12, rosso da 12 nodi</span>';
+const LEGV='<span><i style="background:#dc2626;height:4px"></i><b>Forecast Lagoon</b></span><span><i style="background:#f59e0b"></i>ICON-D2</span><span><i style="background:#0d9488"></i>ICON-2i</span><span><i style="background:#7c3aed"></i>ECMWF</span><span><i style="background:repeating-linear-gradient(90deg,#64748b 0 4px,transparent 4px 7px)"></i>raffiche (corrette)</span><span>sfondo: verde fino a '+P.soglie.verde+', giallo '+(P.soglie.verde+1)+'–'+(P.soglie.rosso-1)+', rosso da '+P.soglie.rosso+' nodi</span>';
 const cv=h('div',{cls:'card parte1'},h('h2',{},'💨 Vento'));const tabs=h('div',{cls:'tabs'});cv.append(tabs);
 D.zone_vento.forEach((z,i)=>{const b=h('div',{cls:'tab'+(i?'':' on')},z);tabs.append(b);
   const t=h('table',{},h('tr',{},...['Ora','Dir.','Forecast<br>Lagoon','D2','2i','Raff.','EC'].map(x=>h('th',{html:x}))));
@@ -1578,26 +1628,23 @@ D.zone_vento.forEach((z,i)=>{const b=h('div',{cls:'tab'+(i?'':' on')},z);tabs.ap
   if(D.vento[z].some(r=>r.riparo))box.append(h('div',{cls:'nota'},'* Bora, '+D.testo_riparo+'.'));
   if(D.vento[z].some(r=>r.ripiego))box.append(h('div',{cls:'nota'},'† ICON-D2 non disponibile: Forecast Lagoon = '+D.vento[z].find(r=>r.ripiego).ripiego+' senza correzione misurata, raffiche dello stesso modello (meno affidabile).'));cv.append(box);
   b.onclick=()=>{[...tabs.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');cv.querySelectorAll('.zbox').forEach((x,j)=>x.style.display=j===i?'':'none');};});
-cv.append(h('div',{cls:'nota'},D.vento_nota));
+cv.append(come(h('div',{cls:'nota'},D.vento_nota)));
 if(false&&D.onda_laguna&&D.onda_laguna.ore.length){const OL=D.onda_laguna;   // v1.46: nascosta (stima circa 3 volte la misura di Fusina, 22/11/2026)
 
  const to=h('table',{style:'font-size:13px'},h('tr',{},h('th',{},'Ora'),...OL.punti.map(p=>h('th',{},p))));
  OL.ore.forEach(o=>to.append(h('tr',{},h('td',{},o.ora),...OL.punti.map(p=>{const v=o.v[p];return h('td',{style:'white-space:nowrap',html:v?'<b>'+n(v[0],2)+'</b>–'+n(v[1],2):'–'});}))));
  cv.append(h('h3',{style:'margin:18px 0 6px;font-size:14px'},'🌊 Onda stimata in laguna (calcolo)'),to,h('div',{cls:'nota'},OL.nota));}
 add(cv);
-const M=D.marea,cm=h('div',{cls:'card parte1'},h('h2',{},'🌊 Marea · Punta Salute'));
+const M=D.marea,cm=h('div',{cls:'card parte1'},h('h2',{},'🌊 Marea · Punta Salute')),CM=[];
 if(M.cpsm&&M.cpsm.length){
-  cm.append(h('div',{cls:'nota',style:'margin:0 0 8px'},'Previsione CPSM (con vento e pressione)'+(M.cpsm_emessa?', emessa '+M.cpsm_emessa:'')+' · tra parentesi l’astronomica'
-    +(M.cpsm_vecchia?' · ATTENZIONE: bollettino di '+M.cpsm_eta_h+' h prima della fine della finestra (oltre 48 h = tendenza, meno affidabile): fasi, curva e velocità seguono il bollettino; astronomica tratteggiata come riferimento':'')));
-  cm.append(h('div',{cls:'chips'},...M.cpsm.map(e=>h('div',{cls:'chip',html:(e.tipo==='max'?'▲ max ':'▼ min ')+'<b>'+e.ora+'</b> · '+e.cm+' cm'
-    +(e.astro_ora?` <span style="color:var(--mu)">(${e.astro_ora} · ${e.astro_cm} cm; ${e.diff_cm>0?'+':''}${e.diff_cm} cm, ${e.diff_min>0?'+':''}${e.diff_min} min)</span>`:'')}))));
-} else {
-  cm.append(h('div',{cls:'nota',style:'margin:0 0 8px'},'Previsione CPSM non disponibile: marea astronomica'));
-  cm.append(h('div',{cls:'chips'},...M.estremali.map(e=>h('div',{cls:'chip',html:(e.tipo==='max'?'▲ max ':'▼ min ')+'<b>'+e.ora+'</b> · '+e.cm+' cm'}))));
-}
+  if(M.cpsm_vecchia)cm.append(h('div',{cls:'nota',style:'margin:0 0 8px'},'⚠ Bollettino CPSM di '+M.cpsm_eta_h+' h prima della fine della fascia: meno affidabile.'));
+  CM.push(h('div',{cls:'nota'},'Previsione CPSM (con vento e pressione)'+(M.cpsm_emessa?', emessa '+M.cpsm_emessa:'')+(M.cpsm_vecchia?' · oltre 48 h = tendenza: fasi, curva e velocità seguono il bollettino; astronomica tratteggiata come riferimento':'')+'.'));
+  CM.push(h('div',{cls:'nota'},'Tutti gli estremi (tra parentesi l’astronomica): '+M.cpsm.map(e=>(e.tipo==='max'?'▲ ':'▼ ')+e.ora+' '+e.cm+' cm'+(e.astro_ora?' ('+e.astro_ora+' · '+e.astro_cm+' cm)':'')).join('; ')+'.'));
+} else cm.append(h('div',{cls:'nota',style:'margin:0 0 8px'},'Previsione CPSM non disponibile: marea astronomica'));
+cm.append(h('div',{cls:'chips'},...P.marea.elenco.map(e=>h('div',{cls:'chip',style:e.dentro?'border-color:#2c5aa0;border-width:2px':'',html:tipo(e)+' <b>'+e.ora+'</b> · '+e.cm+' cm'}))));
 const W=520,H=190,L=28,R=10,T=16,B=26,xs=M.curva.map(p=>p[0]),ys=M.curva.map(p=>p[1]).concat((M.curva_cpsm||[]).map(p=>p[1])).concat((M.cpsm||[]).filter(e=>e.min_curva>=Math.min(...xs)&&e.min_curva<=Math.max(...xs)).map(e=>e.cm));const x0=Math.min(...xs),x1=Math.max(...xs),ymin=Math.floor(Math.min(...ys)/20)*20,ymax=Math.ceil(Math.max(...ys)/20)*20;
 const X=v=>L+(v-x0)/(x1-x0)*(W-L-R),Y=v=>T+(ymax-v)/(ymax-ymin||1)*(H-T-B);
-let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="margin-top:12px;font:10px sans-serif;fill:#64748b"><text x="${L}" y="10">cm · ${(M.curva_cpsm||[]).length?'blu: corretta CPSM · grigia: astronomica':'curva astronomica'} · ● estremali CPSM · fascia: ore di pesca</text>`;
+let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="margin-top:12px;font:10px sans-serif;fill:#64748b"><text x="${L}" y="10">cm · ${(M.curva_cpsm||[]).length?'blu: corretta CPSM · grigia: astronomica':'curva astronomica'} · ● estremali CPSM · azzurro: fascia</text>`;
 s+=`<rect x="${X(M.fascia[0])}" y="${T}" width="${X(M.fascia[1])-X(M.fascia[0])}" height="${H-T-B}" fill="#dbe7f6" opacity=".6"/>`;
 for(let y=ymin;y<=ymax;y+=20)s+=`<line x1="${L}" x2="${W-R}" y1="${Y(y)}" y2="${Y(y)}" stroke="#e2e8f0"/><text x="2" y="${Y(y)+3}">${y}</text>`;
 for(let m=x0;m<=x1;m+=60)s+=`<text x="${X(m)-6}" y="${H-8}">${String(m/60).padStart(2,'0')}</text>`;
@@ -1608,9 +1655,9 @@ if((M.curva_cpsm||[]).length){
 (M.cpsm||[]).filter(e=>e.min_curva>=x0&&e.min_curva<=x1).forEach(e=>{s+=`<circle cx="${X(e.min_curva)}" cy="${Y(Math.max(ymin,Math.min(ymax,e.cm)))}" r="4.5" fill="#dc2626"/><text x="${X(e.min_curva)+6}" y="${Y(Math.max(ymin,Math.min(ymax,e.cm)))-6}" style="fill:#dc2626">CPSM ${e.cm}</text>`;});
 s+='</svg>';
 cm.append(h('div',{html:s}));
-cm.append(h('div',{cls:'nota'},'Sequenza astronomica:'),h('ul',{cls:'seq',style:'margin-top:4px'},...M.sequenza.map(q=>h('li',{},`${q.da} → ${q.a}: ${q.fase}`))));
-cm.append(h('div',{cls:'nota'},'Velocità del livello ('+(M.fonte_livello||'astronomica')+'): '+M.velocita.map(v=>v.ora+' '+(v.cm_h>0?'+':'')+n(v.cm_h)).join(' · ')+' cm/h'));
-add(cm);
+CM.push(h('div',{cls:'nota'},'Sequenza astronomica:'),h('ul',{cls:'seq',style:'margin-top:4px'},...M.sequenza.map(q=>h('li',{},`${q.da} → ${q.a}: ${q.fase}`))));
+CM.push(h('div',{cls:'nota'},'Velocità del livello ('+(M.fonte_livello||'astronomica')+'): '+M.velocita.map(v=>v.ora+' '+(v.cm_h>0?'+':'')+n(v.cm_h)).join(' · ')+' cm/h'));
+cm.append(come(...CM));add(cm);
 const Cr=D.correnti,cc=h('div',{cls:'card parte1'},h('h2',{},'🔄 Correnti nei canali (modello)'));
 // v1.57: una fascia per canale, tutta dentro lo schermo; colore piu' intenso = corrente piu' forte (stessa scala ogni giorno)
 const gc=cls=>h('div',{cls:cls,style:'grid-template-columns:repeat('+Cr.ore.length+',minmax(0,1fr))'});
@@ -1619,13 +1666,14 @@ Cr.righe.forEach(r=>{const mx=Math.max(...r.valori.map(v=>v.ms)),g=gc('corr');
   r.valori.forEach(v=>{const a=Math.min(1,v.ms/0.8);g.append(h('div',{style:'background:rgba(30,90,160,'+(0.07+0.86*a).toFixed(2)+');color:'+(a>0.5?'#fff':'#0f172a'),
     html:(Cr.solo_verso?'':'<i>'+(v.verso==='entra'?'▲':'▼')+'</i>')+(v.ms===mx?'<b>'+n(v.ms,2)+'</b>':'<span>'+n(v.ms,2)+'</span>')}));});
   cc.append(h('div',{cls:'corr-n'},r.canale),g);});
-cc.append(h('div',{cls:'nota'},'Colore più intenso = corrente più forte.'),h('div',{cls:'nota'},Cr.nota));add(cc);
+cc.append(h('div',{cls:'nota'},'Colore più intenso = corrente più forte. Stima del modello, non misura.'),come(h('div',{cls:'nota'},Cr.nota)));add(cc);
 const Me=D.meteo,cmt=h('div',{cls:'card parte2'},h('h2',{},'📈 Pressione, cielo, temperatura'));
 const tiles=[[`${Me.pressione[0]} → ${Me.pressione[1]}`,`hPa, ${Me.pressione[2]}`],[(Me.nuvolosita==null?'–':Me.nuvolosita)+'%','nuvolosità media '+(Me.fonte_meteo||'ICON-D2')],[Me.pioggia+' mm'+(Me.pioggia_prob!=null?' · '+Me.pioggia_prob+'%':''),'pioggia max oraria'+(Me.pioggia_prob!=null?' · probabilità max ICON-D2':'')],[`${Me.aria[0]}–${Me.aria[1]} °C`,Me.aria_punto?'aria, '+(Me.fonte_meteo||'ICON-D2')+' entroterra ('+Me.aria_punto+')'+(Me.aria_acqua?' · sull’acqua (modello): '+Me.aria_acqua[0]+'–'+Me.aria_acqua[1]+' °C':''):'aria (ICON-D2)'],
   ...((Me.aria_misure||[]).length?[[Me.aria_misure.map(x=>x.valore+' °C').join(' · '),'aria misurata CPSM: '+Me.aria_misure.map(x=>x.stazione+' '+x.ora).join(' · ')]]:[])];
 if(Me.acqua)tiles.push([Me.acqua[0]+' °C','acqua in laguna, misura CPSM del '+Me.acqua[1]+(Me.acqua_tendenza?' · '+Me.acqua_tendenza:'')]);if(Me.alba)tiles.push([Me.alba,'alba (Open-Meteo)']);if(Me.tramonto)tiles.push([Me.tramonto,'tramonto (Open-Meteo)']);tiles.push([Me.luna[0]+'%','luna '+Me.luna[1]+' (calcolo)']);
 cmt.append(h('div',{cls:'grid'},...tiles.map(t=>h('div',{cls:'tile'},h('b',{},t[0]),h('span',{},t[1])))));
-if((Me.pioggia_ore||[]).length){const PO=Me.pioggia_ore,N=PO.length,W=380,H=250,L=46,R=6,T=26,B=74,ec=PO.some(r=>r.prob_EC!=null);
+if(P.asciutto)cmt.append(h('h3',{style:'margin:14px 0 0;font-size:14px'},'✓ Nessuna pioggia prevista'));
+else if((Me.pioggia_ore||[]).length){const PO=Me.pioggia_ore,N=PO.length,W=380,H=250,L=46,R=6,T=26,B=74,ec=PO.some(r=>r.prob_EC!=null);
   const bw=Math.min(56,(W-L-R)/N*0.55),X=i=>L+(i+0.5)*(W-L-R)/N,Y=v=>T+(100-v)/100*(H-T-B);
   let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="font:11px sans-serif;fill:#64748b;margin-top:6px">`;
   [0,50,100].forEach(v=>s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v?'#e2e8f0':'#c3c2b7'}"${v===50?' stroke-dasharray="4 3"':''}/><text x="2" y="${Y(v)+4}">${v}%</text>`);
@@ -1636,7 +1684,7 @@ if((Me.pioggia_ore||[]).length){const PO=Me.pioggia_ore,N=PO.length,W=380,H=250,
     [['D2',r.mm_D2],['2i',r.mm_2i],['EC',r.mm_EC]].forEach(([m,val],j)=>s+=`<text x="${x}" y="${Y(0)+32+j*13}" text-anchor="middle" style="font-size:11px">${val==null?'–':n(val)}</text>`);});
   s+=`<text x="2" y="${Y(0)+32}" style="font-size:11px">mm D2</text><text x="2" y="${Y(0)+45}" style="font-size:11px">mm 2i</text><text x="2" y="${Y(0)+58}" style="font-size:11px">mm EC</text></svg>`;
   cmt.append(h('h3',{style:'margin:14px 0 0;font-size:13px;color:var(--mu)'},'🌧 Pioggia ora per ora'),h('div',{html:s}),
-    h('div',{cls:'nota'},'Barre: probabilità ICON-D2 di più di 0,1 mm'+(ec?'; linea viola: probabilità ECMWF':'')+'. Sotto: mm previsti da ICON-D2, ICON-2i ed ECMWF. Ogni ora si riferisce all’ora precedente (08:00 = dalle 07 alle 08). Probabilità calcolata da Open-Meteo con modelli ensemble; ICON-2i non la fornisce. Dati sul punto '+D.zone_vento[0]+'.'));}
+    come(h('div',{cls:'nota'},'Barre: probabilità ICON-D2 di più di 0,1 mm'+(ec?'; linea viola: probabilità ECMWF':'')+'. Sotto: mm previsti da ICON-D2, ICON-2i ed ECMWF. Ogni ora si riferisce all’ora precedente (08:00 = dalle 07 alle 08). Probabilità calcolata da Open-Meteo con modelli ensemble; ICON-2i non la fornisce. Dati sul punto '+D.zone_vento[0]+'.')));}
 // v1.47: nebbia ora per ora, come nella pagina della zona del sito (solo a parole, niente percentuali)
 if(Me.nebbia&&(Me.nebbia_ore||[]).length){const N=Me.nebbia,O=Me.nebbia_ore,PR=N.prob_max!=null,
   cat=o=>PR?(o.prob==null?0:o.prob>=N.soglia_alta?2:o.prob>=N.soglia_min?1:0):(o.livello||0),
@@ -1646,8 +1694,8 @@ if(Me.nebbia&&(Me.nebbia_ore||[]).length){const N=Me.nebbia,O=Me.nebbia_ore,PR=N
   O.forEach(o=>bar.append(h('div',{style:'flex:1;text-align:center'},h('div',{style:'height:10px;border-radius:4px;background:'+CO[cat(o)]}),h('div',{style:'font-size:11px;color:#64748b;margin-top:3px'},o.ora.slice(0,2)))));
   cmt.append(h('h3',{style:'margin:14px 0 0;font-size:13px;color:var(--mu)'},'🌫 Nebbia ora per ora'),
     h('div',{style:'font-weight:700;margin-top:6px'},'Nebbia '+TX[cmax]+(hh.length?' · ore '+hh[0]+'–'+String(+hh[hh.length-1]+1).padStart(2,'0'):'')),bar,
-    h('div',{cls:'nota',html:'<b style="color:'+CO[2]+'">■</b> probabile · <b style="color:'+CO[1]+'">■</b> poco probabile · <b style="color:#cbd5e1">■</b> non probabile. '+(PR?'Dagli scenari '+(N.fonte_prob||'ICON-D2-EPS')+'. ':'Dal modello deterministico (ensemble non disponibile). ')+'Indicazione dai modelli, non ancora verificata con la visibilità misurata. Non cambia il semaforo.'}));}
-Me.note.forEach(t=>cmt.append(h('div',{cls:'nota'},t)));
+    come(h('div',{cls:'nota',html:'<b style="color:'+CO[2]+'">■</b> probabile · <b style="color:'+CO[1]+'">■</b> poco probabile · <b style="color:#cbd5e1">■</b> non probabile. '+(PR?'Dagli scenari '+(N.fonte_prob||'ICON-D2-EPS')+'. ':'Dal modello deterministico (ensemble non disponibile). ')+'Indicazione dai modelli, non ancora verificata con la visibilità misurata. Non cambia il semaforo.'})));}
+if(Me.note.length)cmt.append(come(...Me.note.map(t=>h('div',{cls:'nota'},t))));
 let MARE=null;
 if(D.mare){const cv=D.mare.righe.some(r=>r.vento!=null);
   const om=r=>Math.round((r.h_corr!=null?r.h_corr:r.h)*100),ob=x=>x>=100?'<b>'+x+' cm</b>':x+' cm';   // v1.55: una sola altezza, quella corretta
@@ -1667,7 +1715,7 @@ function impagina(){const larga=!stampaMode&&window.innerWidth>=1000;app.innerHT
   if(!larga){K.forEach(e=>app.append(e));return;}
   const c1=h('div',{}),c2=h('div',{});app.append(HERO,h('div',{cls:'cols'},c1,c2),FONTI);
   [VERD,STRISCIA,MAREA,VENTO,CORR,MARE,METEO,RIFL].filter(Boolean).forEach(e=>(c1.offsetHeight<=c2.offsetHeight?c1:c2).append(e));}   /* v1.24: riquadri sulla colonna piu' corta */
-impagina();let modo=window.innerWidth>=1000;window.addEventListener('resize',()=>{const m=window.innerWidth>=1000;if(m!==modo){modo=m;impagina();}});
+impagina();if(document.body.classList.contains('stampa'))document.querySelectorAll('details').forEach(d=>d.open=true);let modo=window.innerWidth>=1000;window.addEventListener('resize',()=>{const m=window.innerWidth>=1000;if(m!==modo){modo=m;impagina();}});
 if(document.body.classList.contains('stampa')){const st=document.createElement('style');st.textContent=`@page{size:${document.documentElement.scrollWidth}px ${document.documentElement.scrollHeight+4}px;margin:0}`;document.head.append(st);}
 </script></body></html>"""
 
@@ -2031,6 +2079,7 @@ def main():
         D["acqua_misurata"] = acqua_misurata(sys.argv[sys.argv.index("--acqua-json") + 1] if "--acqua-json" in sys.argv else None)   # v1.36
     print(f"Acqua: {num(D['acqua_misurata']['valore'])} °C a {D['acqua_misurata']['stazione']} ({D['acqua_misurata']['data']} {D['acqua_misurata']['ora']})"
           if D["acqua_misurata"] else "Acqua: misura CPSM non disponibile, riquadro omesso")
+    D["sintesi"] = sintesi_pagina(D)
     json.dump(D, open(base + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     scrivi_pagina(base + ".html", HTML.replace("__DATI__", json.dumps(D, ensure_ascii=False).replace("</", "<\\/")))   # v1.50: con controllo del codice
     print(f"Verdetto: {D['verdetto']['colore'].upper()}" + (f" ({D['verdetto']['andamento_txt']})" if D['verdetto'].get('andamento_txt') else "")

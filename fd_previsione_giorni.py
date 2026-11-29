@@ -251,6 +251,7 @@ def main():
         D = FP.calcola(g, da, a, OM, M, FP.Marea(f"marea_astronomica_{g.year}.json"), C, CP, MAR, ARIA)
         base = os.path.join("Previsioni", f"previsione_{g.strftime('%d-%m-%Y')}_{da.strftime('%H%M')}-{a.strftime('%H%M')}"
                                           f"{'' if FP.AREA == 'sud' else '_' + FP.AREA}_v{FP.VERSIONE}")
+        D["sintesi"] = FP.sintesi_pagina(D)
         json.dump(D, open(base + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         open(base + ".html", "w", encoding="utf-8").write(FP.HTML.replace("__DATI__", json.dumps(D, ensure_ascii=False).replace("</", "<\\/")))
         S = sintesi(D, g, da, a, os.path.basename(base + ".html"))
