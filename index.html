@@ -477,6 +477,7 @@ function nebbia(s){
  const P=N.prob_max!=null,cat=o=>P?nebbiaCat(o.prob,N):o.livello,cmax=P?nebbiaCat(N.prob_max,N):N.livello;
  const hh=O.filter(o=>cat(o)===cmax&&cmax>0).map(o=>o.ora.slice(0,2)),ore_t=hh.length?` · ore ${hh[0]}–${String(+hh[hh.length-1]+1).padStart(2,'0')}`:'';
  const ore=O.map(o=>`<div style="flex:1;text-align:center"><div style="height:8px;border-radius:4px;background:${NEB_COL[cat(o)]||NEB_COL[0]}"></div><div style="font-size:10.5px;color:#6f8a9a;margin-top:4px">${esc((o.ora||'').slice(0,2))}</div></div>`).join('');
+ if(cmax===0)return `<div class="sec"><div class="card"><div class="ch">Nebbia <span>indicazione dai modelli</span></div><div class="mini" style="color:#8be0a4">✓ Nebbia non probabile</div></div></div>`;   // v3.99: una riga se non e' prevista
  return `<div class="sec"><div class="card"><div class="ch">Nebbia <span>indicazione dai modelli</span></div><div class="mini">Nebbia ${NEB_TXT[cmax]||NEB_TXT[0]}${ore_t}</div><div style="display:flex;gap:3px;margin-top:8px">${ore}</div><div class="note"><b style="color:${NEB_COL[2]}">■</b> probabile · <b style="color:${NEB_COL[1]}">■</b> poco probabile · <b style="color:${NEB_COL[0]}">■</b> non probabile. Indicazione dagli scenari dei modelli, non ancora verificata con la visibilità misurata: è normale che sbagli, soprattutto sull'orario. Non cambia il semaforo.</div></div></div>`}
 function pioggia(s){   // v3.94: probabilita' tratteggiata e mm in gradazioni di blu; una riga se non e' prevista
  const G=s.pioggia_scheda;if(!G)return '';
