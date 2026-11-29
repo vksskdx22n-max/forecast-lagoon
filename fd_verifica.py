@@ -71,7 +71,7 @@ Uscita: verifica_archivio.json e Previsioni/verifica_<gg-mm-aaaa>_<HHMM-HHMM>[_n
 """
 import sys, os, re, json, math, glob, gzip, statistics, subprocess, tempfile, shutil, datetime as dt
 
-VERSIONE = "1.44"   # v1.44: note senza etichette e senza ipotesi; "Forecast Lagoon" al posto di "Stima"; v1.43: scheda Pioggia nuova (probabilita' tratteggiata, mm in gradazioni di blu; una riga se asciutto come previsto); v1.42: verifica lasciata aperta se manca una stazione, completata ai giri successivi; v1.41: pressione a Palazzo Cavalli, grafico prevista / misurata ed errore medio; v1.40: nel grafico dell'onda indicata la piattaforma CNR-ISMAR; v1.39: onda con grafico prevista (come nell'app) / misurata ed errore medio; in archivio anche "prev_app"; v1.38: sul computer (da 1000 px) la pagina e' su due colonne; telefono e PDF invariati; v1.37: titolo "Errore per ora del giorno"; nei grafici dell'andamento le date e le ore non si sovrappongono; v1.36: nella scheda della marea la riga su come si ottiene la previsione di zona; v1.35: tabella oraria del livello su Punta Salute (previsione e misura nello stesso punto); su telefono le tabelle stanno nello schermo (sotto i 360 px quella del vento scorre di lato); scheda della marea a due righe (Forecast Lagoon nella zona, CPSM a Punta Salute); v1.34: errore della previsione CPSM a Punta Salute sulle stesse finestre della marea di zona; v1.33: nei grafici la stima sta sopra ICON-D2; dove coincidono si vedono entrambi (anello arancione); v1.32: fasce 05-12, 12-18, 18-24 (l'ora di confine entra in archivio una volta sola); gli aggiornamenti a fascia iniziata (_agg) non si verificano; v1.31: verifica e correzione per fascia della giornata (mattino, pomeriggio, sera)
+VERSIONE = "1.45"   # v1.45: riquadri "Com'e' andata" in cima alla verifica (colore, vento, onda, marea); v1.44: note senza etichette e senza ipotesi; "Forecast Lagoon" al posto di "Stima"; v1.43: scheda Pioggia nuova (probabilita' tratteggiata, mm in gradazioni di blu; una riga se asciutto come previsto); v1.42: verifica lasciata aperta se manca una stazione, completata ai giri successivi; v1.41: pressione a Palazzo Cavalli, grafico prevista / misurata ed errore medio; v1.40: nel grafico dell'onda indicata la piattaforma CNR-ISMAR; v1.39: onda con grafico prevista (come nell'app) / misurata ed errore medio; in archivio anche "prev_app"; v1.38: sul computer (da 1000 px) la pagina e' su due colonne; telefono e PDF invariati; v1.37: titolo "Errore per ora del giorno"; nei grafici dell'andamento le date e le ore non si sovrappongono; v1.36: nella scheda della marea la riga su come si ottiene la previsione di zona; v1.35: tabella oraria del livello su Punta Salute (previsione e misura nello stesso punto); su telefono le tabelle stanno nello schermo (sotto i 360 px quella del vento scorre di lato); scheda della marea a due righe (Forecast Lagoon nella zona, CPSM a Punta Salute); v1.34: errore della previsione CPSM a Punta Salute sulle stesse finestre della marea di zona; v1.33: nei grafici la stima sta sopra ICON-D2; dove coincidono si vedono entrambi (anello arancione); v1.32: fasce 05-12, 12-18, 18-24 (l'ora di confine entra in archivio una volta sola); gli aggiornamenti a fascia iniziata (_agg) non si verificano; v1.31: verifica e correzione per fascia della giornata (mattino, pomeriggio, sera)
 # v1.31: fasce della giornata (scelta di Ennio 23/11/2026). Ogni fascia impara la sua correzione dalle sue ore verificate.
 # Finche' le ore non bastano vale la correzione fissa dell'analisi F0 del 23/11/2026 (ICON-D2 del giorno prima, media dei
 # 4 punti di calcolo, contro le misure CPSM orarie, 23/08-22/11/2026, prova meta' giorni / altra meta'):
@@ -1160,6 +1160,23 @@ def pioggia_grafico(righe):
                      else "Osservata in barca; nelle altre ore Palazzo Cavalli"}
 
 
+def riassunto(D):
+    """v1.45: i quattro valori di "Com'e' andata", presi dagli stessi dati mostrati piu' sotto nella pagina."""
+    Z = D["zone"][0] if D.get("zone") else None
+    S = (Z or {}).get("sintesi") or {}
+    e = next((x for x in (Z or {}).get("errori") or [] if x["nome"] == "Forecast Lagoon"), None)
+    O = D.get("onda_g") or []
+    M = D.get("marea_zona") or {}
+    return {
+        "zona": Z and Z["zona"],
+        "colore": {"previsto": S.get("sem_prev_zona"), "misurato": S.get("sem_mis"), "ok": S.get("ok"), "n": S.get("n")} if S.get("n") else None,
+        "vento": {"errore": e["ass"], "medio": e["medio"]} if e else None,
+        "onda": {"errore": D["onda_err_cm"], "medio": round(statistics.mean(o["prev"] - o["mis"] for o in O)), "ore": len(O)}
+                if O and D.get("onda_err_cm") is not None else None,
+        "marea": {"errore": M["liv_err_ass"], "medio": M["liv_err_medio"]} if M.get("liv_err_ass") is not None else None,
+    }
+
+
 def report(cartella, v, risultati, onda_v, M, A, stampa_pdf=True, provvisoria=False):
     g, P = v["giorno"], v["P"]
     g0 = dt.datetime.combine(g, dt.time(0), tz_italia(g))
@@ -1275,6 +1292,7 @@ def report(cartella, v, risultati, onda_v, M, A, stampa_pdf=True, provvisoria=Fa
                   f"Previsione: fd_previsione (dati meteo Open-Meteo.com, CC BY 4.0) · fd_verifica v{VERSIONE}",
          "verde_fino_a": VERDE_FINO_A, "rosso_da": ROSSO_DA,
          "generato": dt.datetime.now().strftime("%d/%m/%Y %H:%M")}
+    D["riassunto"] = riassunto(D)
     base = os.path.join(cartella, CARTELLA, f"verifica_{g.strftime('%d-%m-%Y')}_{v['da'].strftime('%H%M')}-{v['a'].strftime('%H%M')}"
                                             f"{'' if area == 'centro' else '_' + area}{'_PROVVISORIA' if provvisoria else ''}_v{VERSIONE}")
     json.dump(D, open(base + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -1312,6 +1330,11 @@ td.dir{font-size:12px;white-space:nowrap}.dnome{font-size:11px;color:var(--mu)}.
 .scorri{overflow-x:auto;-webkit-overflow-scrolling:touch}
 @media screen and (max-width:480px){.wrap{padding:8px}.card{padding:12px 8px}table{font-size:12px}th{font-size:10.5px;padding:5px 1px}td{padding:6px 1px}.pill{padding:1px 5px}td.dir{font-size:11px}.dnome{font-size:10px}}
 .fonti{color:var(--mu);font-size:12px;text-align:center;margin:18px 8px 8px}
+.ca{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ca>div{background:var(--soft);border-radius:12px;padding:12px 10px;min-width:0}
+.ca i{display:block;font-style:normal;font-size:12px;color:var(--mu);margin-bottom:4px}.ca b{display:block;font-size:24px;line-height:1.2;font-variant-numeric:tabular-nums}.ca b small{font-size:14px;font-weight:600;margin-left:3px}
+.ca span{display:block;font-size:12.5px;color:var(--mu);margin-top:3px}.ca .cc{display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 3px}
+.ca .cc em{font-style:normal;font-weight:800;font-size:11px;text-transform:uppercase;color:#fff;border-radius:8px;padding:2px 7px}.ca .cc .verde{background:var(--verde)}.ca .cc .giallo{background:var(--giallo)}.ca .cc .rosso{background:var(--rosso)}
+@media screen and (min-width:1000px){.larga .ca{grid-template-columns:repeat(4,1fr)}}
 </style></head><body><div class="wrap" id="app"></div>
 <script id="dati" type="application/json">__DATI__</script>
 <script>
@@ -1321,6 +1344,13 @@ const n=(x,d=1)=>x==null?'–':Number(x).toFixed(d).replace('.',',');const sg=(x
 const SV=D.verde_fino_a,SR=D.rosso_da,sem=(m,r)=>{const k=Math.round(Math.round(m*10)/10);return k>=SR?'rosso':k>SV?'giallo':'verde'};
 const app=document.getElementById('app');
 app.append(h('div',{cls:'hero'},h('div',{cls:'k'},(D.provvisoria?'Verifica PROVVISORIA (ore fino alle '+D.ore_fino+')':'Verifica previsione')+' · v'+D.versione),h('h1',{},D.titolo),h('div',{cls:'z'},D.previsione)));
+(function(){const R=D.riassunto;if(!R)return;   // v1.45
+ const q=(t,...c)=>h('div',{},h('i',{},t),...c),manca=t=>q(t,h('b',{},'–'),h('span',{},'non misurato'));
+ const val=(t,x,u,d,alto,basso,soglia)=>x?q(t,h('b',{},n(x.errore,d),h('small',{},u)),h('span',{},'errore medio · '+(x.errore<soglia?'in linea':Math.abs(x.medio)<x.errore/2?'a volte '+alto+', a volte '+basso:'previsione più '+(x.medio>0?alto:basso)))):manca(t);
+ const C=R.colore,pal=(t,c)=>h('span',{},t+' ',h('em',{cls:c},c||'–'));
+ app.append(h('div',{cls:'card ria'},h('h2',{},'✅ Com’è andata · '+R.zona),h('div',{cls:'ca'},
+  C?q('Colore giusto',h('b',{},C.ok+' su '+C.n,h('small',{},C.n===1?'ora':'ore')),h('div',{cls:'cc'},pal('previsto',C.previsto)),h('div',{cls:'cc'},pal('misurato',C.misurato))):manca('Colore giusto'),
+  val('Vento',R.vento,'nodi',1,'alta','bassa',0.5),val('Onda al largo',R.onda,'cm',0,'alta','bassa',0.5),val('Marea',R.marea,'cm',1,'alta','bassa',0.5))));})();
 function grafico(Z){const se=Z.serie;if(!se.length)return null;const W=520,H=210,L=30,R=10,T=14,B=26,x0=Math.min(...se.map(p=>p[0])),x1=Math.max(...se.map(p=>p[0]));
  const ymax=Math.ceil(Math.max(...se.map(p=>p[2]),...Z.ore.map(o=>Math.max(o.raff||0,o.stima||0)))/5)*5||5;
  const X=v=>L+(v-x0)/((x1-x0)||1)*(W-L-R),Y=v=>T+(ymax-v)/ymax*(H-T-B);
@@ -1437,12 +1467,12 @@ if(AN&&AN.giorni&&AN.giorni.length){
 app.append(h('div',{cls:'card'},h('h2',{},'📚 Archivio verifiche'),h('div',{cls:'arch'},D.archivio.join('\n')||'–')));
 const cr=h('div',{cls:'card'},h('h2',{},'🧭 Note'));D.note.forEach(r=>cr.append(h('div',{cls:'r'},h('div',{},r.testo))));app.append(cr);
 app.append(h('div',{cls:'fonti'},D.fonti+' · generato '+D.generato));
-const K=[...app.children],HERO=K[0],FONTI=K[K.length-1],CARTE=K.slice(1,-1),tit=e=>e.querySelector('h2').textContent;
+const K=[...app.children],HERO=K[0],FONTI=K[K.length-1],RIA=K.filter(e=>e.classList.contains('ria')),CARTE=K.slice(1+RIA.length,-1),tit=e=>e.querySelector('h2').textContent;
 function impagina(larga){app.classList.toggle('larga',larga);
  if(!larga){app.replaceChildren(...K);return;}   /* v1.38: sul computer due colonne, come la previsione */
  const sx=CARTE.filter(e=>/^(💨|📈|🕐)/u.test(tit(e))),prima=e=>/Marea ·/.test(tit(e))?0:/Livello ·/.test(tit(e))?1:2;
  const dx=CARTE.filter(e=>!sx.includes(e)).sort((a,b)=>prima(a)-prima(b));
- app.replaceChildren(HERO,h('div',{cls:'cols'},h('div',{},sx),h('div',{},dx)),FONTI);}
+ app.replaceChildren(HERO,...RIA,h('div',{cls:'cols'},h('div',{},sx),h('div',{},dx)),FONTI);}
 const SCH=window.matchMedia('screen and (min-width:1000px)');
 if(SCH.matches)impagina(true);
 SCH.addEventListener('change',e=>impagina(e.matches));
