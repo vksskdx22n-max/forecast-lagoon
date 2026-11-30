@@ -46,7 +46,7 @@ try:
 except ImportError:
     FV = None
 
-VERSIONE = "1.63"   # v1.63: tolte dal testo del verdetto le raffiche per punto di calcolo (avviso e "Per zona"); v1.62: raffica del verdetto = valore dell'app (massimo della media delle zone, senza nome di zona); controllo strumenti/prova_verdetto.py; v1.61: pagina Previsione con verdetto in 4 righe, spiegazioni richiudibili ("Come è calcolato"), marea con i soli estremi utili alla fascia, riga unica se asciutto, legenda del vento corretta; v1.60: salvata per le ore gia' iniziate la previsione emessa prima di quell'ora ("prima"); v1.59: riflessioni solo con dati ("Da sapere"), niente frase sul mare formato; "Forecast Lagoon" al posto di "Stima"; v1.58: segnalate le fonti essenziali mancanti (onda al largo, bollettino marea); v1.57: correnti nei canali come fasce colorate, dentro lo schermo del telefono; v1.56: salvata la pressione prevista ora per ora (per l'app e la verifica); v1.55: nella tabella dell'onda una sola altezza in cm (quella corretta), senza spiegazioni; v1.54: la forbice delle ore incerte comprende sempre la stima; v1.53: testo delle ore incerte corretto (la stima segue ICON-D2, il piu' alto dei due); v1.52: fasce 05-12, 12-18, 18-24; aggiornamento della fascia in corso (file _agg, esclusi dalla verifica); --solo-marea; storico bollettini CPSM; colmo dell'astronomica al centro del tratto piatto; v1.51: regola di prudenza con la correzione di ECMWF della fascia; v1.50: tre fasce (05-12, 13-18, 19-24), Open-Meteo una volta per giro, PDF sintetico; v1.49: } mancante nel blocco nebbia
+VERSIONE = "1.64"   # v1.64: avviso quando il bollettino marea CPSM (opendata) resta fermo in un giorno feriale dopo le 11 (riga in FL_PROBLEMI, la sentinella lo riferisce al controllo giri); v1.63: tolte dal testo del verdetto le raffiche per punto di calcolo (avviso e "Per zona"); v1.62: raffica del verdetto = valore dell'app (massimo della media delle zone, senza nome di zona); controllo strumenti/prova_verdetto.py; v1.61: pagina Previsione con verdetto in 4 righe, spiegazioni richiudibili ("Come è calcolato"), marea con i soli estremi utili alla fascia, riga unica se asciutto, legenda del vento corretta; v1.60: salvata per le ore gia' iniziate la previsione emessa prima di quell'ora ("prima"); v1.59: riflessioni solo con dati ("Da sapere"), niente frase sul mare formato; "Forecast Lagoon" al posto di "Stima"; v1.58: segnalate le fonti essenziali mancanti (onda al largo, bollettino marea); v1.57: correnti nei canali come fasce colorate, dentro lo schermo del telefono; v1.56: salvata la pressione prevista ora per ora (per l'app e la verifica); v1.55: nella tabella dell'onda una sola altezza in cm (quella corretta), senza spiegazioni; v1.54: la forbice delle ore incerte comprende sempre la stima; v1.53: testo delle ore incerte corretto (la stima segue ICON-D2, il piu' alto dei due); v1.52: fasce 05-12, 12-18, 18-24; aggiornamento della fascia in corso (file _agg, esclusi dalla verifica); --solo-marea; storico bollettini CPSM; colmo dell'astronomica al centro del tratto piatto; v1.51: regola di prudenza con la correzione di ECMWF della fascia; v1.50: tre fasce (05-12, 13-18, 19-24), Open-Meteo una volta per giro, PDF sintetico; v1.49: } mancante nel blocco nebbia
 # v1.50: fasce della giornata (scelta di Ennio 23/11/2026). La fascia della sera finisce a mezzanotte: "24:00" = 23:59 interno.
 FINE_GIORNO = dt.time(23, 59)
 PERIODI = [("mattino", 5, 12), ("pomeriggio", 13, 18), ("sera", 19, 23)]
@@ -498,6 +498,21 @@ def scarica_cpsm(path=None):
         except (KeyError, ValueError, TypeError):
             continue
     return sorted(out, key=lambda e: e[1]), emessa
+
+
+def marea_bollettino_stantio(emessa, adesso):
+    """v1.64: True se il bollettino di previsione CPSM (opendata) e' fermo quando dovrebbe essercene uno nuovo:
+    giorno feriale (lun-ven), dopo le 11:00 italiane, ed emissione non di oggi. Nel weekend il CPSM puo' non
+    emettere, quindi non si segnala (niente falsi allarmi). 'emessa' e' "gg/mm HH:MM" come da scarica_cpsm."""
+    if adesso.weekday() >= 5 or adesso.hour < 11:
+        return False
+    if not emessa:
+        return True
+    try:
+        t = dt.datetime.strptime(f"{emessa}/{adesso.year}", "%d/%m %H:%M/%Y").replace(tzinfo=adesso.tzinfo)
+    except Exception:
+        return True
+    return t.date() < adesso.date()
 
 
 # ------------------------------------------------------------------ v1.52: storico degli estremali CPSM e curva 00-24
@@ -2036,6 +2051,8 @@ def main():
     print(f"Previsione marea CPSM: {len(CP[0])} estremali (emessa {CP[1]})" if CP[0] else "Previsione marea CPSM non disponibile: uso la marea astronomica")
     if not CP[0]:
         segnala("Bollettino di marea CPSM non disponibile: usati lo storico o la marea astronomica")
+    elif not solo_marea and marea_bollettino_stantio(CP[1], dt.datetime.now(tz_italia(giorno))):
+        segnala(f"Bollettino di marea CPSM fermo a {CP[1]} (opendata non aggiornato): in un feriale dopo le 11 dovrebbe essercene uno di oggi")
     storico_cpsm_aggiorna(CP)            # v1.52
     if solo_marea:
         if not CP[0] or CP[1] == (vecchia.get("marea") or {}).get("cpsm_emessa"):
