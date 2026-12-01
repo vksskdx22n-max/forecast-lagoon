@@ -6,7 +6,7 @@
  "zone": "Laguna Nord · bacino di Lido",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 283° ONO · Ponente. Media delle 4 zone di pesca: 3,6–5,1 nodi, raffiche medie fino a 7,0. Marea calante dalle 17:42 alla minima delle 23:22. (Orari marea: astronomica; previsione CPSM emessa 30/11 17:00, 55 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Vento da 283° ONO · Ponente. Media delle 4 zone di pesca: 3,6–5,1 nodi, raffiche medie fino a 7,0. Marea calante dalle 17:42 alla minima delle 23:22. (Orari marea: astronomica.)",
   "andamento": [
    {
     "colore": "verde",
@@ -664,10 +664,10 @@
    {
     "tipo": "max",
     "ora": "02/12 05:45",
-    "cm": 60,
+    "cm": 65,
     "astro_ora": "05:47",
     "astro_cm": 66,
-    "diff_cm": -6,
+    "diff_cm": -1,
     "diff_min": -2,
     "min_curva": 345
    },
@@ -684,10 +684,10 @@
    {
     "tipo": "max",
     "ora": "02/12 17:40",
-    "cm": 30,
+    "cm": 35,
     "astro_ora": "17:42",
     "astro_cm": 36,
-    "diff_cm": -6,
+    "diff_cm": -1,
     "diff_min": -2,
     "min_curva": 1060
    },
@@ -702,10 +702,10 @@
     "min_curva": 1400
    }
   ],
-  "cpsm_emessa": "30/11 17:00",
+  "cpsm_emessa": "01/12 10:30",
   "fonte_fase": "astronomica",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 55,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 37,
   "ferma": false,
   "vel_max": 6.0,
   "sequenza": [
@@ -1162,7 +1162,8 @@
    ],
    "fonte": "marea astronomica Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "01/12/2026 10:30"
  },
  "correnti": {
   "ore": [
@@ -1536,13 +1537,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "01/12 08:20",
-    "valore": "5,7"
+    "ora": "01/12 10:25",
+    "valore": "5,3"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "01/12 08:20",
-    "valore": "2,8"
+    "ora": "01/12 10:25",
+    "valore": "4,7"
    }
   ],
   "aria_acqua": [
@@ -1849,7 +1850,7 @@
     {
      "tipo": "max",
      "ora": "02/12 17:40",
-     "cm": 30,
+     "cm": 35,
      "dentro": false
     },
     {
@@ -1860,7 +1861,7 @@
     }
    ],
    "ferma": false,
-   "vecchia_h": 55,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": true
