@@ -683,13 +683,13 @@
    },
    {
     "tipo": "max",
-    "ora": "02/12 17:40",
+    "ora": "02/12 18:15",
     "cm": 30,
     "astro_ora": "17:42",
     "astro_cm": 36,
     "diff_cm": -6,
-    "diff_min": -2,
-    "min_curva": 1060
+    "diff_min": 32,
+    "min_curva": 1095
    },
    {
     "tipo": "min",
@@ -702,10 +702,10 @@
     "min_curva": 1400
    }
   ],
-  "cpsm_emessa": "01/12 17:00",
+  "cpsm_emessa": "02/12 10:30",
   "fonte_fase": "astronomica",
   "cpsm_vecchia": false,
-  "cpsm_eta_h": 31,
+  "cpsm_eta_h": 13,
   "ferma": false,
   "vel_max": 6.0,
   "sequenza": [
@@ -1162,7 +1162,8 @@
    ],
    "fonte": "marea astronomica Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "02/12/2026 10:36"
  },
  "correnti": {
   "ore": [
@@ -1536,13 +1537,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "02/12 08:20",
-    "valore": "4,1"
+    "ora": "02/12 10:30",
+    "valore": "4,4"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "02/12 08:20",
-    "valore": "2,2"
+    "ora": "02/12 10:30",
+    "valore": "5,9"
    }
   ],
   "aria_acqua": [
@@ -1839,6 +1840,12 @@
   "marea": {
    "verdetto": [
     {
+     "tipo": "max",
+     "ora": "02/12 18:15",
+     "cm": 30,
+     "dentro": true
+    },
+    {
      "tipo": "min",
      "ora": "02/12 23:20",
      "cm": 0,
@@ -1847,10 +1854,16 @@
    ],
    "elenco": [
     {
-     "tipo": "max",
-     "ora": "02/12 17:40",
-     "cm": 30,
+     "tipo": "min",
+     "ora": "02/12 12:50",
+     "cm": 10,
      "dentro": false
+    },
+    {
+     "tipo": "max",
+     "ora": "02/12 18:15",
+     "cm": 30,
+     "dentro": true
     },
     {
      "tipo": "min",

@@ -6,7 +6,7 @@
  "zone": "Laguna Sud · bacino di Chioggia",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 288° ONO · Ponente. Media delle 4 zone di pesca: 4,7–6,3 nodi, raffiche medie fino a 8,6. Marea crescente dalle 13:45 alla massima delle 19:20. Marea calante dalle 19:20 alla minima delle 00:25. (Orari marea: previsione CPSM; previsione CPSM emessa 01/12 17:00, 55 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Vento da 288° ONO · Ponente. Media delle 4 zone di pesca: 4,7–6,3 nodi, raffiche medie fino a 8,6. Marea crescente dalle 13:45 alla massima delle 19:20. Marea calante dalle 19:20 alla minima delle 00:25. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "verde",
@@ -647,6 +647,16 @@
   ],
   "cpsm": [
    {
+    "tipo": "max",
+    "ora": "02/12 18:15",
+    "cm": 30,
+    "astro_ora": null,
+    "astro_cm": null,
+    "diff_cm": null,
+    "diff_min": null,
+    "min_curva": -345
+   },
+   {
     "tipo": "min",
     "ora": "02/12 23:20",
     "cm": 0,
@@ -659,10 +669,10 @@
    {
     "tipo": "max",
     "ora": "03/12 06:35",
-    "cm": 60,
+    "cm": 65,
     "astro_ora": "06:35",
     "astro_cm": 69,
-    "diff_cm": -9,
+    "diff_cm": -4,
     "diff_min": 0,
     "min_curva": 395
    },
@@ -697,10 +707,10 @@
     "min_curva": 1465
    }
   ],
-  "cpsm_emessa": "01/12 17:00",
+  "cpsm_emessa": "02/12 10:30",
   "fonte_fase": "previsione CPSM",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 55,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 37,
   "ferma": false,
   "vel_max": 8.8,
   "sequenza": [
@@ -1342,7 +1352,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "02/12/2026 10:35"
  },
  "correnti": {
   "ore": [
@@ -1728,13 +1739,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "02/12 08:20",
-    "valore": "4,1"
+    "ora": "02/12 10:30",
+    "valore": "4,4"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "02/12 08:20",
-    "valore": "2,2"
+    "ora": "02/12 10:30",
+    "valore": "5,9"
    }
   ],
   "aria_acqua": [
@@ -2058,7 +2069,7 @@
     }
    ],
    "ferma": false,
-   "vecchia_h": 55,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": true
