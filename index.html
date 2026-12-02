@@ -141,6 +141,17 @@ h1 span{color:var(--teal)}
 .empty{padding:26px 22px;color:var(--soft);line-height:1.5}
 .ttl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:0 2px 6px}
 .info{position:relative;flex:none;margin-top:2px;width:38px;height:38px;border-radius:50%;background:rgba(6,19,29,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);color:var(--txt);font:italic 700 19px Georgia,serif;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:5}
+.infos{display:flex;gap:8px;align-items:center}.h24 .infos .info{margin:0}
+.aff .big{font-size:64px;font-weight:800;letter-spacing:-.03em;line-height:1;margin-top:4px}.aff .big small{font-size:28px;font-weight:700}
+.aff .lead{color:var(--soft);font-size:15px;line-height:1.4;margin-top:6px}.aff .per{color:var(--mut);font-size:12.5px;margin-top:6px}
+.aff .chips{display:flex;gap:8px;margin-top:14px}.aff .ch{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 6px;text-align:center}
+.aff .ch b{display:block;font-size:20px;font-weight:750}.aff .ch span{font-size:11.5px;color:var(--mut)}
+.aff h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:24px 2px 6px;font-weight:650}
+.aff .hint{font-size:12.5px;color:var(--mut);margin:0 2px 10px;line-height:1.4}
+.aff .rk{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:11px 14px;margin-bottom:8px}.aff .rk.me{border-color:rgba(95,212,208,.55)}
+.aff .rk .t{display:flex;align-items:center;gap:9px}.aff .rk .n{font-size:15.5px;font-weight:650}.aff .rk .v{margin-left:auto;font-size:21px;font-weight:750;font-variant-numeric:tabular-nums}.aff .rk .v small{font-size:12px;color:var(--mut);font-weight:500;margin-left:3px}
+.aff .rk .r{height:7px;border-radius:4px;background:rgba(255,255,255,.07);margin-top:9px;overflow:hidden}.aff .rk .r i{display:block;height:100%;border-radius:4px}
+.aff .nota{font-size:12.5px;color:var(--mut);line-height:1.5;margin:18px 2px 0}
 .velo{position:fixed;inset:0;background:rgba(2,8,12,.6);z-index:20;display:flex;align-items:flex-end;justify-content:center}
 .sheet{background:#0c2131;border:1px solid var(--line);border-bottom:0;border-radius:24px 24px 0 0;max-width:560px;width:100%;max-height:86vh;overflow-y:auto;padding:22px 22px calc(env(safe-area-inset-bottom) + 26px);-webkit-overflow-scrolling:touch}
 .sheet h3{font-size:22px;font-weight:750;letter-spacing:-.01em;display:flex;justify-content:space-between;align-items:center}
@@ -238,6 +249,19 @@ function mappa(vb,o){
  return s+'</svg>'}
 function piede(){return `<div class="foot">Previsione indicativa: non sostituisce i bollettini ufficiali. <b>Fonti e licenze</b> → <span class="flink" role="button" onclick="istruzioni()">istruzioni (i)</span><br>Sito v${esc(D.versione_sito)}${D.autore?' · a cura di '+esc(D.autore):''} · aggiornato ${new Date(D.aggiornato_utc).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}</div>`}   // v3.57: fonti spostate nelle istruzioni, qui solo il rimando
 function finestra(){return null}   // v3.49: tre fasce (v3.64: 05–12, 12–18, 18–24)
+function affidabilita(){   // v4.01: quanto è affidabile la previsione (calcolato da build_site.affidabilita dalle verifiche)
+ const A=D.affidabilita,dm=x=>{const d=dataDi(x);return d.getDate()+'/'+(d.getMonth()+1)};
+ let h=`<div class="home aff"><header class="testa"><div><div class="eyebrow"><span class="ver" style="margin-left:0">v${esc(VERSIONE)}</span></div><h1 style="font-size:30px">Quanto è <span>affidabile</span></h1></div><div class="info" role="button" aria-label="Torna alla prima pagina" onclick="location.hash=''" style="font-style:normal">‹</div></header><div class="zones" style="padding:0 18px">`;
+ if(!A||A.giusto==null){app.innerHTML=h+'<div class="empty">Non ci sono ancora abbastanza verifiche.</div></div></div>'+piede();window.scrollTo(0,0);return}
+ const NOMI={fl:'Forecast Lagoon',d2:'ICON-D2',i2:'ICON-2i',ar:'AROME HD',ec:'ECMWF'},COL={fl:'#5fd4d0',d2:'#7fb2ff',i2:'#f2b63c',ar:'#b79cff',ec:'#ef5b4c'};
+ const cl=A.giusto>=80?'var(--verde)':A.giusto>=60?'var(--giallo)':'var(--rosso)',mx=Math.max(...A.classifica.map(c=>c.err),1);
+ h+=`<div class="big" style="color:${cl}">${A.giusto}<small>%</small></div><div class="lead">delle ore il colore del semaforo previsto era uguale a quello misurato</div><div class="per">Dal ${dm(A.dal)} al ${dm(A.al)} · ${A.giorni} giorni · ${A.casi} verifiche nelle tre zone</div>
+ <h2 style="margin-top:18px">Per zona</h2><div class="chips" style="margin-top:0">${[['Nord',A.zone.nord],['Centro',A.zone.centro],['Sud',A.zone.sud]].map(([n,v])=>`<div class="ch"><b>${v==null?'–':v+'%'}</b><span>${n}</span></div>`).join('')}</div>
+ <h2 style="margin-top:16px">Per fascia</h2><div class="chips" style="margin-top:0">${Object.entries(A.fasce).map(([n,v])=>`<div class="ch"><b>${v==null?'–':v+'%'}</b><span>${n}</span></div>`).join('')}</div>
+ <h2>Errore medio del vento</h2><div class="hint">In nodi, rispetto alle stazioni di misura: più è basso, più la previsione è vicina a quello che è successo davvero.</div>
+ ${A.classifica.map(c=>`<div class="rk ${c.id==='fl'?'me':''}"><div class="t"><span class="n">${NOMI[c.id]||esc(c.id)}</span><span class="v">${nf(c.err,1)}<small>kn</small></span></div><div class="r"><i style="width:${Math.max(6,Math.round(c.err/mx*100))}%;background:${COL[c.id]||'var(--mut)'}"></i></div></div>`).join('')}
+ <div class="nota">Forecast Lagoon è questa previsione: parte dal modello ICON-D2 e lo corregge con le misure in laguna. Gli altri sono i modelli usati come confronto, non corretti${A.classifica.some(c=>c.id==='ar')?'; AROME HD è presente solo da fine novembre':''}. I numeri si aggiornano da soli a ogni giro, confrontando ogni previsione con il vento misurato dalle stazioni del Centro Maree.</div></div></div>`;
+ app.innerHTML=h+piede();window.scrollTo(0,0)}
 function istruzioni(){
  const R=D.regole||{},v=R.verde_fino_a,r=R.rosso_da,k=x=>x==null?'…':nf(x,0),k1=x=>x==null?'…':nf(x+1,0),km=x=>x==null?'…':nf(x-1,0);
  const el=document.createElement('div');el.className='velo';el.onclick=e=>{if(e.target===el)el.remove()};
@@ -437,7 +461,7 @@ function giorni(){   // v3.39: pagina "Prossimi giorni" (tendenza, colori tenui)
  app.innerHTML=h+piede()+'</div>';window.scrollTo(0,0)}
 function home(){
  const TG=titoloGiorno(),ult=TG.data;
- let h=`<div class="home h24"><header class="testa"><div><h1>Forecast <span>Lagoon</span></h1><div class="sub">Laguna di Venezia · v${esc(VERSIONE)}${D.autore?' · a cura di '+esc(D.autore):''}</div></div><div class="info" role="button" aria-label="Istruzioni" onclick="istruzioni()">i</div></header>
+ let h=`<div class="home h24"><header class="testa"><div><h1>Forecast <span>Lagoon</span></h1><div class="sub">Laguna di Venezia · v${esc(VERSIONE)}${D.autore?' · a cura di '+esc(D.autore):''}</div></div><div class="infos"><div class="info" role="button" aria-label="Quanto è affidabile la previsione" onclick="location.hash='affidabilita'" style="font-style:normal;font-family:inherit;font-size:13px">%</div><div class="info" role="button" aria-label="Istruzioni" onclick="istruzioni()">i</div></div></header>
  <div class="hero">${mappa('40 -60 1000 1360',{meet:true,labels:true,click:true,k:'h',fo:.4,sw:4.5,adesso:true})}<div class="shade" style="background:linear-gradient(180deg,rgba(6,19,29,.55) 0%,rgba(6,19,29,0) 18%,rgba(6,19,29,0) 84%,rgba(6,19,29,.95) 100%)"></div>
  <div class="adMap" data-admap></div><div class="credit">© ESA · Copernicus Sentinel-2</div></div>${TG.h}${ritardo()}<div class="zones">`;
  D.zone.forEach(z=>{const v=ultima(z),s=v&&v.sintesi;
@@ -729,7 +753,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
   if(location.hash.length>1){history.replaceState(null,'',location.pathname+location.search);vai();window.scrollTo(0,0)}else if(vecchio)vai()}
  NASC=0;controlla()});
 setInterval(controlla,15*60*1000);
-function vai(){if(!D||!G)return;const p=location.hash.replace(/^#/,'').split('/');if(p[0]==='zona')zona(p[1],p[2],p[3],p[4]);else if(p[0]==='giorni')giorni();else home();riempiAdesso()}   // v3.55: p[4]='g' = aperta da Prossimi giorni
+function vai(){if(!D||!G)return;const p=location.hash.replace(/^#/,'').split('/');if(p[0]==='zona')zona(p[1],p[2],p[3],p[4]);else if(p[0]==='giorni')giorni();else if(p[0]==='affidabilita')affidabilita();else home();riempiAdesso()}   // v3.55: p[4]='g' = aperta da Prossimi giorni
 window.addEventListener('hashchange',vai);
 let T0=Date.now();   // v3.9: tocchi su fasce e mappa ignorati per 600 ms dopo il caricamento (tocco "rimbalzato" dal ricaricamento)
 document.addEventListener('click',e=>{if(Date.now()-T0<600&&e.target.closest&&e.target.closest('.zc,.hero')){e.preventDefault();e.stopPropagation()}},true);
