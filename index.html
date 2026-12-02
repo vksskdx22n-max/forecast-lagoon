@@ -249,9 +249,9 @@ function mappa(vb,o){
  return s+'</svg>'}
 function piede(){return `<div class="foot">Previsione indicativa: non sostituisce i bollettini ufficiali. <b>Fonti e licenze</b> → <span class="flink" role="button" onclick="istruzioni()">istruzioni (i)</span><br>Sito v${esc(D.versione_sito)}${D.autore?' · a cura di '+esc(D.autore):''} · aggiornato ${new Date(D.aggiornato_utc).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}</div>`}   // v3.57: fonti spostate nelle istruzioni, qui solo il rimando
 function finestra(){return null}   // v3.49: tre fasce (v3.64: 05–12, 12–18, 18–24)
-function affidabilita(){   // v4.01: quanto ci prende la previsione (calcolato da build_site.affidabilita dalle verifiche)
+function affidabilita(){   // v4.01: quanto è affidabile la previsione (calcolato da build_site.affidabilita dalle verifiche)
  const A=D.affidabilita,dm=x=>{const d=dataDi(x);return d.getDate()+'/'+(d.getMonth()+1)};
- let h=`<div class="home aff"><header class="testa"><div><div class="eyebrow"><span class="ver" style="margin-left:0">v${esc(VERSIONE)}</span></div><h1 style="font-size:30px">Quanto ci <span>prende</span></h1></div><div class="info" role="button" aria-label="Torna alla prima pagina" onclick="location.hash=''" style="font-style:normal">‹</div></header><div class="zones" style="padding:0 18px">`;
+ let h=`<div class="home aff"><header class="testa"><div><div class="eyebrow"><span class="ver" style="margin-left:0">v${esc(VERSIONE)}</span></div><h1 style="font-size:30px">Quanto è <span>affidabile</span></h1></div><div class="info" role="button" aria-label="Torna alla prima pagina" onclick="location.hash=''" style="font-style:normal">‹</div></header><div class="zones" style="padding:0 18px">`;
  if(!A||A.giusto==null){app.innerHTML=h+'<div class="empty">Non ci sono ancora abbastanza verifiche.</div></div></div>'+piede();window.scrollTo(0,0);return}
  const NOMI={fl:'Forecast Lagoon',d2:'ICON-D2',i2:'ICON-2i',ar:'AROME HD',ec:'ECMWF'},COL={fl:'#5fd4d0',d2:'#7fb2ff',i2:'#f2b63c',ar:'#b79cff',ec:'#ef5b4c'};
  const cl=A.giusto>=80?'var(--verde)':A.giusto>=60?'var(--giallo)':'var(--rosso)',mx=Math.max(...A.classifica.map(c=>c.err),1);
@@ -461,7 +461,7 @@ function giorni(){   // v3.39: pagina "Prossimi giorni" (tendenza, colori tenui)
  app.innerHTML=h+piede()+'</div>';window.scrollTo(0,0)}
 function home(){
  const TG=titoloGiorno(),ult=TG.data;
- let h=`<div class="home h24"><header class="testa"><div><h1>Forecast <span>Lagoon</span></h1><div class="sub">Laguna di Venezia · v${esc(VERSIONE)}${D.autore?' · a cura di '+esc(D.autore):''}</div></div><div class="infos"><div class="info" role="button" aria-label="Quanto ci prende la previsione" onclick="location.hash='affidabilita'" style="font-style:normal;font-family:inherit;font-size:13px">%</div><div class="info" role="button" aria-label="Istruzioni" onclick="istruzioni()">i</div></div></header>
+ let h=`<div class="home h24"><header class="testa"><div><h1>Forecast <span>Lagoon</span></h1><div class="sub">Laguna di Venezia · v${esc(VERSIONE)}${D.autore?' · a cura di '+esc(D.autore):''}</div></div><div class="infos"><div class="info" role="button" aria-label="Quanto è affidabile la previsione" onclick="location.hash='affidabilita'" style="font-style:normal;font-family:inherit;font-size:13px">%</div><div class="info" role="button" aria-label="Istruzioni" onclick="istruzioni()">i</div></div></header>
  <div class="hero">${mappa('40 -60 1000 1360',{meet:true,labels:true,click:true,k:'h',fo:.4,sw:4.5,adesso:true})}<div class="shade" style="background:linear-gradient(180deg,rgba(6,19,29,.55) 0%,rgba(6,19,29,0) 18%,rgba(6,19,29,0) 84%,rgba(6,19,29,.95) 100%)"></div>
  <div class="adMap" data-admap></div><div class="credit">© ESA · Copernicus Sentinel-2</div></div>${TG.h}${ritardo()}<div class="zones">`;
  D.zone.forEach(z=>{const v=ultima(z),s=v&&v.sintesi;
