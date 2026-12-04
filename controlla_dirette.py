@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""controlla_dirette.py v1.0 — sentinella dei dati in diretta e delle allerte (a ogni giro, dopo la pubblicazione).
+"""controlla_dirette.py v1.1 — sentinella dei dati in diretta e delle allerte (a ogni giro, dopo la pubblicazione).
 Legge il Worker: /adesso (vento, livello, onda, pressione), /allerta/stato e i dati aperti del vento usati dalle allerte.
 Il blocco anti-bot delle letture programmate non e' un errore: le allerte usano i dati aperti, che qui vengono controllati.
+Onda ferma alla fonte (pagina della Piattaforma aggiornata ma senza altezza significativa): solo avviso, non errore.
 Esce con errore se manca qualcosa: il giro risulta fallito, il sito resta pubblicato. La visibilita' non e' controllata.
 """
-import datetime as dt, json, subprocess, sys, time
+import datetime as dt, json, re, subprocess, sys, time
 
 URL = "https://fd-cpsm-proxy.ennioweb.workers.dev"
 ZONE = (("nord", "Nord"), ("centro", "Centro"), ("sud", "Sud"))
@@ -12,17 +13,55 @@ STAZIONI_ALLERTE = {"1028": "Laguna Nord", "1038": "Diga Sud Lido", "1032": "Mal
                     "1024": "Diga Sud Chioggia", "1033": "Chioggia Porto"}
 VECCHI_MIN = 60                 # dati aperti del vento piu' vecchi: allerte senza misure
 TENTATIVI, PAUSA = 3, 20
+ONDA_VECCHIA_MIN = 45           # come il Worker
+PAGINA_VECCHIA_MIN = 60         # pagina della Piattaforma piu' vecchia: non prova nulla
+
+
+def leggi_testo(percorso):
+    r = subprocess.run(["curl", "-s", "--compressed", "-m", "30", URL + percorso], capture_output=True, text=True)
+    return r.stdout
 
 
 def leggi(percorso):
-    r = subprocess.run(["curl", "-s", "--compressed", "-m", "30", URL + percorso], capture_output=True, text=True)
     try:
-        return json.loads(r.stdout)
+        return json.loads(leggi_testo(percorso))
     except ValueError:
         return None
 
 
-def esamina(scarica, adesso):
+def onda_ferma_alla_fonte(html, adesso):
+    """Ritorna True solo se e' provato: pagina aggiornata, colonna "Alt. sign" presente e vuota (o -999)
+    in tutte le righe degli ultimi 45 minuti. In ogni caso dubbio (pagina anti-bot, vecchia, diversa) False."""
+    testa, separa, corpo = (html or "").partition("</thead>")
+    colonne = [re.sub(r"<[^>]+>", " ", h) for h in re.findall(r"<th[^>]*>([\s\S]*?)</th>", testa)]
+    i = next((n for n, h in enumerate(colonne) if re.search(r"Alt\.\s*sign", h, re.I)), None)
+    if not separa or i is None:
+        return False
+    righe = []
+    for tr in re.findall(r"<tr>([\s\S]*?)</tr>", corpo):
+        c = [re.sub(r"<[^>]*>", "", x).strip() for x in re.findall(r"<td[^>]*>([\s\S]*?)</td>", tr)]
+        try:                                      # data in ora solare (UTC+1)
+            t = dt.datetime.strptime(c[0][:16], "%Y-%m-%d %H:%M").replace(tzinfo=dt.timezone(dt.timedelta(hours=1)))
+            righe.append((t, c[i]))
+        except (IndexError, ValueError):
+            continue
+    if not righe or (adesso - max(t for t, _ in righe)).total_seconds() > PAGINA_VECCHIA_MIN * 60:
+        return False
+    recenti = [v for t, v in righe if (adesso - t).total_seconds() <= ONDA_VECCHIA_MIN * 60]
+    if len(recenti) < 3:
+        return False
+
+    def manca(v):
+        if not v:
+            return True
+        try:
+            return float(v.replace(",", ".")) < 0
+        except ValueError:
+            return False
+    return all(manca(v) for v in recenti)
+
+
+def esamina(scarica, adesso, pagina=leggi_testo, avvisi=None):
     errori = []
     J = scarica("/adesso")
     if not isinstance(J, dict) or "zone" not in J:
@@ -36,7 +75,10 @@ def esamina(scarica, adesso):
                 errori.append(f"Dati in diretta: marea {nome} non disponibile")
         for k, nome in (("onda", "onda"), ("pressione", "pressione")):
             if not (J.get(k) or {}).get("disponibile"):
-                errori.append(f"Dati in diretta: {nome} non disponibile")
+                if k == "onda" and avvisi is not None and onda_ferma_alla_fonte(pagina("/misure/Piattaforma"), adesso):
+                    avvisi.append("Dati in diretta: onda ferma alla fonte (Piattaforma CNR senza misura)")
+                else:
+                    errori.append(f"Dati in diretta: {nome} non disponibile")
     S = scarica("/allerta/stato")
     if not isinstance(S, dict) or not S.get("versione"):
         errori.append("Allerte: stato non leggibile")
@@ -59,10 +101,13 @@ def esamina(scarica, adesso):
     return errori
 
 
-def controlla(scarica=leggi, orologio=lambda: dt.datetime.now(dt.timezone.utc), pausa=PAUSA):
+def controlla(scarica=leggi, orologio=lambda: dt.datetime.now(dt.timezone.utc), pausa=PAUSA,
+              pagina=leggi_testo, avvisi=None):
     """Un errore vale solo se resta fino all'ultimo tentativo."""
     for i in range(TENTATIVI):
-        errori = esamina(scarica, orologio())
+        if avvisi is not None:
+            avvisi.clear()                    # valgono quelli dell'ultimo tentativo
+        errori = esamina(scarica, orologio(), pagina, avvisi)
         if not errori:
             break
         if i < TENTATIVI - 1:
@@ -71,7 +116,10 @@ def controlla(scarica=leggi, orologio=lambda: dt.datetime.now(dt.timezone.utc), 
 
 
 if __name__ == "__main__":
-    E = controlla()
+    A = []
+    E = controlla(avvisi=A)
+    for a in A:
+        print("::warning::" + a)
     for e in E:
         print("::error::" + e)
     print(f"controlla_dirette: {len(E)} problemi" if E else "controlla_dirette: dati in diretta e allerte regolari")
