@@ -6,7 +6,7 @@
  "zone": "Malamocco · Valgrande · San Leonardo · Fisolo · Alberoni",
  "verdetto": {
   "colore": "giallo",
-  "testo": "Vento da 27° NNE · Bora. Media delle 4 zone di pesca: 8,7–12,2 nodi, raffiche medie fino a 16,4. Marea crescente dalle 15:00 alla massima delle 21:25. Marea calante dalle 21:25 alla minima delle 02:10. (Orari marea: previsione CPSM; previsione CPSM emessa 03/12 17:00, 55 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Vento da 27° NNE · Bora. Media delle 4 zone di pesca: 8,7–12,2 nodi, raffiche medie fino a 16,4. Marea crescente dalle 15:00 alla massima delle 21:25. Marea calante dalle 21:25 alla minima delle 02:10. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "giallo",
@@ -31,8 +31,8 @@
     "stima": 8.7,
     "raff": 12.2,
     "marea": "↑",
-    "cm_h": 14.9,
-    "corr": 0.85,
+    "cm_h": 15.7,
+    "corr": 0.9,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -43,8 +43,8 @@
     "stima": 12.2,
     "raff": 15.6,
     "marea": "↑",
-    "cm_h": 12.9,
-    "corr": 0.84,
+    "cm_h": 13.7,
+    "corr": 0.89,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -55,8 +55,8 @@
     "stima": 11.9,
     "raff": 16.4,
     "marea": "↑",
-    "cm_h": 9.9,
-    "corr": 0.71,
+    "cm_h": 10.7,
+    "corr": 0.76,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -67,8 +67,8 @@
     "stima": 10.7,
     "raff": 15.3,
     "marea": "↑",
-    "cm_h": 3.7,
-    "corr": 0.44,
+    "cm_h": 4.4,
+    "corr": 0.49,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -656,20 +656,20 @@
    {
     "tipo": "max",
     "ora": "04/12 20:30",
-    "cm": 35,
+    "cm": 40,
     "astro_ora": "20:32",
     "astro_cm": 43,
-    "diff_cm": -8,
+    "diff_cm": -3,
     "diff_min": -2,
     "min_curva": -210
    },
    {
     "tipo": "min",
     "ora": "05/12 01:25",
-    "cm": 10,
+    "cm": 5,
     "astro_ora": "01:22",
     "astro_cm": 21,
-    "diff_cm": -11,
+    "diff_cm": -16,
     "diff_min": 2,
     "min_curva": 85
    },
@@ -686,10 +686,10 @@
    {
     "tipo": "min",
     "ora": "05/12 15:00",
-    "cm": -25,
+    "cm": -30,
     "astro_ora": "15:02",
     "astro_cm": -5,
-    "diff_cm": -20,
+    "diff_cm": -25,
     "diff_min": -2,
     "min_curva": 900
    },
@@ -714,12 +714,12 @@
     "min_curva": 1570
    }
   ],
-  "cpsm_emessa": "03/12 17:00",
+  "cpsm_emessa": "04/12 10:30",
   "fonte_fase": "previsione CPSM",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 55,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 37,
   "ferma": false,
-  "vel_max": 14.9,
+  "vel_max": 15.7,
   "sequenza": [
    {
     "da": "04/12 20:32",
@@ -948,131 +948,131 @@
   "curva_cpsm": [
    [
     960,
-    -20.0
+    -24.2
    ],
    [
     970,
-    -18.2
+    -22.3
    ],
    [
     980,
-    -16.9
+    -20.9
    ],
    [
     990,
-    -14.6
+    -18.4
    ],
    [
     1000,
-    -13.3
+    -17.0
    ],
    [
     1010,
-    -10.9
+    -14.5
    ],
    [
     1020,
-    -8.6
+    -12.0
    ],
    [
     1030,
-    -6.3
+    -9.6
    ],
    [
     1040,
-    -4.0
+    -7.1
    ],
    [
     1050,
-    -1.6
+    -4.7
    ],
    [
     1060,
-    0.7
+    -2.2
    ],
    [
     1070,
-    3.0
+    0.2
    ],
    [
     1080,
-    5.3
+    2.7
    ],
    [
     1090,
-    8.7
+    6.1
    ],
    [
     1100,
-    11.0
+    8.6
    ],
    [
     1110,
-    13.3
+    11.0
    ],
    [
     1120,
-    15.6
+    13.5
    ],
    [
     1130,
-    18.0
+    16.0
    ],
    [
     1140,
-    20.3
+    18.4
    ],
    [
     1150,
-    22.6
+    20.9
    ],
    [
     1160,
-    24.8
+    23.2
    ],
    [
     1170,
-    26.3
+    24.8
    ],
    [
     1180,
-    28.6
+    27.2
    ],
    [
     1190,
-    29.9
+    28.7
    ],
    [
     1200,
-    32.1
+    31.0
    ],
    [
     1210,
-    33.5
+    32.5
    ],
    [
     1220,
-    34.8
+    34.0
    ],
    [
     1230,
-    36.1
+    35.4
    ],
    [
     1240,
-    37.5
+    36.9
    ],
    [
     1250,
-    37.8
+    37.4
    ],
    [
     1260,
-    39.2
+    38.8
    ],
    [
     1270,
-    39.5
+    39.3
    ],
    [
     1280,
@@ -1151,19 +1151,19 @@
   "velocita": [
    {
     "ora": "18:00",
-    "cm_h": 14.9
+    "cm_h": 15.7
    },
    {
     "ora": "19:00",
-    "cm_h": 12.9
+    "cm_h": 13.7
    },
    {
     "ora": "20:00",
-    "cm_h": 9.9
+    "cm_h": 10.7
    },
    {
     "ora": "21:00",
-    "cm_h": 3.7
+    "cm_h": 4.4
    },
    {
     "ora": "22:00",
@@ -1179,111 +1179,111 @@
    "curva": [
     [
      1020,
-     -7.2
+     -10.4
     ],
     [
      1030,
-     -5.1
+     -8.1
     ],
     [
      1040,
-     -2.8
+     -5.8
     ],
     [
      1050,
-     -0.7
+     -3.5
     ],
     [
      1060,
-     1.5
+     -1.2
     ],
     [
      1070,
-     3.6
+     1.1
     ],
     [
      1080,
-     6.6
+     4.1
     ],
     [
      1090,
-     9.0
+     6.7
     ],
     [
      1100,
-     11.2
+     8.9
     ],
     [
      1110,
-     13.3
+     11.2
     ],
     [
      1120,
-     15.5
+     13.6
     ],
     [
      1130,
-     17.7
+     15.9
     ],
     [
      1140,
-     19.9
+     18.2
     ],
     [
      1150,
-     22.0
+     20.4
     ],
     [
      1160,
-     23.6
+     22.1
     ],
     [
      1170,
-     25.5
+     24.1
     ],
     [
      1180,
-     27.1
+     25.8
     ],
     [
      1190,
-     28.8
+     27.7
     ],
     [
      1200,
-     30.4
+     29.4
     ],
     [
      1210,
-     31.7
+     30.8
     ],
     [
      1220,
-     32.9
+     32.2
     ],
     [
      1230,
-     34.1
+     33.5
     ],
     [
      1240,
-     35.0
+     34.5
     ],
     [
      1250,
-     35.7
+     35.3
     ],
     [
      1260,
-     36.6
+     36.3
     ],
     [
      1270,
-     36.8
+     36.7
     ],
     [
      1280,
-     37.0
+     37.1
     ],
     [
      1290,
@@ -1319,7 +1319,7 @@
     ],
     [
      1370,
-     30.2
+     30.1
     ],
     [
      1380,
@@ -1361,7 +1361,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "04/12/2026 10:16"
  },
  "correnti": {
   "ore": [
@@ -1377,19 +1378,19 @@
     "canale": "Bocca di Malamocco",
     "valori": [
      {
-      "ms": 0.85,
+      "ms": 0.9,
       "verso": "entra"
      },
      {
-      "ms": 0.84,
+      "ms": 0.89,
       "verso": "entra"
      },
      {
-      "ms": 0.71,
+      "ms": 0.76,
       "verso": "entra"
      },
      {
-      "ms": 0.44,
+      "ms": 0.49,
       "verso": "entra"
      },
      {
@@ -1406,23 +1407,23 @@
     "canale": "C. Malamocco Marghera",
     "valori": [
      {
-      "ms": 0.62,
+      "ms": 0.66,
       "verso": "entra"
      },
      {
-      "ms": 0.63,
+      "ms": 0.66,
       "verso": "entra"
      },
      {
-      "ms": 0.54,
+      "ms": 0.57,
       "verso": "entra"
      },
      {
-      "ms": 0.35,
+      "ms": 0.39,
       "verso": "entra"
      },
      {
-      "ms": 0.08,
+      "ms": 0.07,
       "verso": "esce"
      },
      {
@@ -1435,19 +1436,19 @@
     "canale": "C. Rocchetta",
     "valori": [
      {
-      "ms": 0.54,
+      "ms": 0.57,
       "verso": "entra"
      },
      {
-      "ms": 0.54,
+      "ms": 0.57,
       "verso": "entra"
      },
      {
-      "ms": 0.45,
+      "ms": 0.48,
       "verso": "entra"
      },
      {
-      "ms": 0.28,
+      "ms": 0.31,
       "verso": "entra"
      },
      {
@@ -1464,19 +1465,19 @@
     "canale": "C. Fisolo",
     "valori": [
      {
-      "ms": 0.4,
+      "ms": 0.42,
       "verso": "entra"
      },
      {
-      "ms": 0.39,
+      "ms": 0.41,
       "verso": "entra"
      },
      {
-      "ms": 0.32,
+      "ms": 0.35,
       "verso": "entra"
      },
      {
-      "ms": 0.19,
+      "ms": 0.22,
       "verso": "entra"
      },
      {
@@ -1493,19 +1494,19 @@
     "canale": "C. Darsena San Leonardo",
     "valori": [
      {
-      "ms": 0.31,
-      "verso": "entra"
-     },
-     {
       "ms": 0.33,
       "verso": "entra"
      },
      {
-      "ms": 0.29,
+      "ms": 0.35,
       "verso": "entra"
      },
      {
-      "ms": 0.2,
+      "ms": 0.31,
+      "verso": "entra"
+     },
+     {
+      "ms": 0.22,
       "verso": "entra"
      },
      {
@@ -1735,13 +1736,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "04/12 08:20",
-    "valore": "5,3"
+    "ora": "04/12 10:10",
+    "valore": "5,9"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "04/12 08:15",
-    "valore": "1,6"
+    "ora": "04/12 10:10",
+    "valore": "6,9"
    }
   ],
   "aria_acqua": [
@@ -1908,7 +1909,7 @@
      ],
      "Fisolo": [
       0.2,
-      0.36
+      0.35
      ],
      "C. Petroli · Fusina": [
       0.23,
@@ -2048,7 +2049,7 @@
     {
      "tipo": "min",
      "ora": "05/12 15:00",
-     "cm": -25,
+     "cm": -30,
      "dentro": false
     },
     {
@@ -2065,7 +2066,7 @@
     }
    ],
    "ferma": false,
-   "vecchia_h": 55,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": true
