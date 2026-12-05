@@ -6,26 +6,31 @@
  "zone": "Malamocco · Valgrande · San Leonardo · Fisolo · Alberoni",
  "verdetto": {
   "colore": "verde",
-  "testo": "Andamento: giallo 12 → verde dalle 13 → giallo dalle 17. Vento da 13° NNE · Tramontana. Media delle 4 zone di pesca: 4,6–7,6 nodi, raffiche medie fino a 10,9. Marea calante dalle 07:50 alla minima delle 15:00. Marea crescente dalle 15:00 alla massima delle 21:25. (Orari marea: previsione CPSM.)",
+  "testo": "Andamento: verde 12–15 → giallo dalle 16 → verde dalle 17 → giallo dalle 18. Vento da 15° NNE · Tramontana in rotazione a 38° NE · Bora. Media delle 4 zone di pesca: 4,9–7,0 nodi, raffiche medie fino a 10,4. Marea calante dalle 07:50 alla minima delle 15:00. Marea crescente dalle 15:00 alla massima delle 21:25. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
-    "colore": "giallo",
+    "colore": "verde",
     "da": "12",
-    "a": "12"
+    "a": "15"
    },
    {
-    "colore": "verde",
-    "da": "13",
+    "colore": "giallo",
+    "da": "16",
     "a": "16"
    },
    {
-    "colore": "giallo",
+    "colore": "verde",
     "da": "17",
+    "a": "17"
+   },
+   {
+    "colore": "giallo",
+    "da": "18",
     "a": "18"
    }
   ],
-  "andamento_txt": "giallo 12 → verde dalle 13 → giallo dalle 17",
-  "nota": "Semaforo = media delle zone Malamocco · Valgrande, San Leonardo · Melison, Fisolo, Bocca · Alberoni (non la zona peggiore). Ore con semaforo peggiore: 12, 17, 18."
+  "andamento_txt": "verde 12–15 → giallo dalle 16 → verde dalle 17 → giallo dalle 18",
+  "nota": "Semaforo = media delle zone Malamocco · Valgrande, San Leonardo · Melison, Fisolo, Bocca · Alberoni (non la zona peggiore). Ore con semaforo peggiore: 16, 18."
  },
  "striscia": {
   "zone": [
@@ -37,9 +42,9 @@
   "ore": [
    {
     "ora": "12",
-    "sem": "giallo",
-    "stima": 7.2,
-    "raff": 10.8,
+    "sem": "verde",
+    "stima": 6.3,
+    "raff": 10.4,
     "marea": "↓",
     "cm_h": -18.5,
     "corr": 1.14,
@@ -50,8 +55,8 @@
    {
     "ora": "13",
     "sem": "verde",
-    "stima": 4.6,
-    "raff": 7.8,
+    "stima": 4.9,
+    "raff": 7.0,
     "marea": "↓",
     "cm_h": -14.5,
     "corr": 1.0,
@@ -62,8 +67,8 @@
    {
     "ora": "14",
     "sem": "verde",
-    "stima": 4.9,
-    "raff": 7.5,
+    "stima": 5.7,
+    "raff": 8.8,
     "marea": "↓",
     "cm_h": -8.5,
     "corr": 0.68,
@@ -74,8 +79,8 @@
    {
     "ora": "15",
     "sem": "verde",
-    "stima": 5.1,
-    "raff": 8.4,
+    "stima": 5.7,
+    "raff": 9.0,
     "marea": "≈",
     "cm_h": 0.2,
     "corr": 0.26,
@@ -85,9 +90,9 @@
    },
    {
     "ora": "16",
-    "sem": "verde",
-    "stima": 6.4,
-    "raff": 8.4,
+    "sem": "giallo",
+    "stima": 6.5,
+    "raff": 10.2,
     "marea": "↑",
     "cm_h": 8.9,
     "corr": 0.35,
@@ -97,9 +102,9 @@
    },
    {
     "ora": "17",
-    "sem": "giallo",
-    "stima": 6.7,
-    "raff": 9.4,
+    "sem": "verde",
+    "stima": 5.9,
+    "raff": 9.3,
     "marea": "↑",
     "cm_h": 12.9,
     "corr": 0.69,
@@ -110,8 +115,8 @@
    {
     "ora": "18",
     "sem": "giallo",
-    "stima": 7.6,
-    "raff": 10.9,
+    "stima": 7.0,
+    "raff": 10.1,
     "marea": "↑",
     "cm_h": 14.9,
     "corr": 0.85,
@@ -132,239 +137,260 @@
   "Malamocco · Valgrande": [
    {
     "ora": "12:00",
-    "dir": "13° NNE",
+    "dir": "15° NNE",
     "nome": "Tramontana",
-    "dir_g": 13,
-    "stima": 7.4,
-    "corr": 1.4,
+    "dir_g": 15,
+    "stima": 6.8,
+    "corr": 1.6,
     "sem": "giallo",
-    "d2": 6.0,
+    "d2": 5.2,
     "i2": 6.6,
-    "raff": 10.9,
-    "raff_d2": 9.3,
-    "ec": 4.6,
+    "raff": 10.5,
+    "raff_d2": 8.7,
+    "ec": 4.8,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 9.1,
+    "ec_c": 9.3,
     "prudenza": false,
-    "ar": 7.6,
-    "raff_ar": 10.1,
-    "dir_ar": 6
+    "ar": 8.1,
+    "raff_ar": 12.1,
+    "dir_ar": 17
    },
    {
     "ora": "13:00",
-    "dir": "14° NNE",
+    "dir": "0° N",
     "nome": "Tramontana",
-    "dir_g": 14,
-    "stima": 4.8,
-    "corr": 0.0,
-    "sem": "verde",
-    "d2": 4.8,
-    "i2": 7.6,
-    "raff": 8.2,
-    "raff_d2": 8.2,
-    "ec": 3.8,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.2,
-    "prudenza": false,
-    "ar": 6.4,
-    "raff_ar": 9.7,
-    "dir_ar": 12
-   },
-   {
-    "ora": "14:00",
-    "dir": "25° NNE",
-    "nome": "Bora",
-    "dir_g": 25,
+    "dir_g": 360,
     "stima": 5.1,
     "corr": 0.0,
     "sem": "verde",
     "d2": 5.1,
-    "i2": 7.0,
-    "raff": 7.9,
-    "raff_d2": 6.8,
-    "ec": 3.3,
+    "i2": 8.6,
+    "raff": 7.2,
+    "raff_d2": 7.2,
+    "ec": 4.3,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.7,
+    "ec_c": 7.7,
     "prudenza": false,
-    "ar": 6.4,
-    "raff_ar": 9.3,
-    "dir_ar": 31
-   },
-   {
-    "ora": "15:00",
-    "dir": "32° NNE",
-    "nome": "Bora",
-    "dir_g": 32,
-    "stima": 5.5,
-    "corr": 0.0,
-    "sem": "verde",
-    "d2": 5.5,
-    "i2": 6.6,
-    "raff": 9.1,
-    "raff_d2": 8.0,
-    "ec": 2.7,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.1,
-    "prudenza": false,
-    "ar": 6.6,
-    "raff_ar": 8.6,
-    "dir_ar": 15
-   },
-   {
-    "ora": "16:00",
-    "dir": "15° NNE",
-    "nome": "Tramontana",
-    "dir_g": 15,
-    "stima": 6.6,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 6.6,
-    "i2": 7.2,
-    "raff": 8.6,
-    "raff_d2": 8.6,
-    "ec": 2.8,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.2,
-    "prudenza": false,
-    "ar": 7.2,
-    "raff_ar": 10.3,
+    "ar": 10.8,
+    "raff_ar": 14.2,
     "dir_ar": 49
    },
    {
-    "ora": "17:00",
-    "dir": "20° NNE",
-    "nome": "Tramontana",
-    "dir_g": 20,
-    "stima": 6.8,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 6.8,
-    "i2": 8.0,
-    "raff": 9.5,
-    "raff_d2": 9.5,
-    "ec": 3.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.8,
-    "prudenza": false,
-    "ar": 7.6,
-    "raff_ar": 11.1,
-    "dir_ar": 40
-   },
-   {
-    "ora": "18:00",
+    "ora": "14:00",
     "dir": "27° NNE",
     "nome": "Bora",
     "dir_g": 27,
-    "stima": 7.7,
+    "stima": 5.9,
     "corr": 0.0,
-    "sem": "giallo",
-    "d2": 7.7,
-    "i2": 10.1,
-    "raff": 11.2,
-    "raff_d2": 10.1,
+    "sem": "verde",
+    "d2": 5.9,
+    "i2": 8.0,
+    "raff": 9.5,
+    "raff_d2": 8.4,
     "ec": 4.1,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.5,
     "prudenza": false,
-    "ar": 6.5,
-    "raff_ar": 9.7,
-    "dir_ar": 37
+    "ar": 13.1,
+    "raff_ar": 16.7,
+    "dir_ar": 66
+   },
+   {
+    "ora": "15:00",
+    "dir": "27° NNE",
+    "nome": "Bora",
+    "dir_g": 27,
+    "stima": 5.9,
+    "corr": 0.0,
+    "sem": "verde",
+    "d2": 5.9,
+    "i2": 8.6,
+    "raff": 9.8,
+    "raff_d2": 8.7,
+    "ec": 4.0,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.4,
+    "prudenza": false,
+    "ar": 10.3,
+    "raff_ar": 16.9,
+    "dir_ar": 25
+   },
+   {
+    "ora": "16:00",
+    "dir": "30° NNE",
+    "nome": "Bora",
+    "dir_g": 30,
+    "stima": 6.5,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 6.5,
+    "i2": 8.7,
+    "raff": 10.6,
+    "raff_d2": 9.5,
+    "ec": 4.1,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.5,
+    "prudenza": false,
+    "ar": 12.1,
+    "raff_ar": 15.6,
+    "dir_ar": 64
+   },
+   {
+    "ora": "17:00",
+    "dir": "33° NNE",
+    "nome": "Bora",
+    "dir_g": 33,
+    "stima": 5.8,
+    "corr": 0.0,
+    "sem": "verde",
+    "d2": 5.8,
+    "i2": 9.3,
+    "raff": 9.5,
+    "raff_d2": 8.4,
+    "ec": 4.1,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.5,
+    "prudenza": false,
+    "ar": 10.5,
+    "raff_ar": 17.5,
+    "dir_ar": 55
+   },
+   {
+    "ora": "18:00",
+    "dir": "38° NE",
+    "nome": "Bora",
+    "dir_g": 38,
+    "stima": 6.9,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 6.9,
+    "i2": 11.3,
+    "raff": 9.8,
+    "raff_d2": 8.7,
+    "ec": 4.2,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.6,
+    "prudenza": false,
+    "ar": 14.0,
+    "raff_ar": 18.1,
+    "dir_ar": 58
    }
   ],
   "San Leonardo · Melison": [
    {
     "ora": "12:00",
-    "dir": "20° NNE",
+    "dir": "18° NNE",
     "nome": "Tramontana",
-    "dir_g": 20,
-    "stima": 6.5,
-    "corr": 1.3,
-    "sem": "giallo",
-    "d2": 5.2,
+    "dir_g": 18,
+    "stima": 5.5,
+    "corr": 1.2,
+    "sem": "verde",
+    "d2": 4.3,
     "i2": 6.2,
-    "raff": 9.8,
-    "raff_d2": 8.2,
-    "ec": 4.6,
+    "raff": 9.6,
+    "raff_d2": 7.8,
+    "ec": 4.8,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 9.1,
+    "ec_c": 9.3,
     "prudenza": false,
-    "ar": 7.0,
-    "raff_ar": 9.3,
-    "dir_ar": 14
+    "ar": 8.1,
+    "raff_ar": 10.5,
+    "dir_ar": 352
    },
    {
     "ora": "13:00",
-    "dir": "22° NNE",
+    "dir": "10° N",
     "nome": "Tramontana",
-    "dir_g": 22,
-    "stima": 4.2,
+    "dir_g": 10,
+    "stima": 4.5,
     "corr": 0.0,
     "sem": "verde",
-    "d2": 4.2,
-    "i2": 7.2,
-    "raff": 6.8,
-    "raff_d2": 6.8,
-    "ec": 3.8,
+    "d2": 4.5,
+    "i2": 8.0,
+    "raff": 6.0,
+    "raff_d2": 6.0,
+    "ec": 4.3,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.2,
+    "ec_c": 7.7,
     "prudenza": false,
-    "ar": 6.3,
-    "raff_ar": 9.1,
-    "dir_ar": 26
+    "ar": 8.5,
+    "raff_ar": 11.3,
+    "dir_ar": 45
    },
    {
     "ora": "14:00",
-    "dir": "16° NNE",
+    "dir": "20° NNE",
     "nome": "Tramontana",
-    "dir_g": 16,
-    "stima": 4.2,
+    "dir_g": 20,
+    "stima": 5.2,
     "corr": 0.0,
     "sem": "verde",
-    "d2": 4.2,
-    "i2": 6.8,
-    "raff": 5.4,
-    "raff_d2": 5.4,
-    "ec": 3.3,
+    "d2": 5.2,
+    "i2": 7.4,
+    "raff": 7.0,
+    "raff_d2": 7.0,
+    "ec": 4.1,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.7,
+    "ec_c": 7.5,
     "prudenza": false,
-    "ar": 5.7,
-    "raff_ar": 8.6,
-    "dir_ar": 16
+    "ar": 13.2,
+    "raff_ar": 16.7,
+    "dir_ar": 66
    },
    {
     "ora": "15:00",
-    "dir": "40° NE",
+    "dir": "31° NNE",
     "nome": "Bora",
-    "dir_g": 40,
-    "stima": 4.6,
+    "dir_g": 31,
+    "stima": 5.0,
     "corr": 0.0,
     "sem": "verde",
-    "d2": 4.6,
-    "i2": 6.0,
-    "raff": 6.4,
-    "raff_d2": 6.4,
-    "ec": 2.7,
+    "d2": 5.0,
+    "i2": 7.8,
+    "raff": 6.8,
+    "raff_d2": 6.8,
+    "ec": 4.0,
     "riparo": true,
     "ripiego": null,
-    "ec_c": 6.1,
+    "ec_c": 7.4,
     "prudenza": false,
-    "ar": 6.2,
-    "raff_ar": 8.0,
+    "ar": 8.6,
+    "raff_ar": 17.1,
     "dir_ar": 13
    },
    {
     "ora": "16:00",
+    "dir": "36° NE",
+    "nome": "Bora",
+    "dir_g": 36,
+    "stima": 6.3,
+    "corr": 0.0,
+    "sem": "verde",
+    "d2": 6.3,
+    "i2": 8.0,
+    "raff": 8.6,
+    "raff_d2": 8.6,
+    "ec": 4.1,
+    "riparo": true,
+    "ripiego": null,
+    "ec_c": 7.5,
+    "prudenza": false,
+    "ar": 10.6,
+    "raff_ar": 13.6,
+    "dir_ar": 66
+   },
+   {
+    "ora": "17:00",
     "dir": "25° NNE",
     "nome": "Bora",
     "dir_g": 25,
@@ -372,357 +398,336 @@
     "corr": 0.0,
     "sem": "verde",
     "d2": 5.6,
-    "i2": 6.6,
-    "raff": 7.2,
-    "raff_d2": 7.2,
-    "ec": 2.8,
-    "riparo": true,
-    "ripiego": null,
-    "ec_c": 6.2,
-    "prudenza": false,
-    "ar": 4.6,
-    "raff_ar": 8.0,
-    "dir_ar": 15
-   },
-   {
-    "ora": "17:00",
-    "dir": "14° NNE",
-    "nome": "Tramontana",
-    "dir_g": 14,
-    "stima": 6.2,
-    "corr": 0.0,
-    "sem": "verde",
-    "d2": 6.2,
-    "i2": 7.6,
-    "raff": 8.6,
-    "raff_d2": 8.6,
-    "ec": 3.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.8,
-    "prudenza": false,
-    "ar": 4.8,
-    "raff_ar": 6.0,
-    "dir_ar": 346
-   },
-   {
-    "ora": "18:00",
-    "dir": "24° NNE",
-    "nome": "Bora",
-    "dir_g": 24,
-    "stima": 7.2,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 7.2,
-    "i2": 8.7,
-    "raff": 9.1,
-    "raff_d2": 9.1,
+    "i2": 8.4,
+    "raff": 8.0,
+    "raff_d2": 8.0,
     "ec": 4.1,
     "riparo": true,
     "ripiego": null,
     "ec_c": 7.5,
     "prudenza": false,
-    "ar": 4.1,
-    "raff_ar": 6.4,
-    "dir_ar": 8
+    "ar": 9.3,
+    "raff_ar": 16.7,
+    "dir_ar": 54
+   },
+   {
+    "ora": "18:00",
+    "dir": "32° NNE",
+    "nome": "Bora",
+    "dir_g": 32,
+    "stima": 6.6,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 6.6,
+    "i2": 10.3,
+    "raff": 8.6,
+    "raff_d2": 8.6,
+    "ec": 4.2,
+    "riparo": true,
+    "ripiego": null,
+    "ec_c": 7.6,
+    "prudenza": false,
+    "ar": 11.4,
+    "raff_ar": 15.0,
+    "dir_ar": 55
    }
   ],
   "Fisolo": [
    {
     "ora": "12:00",
-    "dir": "14° NNE",
+    "dir": "15° NNE",
     "nome": "Tramontana",
-    "dir_g": 14,
-    "stima": 7.0,
-    "corr": 1.4,
-    "sem": "giallo",
-    "d2": 5.6,
+    "dir_g": 15,
+    "stima": 5.9,
+    "corr": 1.3,
+    "sem": "verde",
+    "d2": 4.6,
     "i2": 6.8,
-    "raff": 10.2,
-    "raff_d2": 8.6,
-    "ec": 4.6,
+    "raff": 10.0,
+    "raff_d2": 8.2,
+    "ec": 4.8,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 9.1,
+    "ec_c": 9.3,
     "prudenza": false,
-    "ar": 6.8,
-    "raff_ar": 9.7,
-    "dir_ar": 3
+    "ar": 8.6,
+    "raff_ar": 10.9,
+    "dir_ar": 18
    },
    {
     "ora": "13:00",
-    "dir": "13° NNE",
+    "dir": "7° N",
     "nome": "Tramontana",
-    "dir_g": 13,
-    "stima": 4.4,
+    "dir_g": 7,
+    "stima": 4.9,
     "corr": 0.0,
     "sem": "verde",
-    "d2": 4.4,
-    "i2": 7.6,
-    "raff": 7.0,
-    "raff_d2": 7.0,
-    "ec": 3.8,
+    "d2": 4.9,
+    "i2": 8.2,
+    "raff": 6.2,
+    "raff_d2": 6.2,
+    "ec": 4.3,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.2,
+    "ec_c": 7.7,
     "prudenza": false,
-    "ar": 5.3,
-    "raff_ar": 8.7,
-    "dir_ar": 28
+    "ar": 9.1,
+    "raff_ar": 11.9,
+    "dir_ar": 40
    },
    {
     "ora": "14:00",
-    "dir": "23° NNE",
+    "dir": "24° NNE",
     "nome": "Bora",
-    "dir_g": 23,
-    "stima": 5.1,
+    "dir_g": 24,
+    "stima": 5.3,
     "corr": 0.0,
     "sem": "verde",
-    "d2": 5.1,
-    "i2": 6.8,
-    "raff": 7.7,
-    "raff_d2": 6.6,
-    "ec": 3.3,
+    "d2": 5.3,
+    "i2": 7.8,
+    "raff": 8.1,
+    "raff_d2": 7.0,
+    "ec": 4.1,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.7,
+    "ec_c": 7.5,
     "prudenza": false,
-    "ar": 5.7,
-    "raff_ar": 7.8,
-    "dir_ar": 28
+    "ar": 13.5,
+    "raff_ar": 17.1,
+    "dir_ar": 69
+   },
+   {
+    "ora": "15:00",
+    "dir": "28° NNE",
+    "nome": "Bora",
+    "dir_g": 28,
+    "stima": 5.3,
+    "corr": 0.0,
+    "sem": "verde",
+    "d2": 5.3,
+    "i2": 8.4,
+    "raff": 8.5,
+    "raff_d2": 7.4,
+    "ec": 4.0,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.4,
+    "prudenza": false,
+    "ar": 9.7,
+    "raff_ar": 17.1,
+    "dir_ar": 25
+   },
+   {
+    "ora": "16:00",
+    "dir": "31° NNE",
+    "nome": "Bora",
+    "dir_g": 31,
+    "stima": 6.4,
+    "corr": 0.0,
+    "sem": "verde",
+    "d2": 6.4,
+    "i2": 8.6,
+    "raff": 10.4,
+    "raff_d2": 9.3,
+    "ec": 4.1,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.5,
+    "prudenza": false,
+    "ar": 12.4,
+    "raff_ar": 15.7,
+    "dir_ar": 73
+   },
+   {
+    "ora": "17:00",
+    "dir": "30° NNE",
+    "nome": "Bora",
+    "dir_g": 30,
+    "stima": 5.8,
+    "corr": 0.0,
+    "sem": "verde",
+    "d2": 5.8,
+    "i2": 9.1,
+    "raff": 9.3,
+    "raff_d2": 8.2,
+    "ec": 4.1,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.5,
+    "prudenza": false,
+    "ar": 7.9,
+    "raff_ar": 16.5,
+    "dir_ar": 50
+   },
+   {
+    "ora": "18:00",
+    "dir": "39° NE",
+    "nome": "Bora",
+    "dir_g": 39,
+    "stima": 7.0,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 7.0,
+    "i2": 11.1,
+    "raff": 10.0,
+    "raff_d2": 8.9,
+    "ec": 4.2,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.6,
+    "prudenza": false,
+    "ar": 12.1,
+    "raff_ar": 15.7,
+    "dir_ar": 58
+   }
+  ],
+  "Bocca · Alberoni": [
+   {
+    "ora": "12:00",
+    "dir": "17° NNE",
+    "nome": "Tramontana",
+    "dir_g": 17,
+    "stima": 7.2,
+    "corr": 1.7,
+    "sem": "giallo",
+    "d2": 5.5,
+    "i2": 6.8,
+    "raff": 11.5,
+    "raff_d2": 9.7,
+    "ec": 4.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 9.3,
+    "prudenza": false,
+    "ar": 7.6,
+    "raff_ar": 13.8,
+    "dir_ar": 19
+   },
+   {
+    "ora": "13:00",
+    "dir": "0° N",
+    "nome": "Tramontana",
+    "dir_g": 360,
+    "stima": 5.2,
+    "corr": 0.0,
+    "sem": "verde",
+    "d2": 5.2,
+    "i2": 8.6,
+    "raff": 8.6,
+    "raff_d2": 8.6,
+    "ec": 4.3,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.7,
+    "prudenza": false,
+    "ar": 11.7,
+    "raff_ar": 15.4,
+    "dir_ar": 51
+   },
+   {
+    "ora": "14:00",
+    "dir": "32° NNE",
+    "nome": "Bora",
+    "dir_g": 32,
+    "stima": 6.2,
+    "corr": 0.0,
+    "sem": "verde",
+    "d2": 6.2,
+    "i2": 8.0,
+    "raff": 10.6,
+    "raff_d2": 9.5,
+    "ec": 4.1,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.5,
+    "prudenza": false,
+    "ar": 13.4,
+    "raff_ar": 17.1,
+    "dir_ar": 69
    },
    {
     "ora": "15:00",
     "dir": "29° NNE",
     "nome": "Bora",
     "dir_g": 29,
-    "stima": 4.9,
+    "stima": 6.4,
     "corr": 0.0,
     "sem": "verde",
-    "d2": 4.9,
-    "i2": 6.4,
-    "raff": 7.9,
-    "raff_d2": 6.8,
-    "ec": 2.7,
+    "d2": 6.4,
+    "i2": 8.6,
+    "raff": 10.8,
+    "raff_d2": 9.7,
+    "ec": 4.0,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.1,
+    "ec_c": 7.4,
     "prudenza": false,
-    "ar": 5.8,
-    "raff_ar": 7.6,
-    "dir_ar": 20
+    "ar": 10.6,
+    "raff_ar": 16.9,
+    "dir_ar": 32
    },
    {
     "ora": "16:00",
-    "dir": "19° NNE",
-    "nome": "Tramontana",
-    "dir_g": 19,
+    "dir": "34° NE",
+    "nome": "Bora",
+    "dir_g": 34,
     "stima": 6.6,
     "corr": 0.0,
     "sem": "giallo",
     "d2": 6.6,
-    "i2": 7.2,
-    "raff": 8.4,
-    "raff_d2": 8.4,
-    "ec": 2.8,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.2,
-    "prudenza": false,
-    "ar": 6.1,
-    "raff_ar": 8.4,
-    "dir_ar": 50
-   },
-   {
-    "ora": "17:00",
-    "dir": "18° NNE",
-    "nome": "Tramontana",
-    "dir_g": 18,
-    "stima": 6.8,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 6.8,
-    "i2": 8.0,
-    "raff": 9.1,
-    "raff_d2": 9.1,
-    "ec": 3.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.8,
-    "prudenza": false,
-    "ar": 5.5,
-    "raff_ar": 8.4,
-    "dir_ar": 23
-   },
-   {
-    "ora": "18:00",
-    "dir": "28° NNE",
-    "nome": "Bora",
-    "dir_g": 28,
-    "stima": 7.7,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 7.7,
-    "i2": 9.9,
-    "raff": 11.0,
-    "raff_d2": 9.9,
+    "i2": 8.7,
+    "raff": 11.4,
+    "raff_d2": 10.3,
     "ec": 4.1,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.5,
     "prudenza": false,
-    "ar": 6.1,
-    "raff_ar": 8.4,
-    "dir_ar": 42
-   }
-  ],
-  "Bocca · Alberoni": [
-   {
-    "ora": "12:00",
-    "dir": "14° NNE",
-    "nome": "Tramontana",
-    "dir_g": 14,
-    "stima": 7.7,
-    "corr": 1.5,
-    "sem": "giallo",
-    "d2": 6.2,
-    "i2": 6.8,
-    "raff": 12.1,
-    "raff_d2": 10.5,
-    "ec": 4.6,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 9.1,
-    "prudenza": false,
-    "ar": 7.5,
-    "raff_ar": 10.9,
-    "dir_ar": 15
-   },
-   {
-    "ora": "13:00",
-    "dir": "16° NNE",
-    "nome": "Tramontana",
-    "dir_g": 16,
-    "stima": 4.9,
-    "corr": 0.0,
-    "sem": "verde",
-    "d2": 4.9,
-    "i2": 7.4,
-    "raff": 9.3,
-    "raff_d2": 9.3,
-    "ec": 3.8,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.2,
-    "prudenza": false,
-    "ar": 7.8,
-    "raff_ar": 12.1,
-    "dir_ar": 22
-   },
-   {
-    "ora": "14:00",
-    "dir": "33° NNE",
-    "nome": "Bora",
-    "dir_g": 33,
-    "stima": 5.3,
-    "corr": 0.0,
-    "sem": "verde",
-    "d2": 5.3,
-    "i2": 7.0,
-    "raff": 8.9,
-    "raff_d2": 7.8,
-    "ec": 3.3,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.7,
-    "prudenza": false,
-    "ar": 6.6,
-    "raff_ar": 10.5,
-    "dir_ar": 40
-   },
-   {
-    "ora": "15:00",
-    "dir": "35° NE",
-    "nome": "Bora",
-    "dir_g": 35,
-    "stima": 5.4,
-    "corr": 0.0,
-    "sem": "verde",
-    "d2": 5.4,
-    "i2": 6.6,
-    "raff": 10.2,
-    "raff_d2": 9.1,
-    "ec": 2.7,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.1,
-    "prudenza": false,
-    "ar": 6.8,
-    "raff_ar": 9.1,
-    "dir_ar": 13
-   },
-   {
-    "ora": "16:00",
-    "dir": "12° NNE",
-    "nome": "Tramontana",
-    "dir_g": 12,
-    "stima": 6.7,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 6.7,
-    "i2": 7.2,
-    "raff": 9.5,
-    "raff_d2": 9.5,
-    "ec": 2.8,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.2,
-    "prudenza": false,
-    "ar": 8.5,
-    "raff_ar": 11.7,
-    "dir_ar": 49
+    "ar": 12.9,
+    "raff_ar": 16.3,
+    "dir_ar": 59
    },
    {
     "ora": "17:00",
-    "dir": "21° NNE",
-    "nome": "Tramontana",
-    "dir_g": 21,
-    "stima": 7.1,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 7.1,
-    "i2": 7.8,
-    "raff": 10.5,
-    "raff_d2": 10.5,
-    "ec": 3.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.8,
-    "prudenza": false,
-    "ar": 8.7,
-    "raff_ar": 14.4,
-    "dir_ar": 34
-   },
-   {
-    "ora": "18:00",
-    "dir": "28° NNE",
+    "dir": "36° NE",
     "nome": "Bora",
-    "dir_g": 28,
-    "stima": 7.7,
+    "dir_g": 36,
+    "stima": 6.3,
     "corr": 0.0,
-    "sem": "giallo",
-    "d2": 7.7,
+    "sem": "verde",
+    "d2": 6.3,
     "i2": 9.7,
-    "raff": 12.2,
-    "raff_d2": 11.1,
+    "raff": 10.6,
+    "raff_d2": 9.5,
     "ec": 4.1,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.5,
     "prudenza": false,
-    "ar": 7.7,
-    "raff_ar": 11.1,
-    "dir_ar": 30
+    "ar": 13.3,
+    "raff_ar": 18.7,
+    "dir_ar": 56
+   },
+   {
+    "ora": "18:00",
+    "dir": "41° NE",
+    "nome": "Bora",
+    "dir_g": 41,
+    "stima": 7.7,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 7.7,
+    "i2": 10.9,
+    "raff": 12.0,
+    "raff_d2": 10.9,
+    "ec": 4.2,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.6,
+    "prudenza": false,
+    "ar": 16.0,
+    "raff_ar": 20.4,
+    "dir_ar": 59
    }
   ]
  },
@@ -734,7 +739,7 @@
  ],
  "testo_riparo": "zona riparata dalla bora: Forecast Lagoon = ICON-D2 senza correzione",
  "ore_ripiego": [],
- "vento_nota": "Nodi. D2 = ICON-D2, 2i = ICON-2i, Raff. = raffiche ICON-D2 corrette (raffiche misurate a Malamocco Porto con vento Bora: ICON-D2 +1,1 nodi, 43 ore verificate; raffiche misurate a Malamocco Porto con vento Tramontana–Maestrale: ICON-D2 +1,6 nodi, 65 ore verificate; stessa correzione del vento; raffiche con vento Tramontana–Maestrale: 6 ore verificate su 10 richieste), EC = ECMWF. Forecast Lagoon = ICON-D2 + correzione — +1,4 / +1,5 nodi: Malamocco · Valgrande: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata, ICON-D2 6–12 nodi con vento Tramontana–Maestrale, 14 ore verificate; +0,0 nodi: Malamocco · Valgrande: fissa pomeriggio (analisi F0 23/11/2026: ICON-D2 del giorno prima nel pomeriggio quasi senza errore (+0,3 / +0,3 / +0,9 nodi), nessuna correzione); ICON-D2 sotto 6 nodi: 17 ore verificate su 40 richieste; +0,0 nodi: Malamocco · Valgrande: fissa pomeriggio (analisi F0 23/11/2026: ICON-D2 del giorno prima nel pomeriggio quasi senza errore (+0,3 / +0,3 / +0,9 nodi), nessuna correzione); ICON-D2 6–12 nodi: 19 ore verificate su 40 richieste; +1,3 / +1,4 nodi: Malamocco · Valgrande: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata, ICON-D2 sotto 6 nodi con vento Tramontana–Maestrale, 48 ore verificate; +0,0 nodi: San Leonardo · Melison con bora: zona riparata dalla bora: Forecast Lagoon = ICON-D2 senza correzione. Misure di verifica: Malamocco · Valgrande = Malamocco Porto (interna, ~3 km dalla bocca, ~1 km dal Canale Valgrande); San Leonardo · Melison, Fisolo, Bocca · Alberoni: nessuna stazione di verifica valida, usano la correzione di Malamocco Porto. Colori sul vento medio arrotondato all'intero: verde fino a 6 nodi, giallo da 7 a 12, rosso da 13 (le raffiche non cambiano il colore).",
+ "vento_nota": "Nodi. D2 = ICON-D2, 2i = ICON-2i, Raff. = raffiche ICON-D2 corrette (raffiche misurate a Malamocco Porto con vento Bora: ICON-D2 +1,1 nodi, 43 ore verificate; raffiche misurate a Malamocco Porto con vento Tramontana–Maestrale: ICON-D2 +1,8 nodi, 70 ore verificate; stessa correzione del vento; raffiche con vento Tramontana–Maestrale: 6 ore verificate su 10 richieste), EC = ECMWF. Forecast Lagoon = ICON-D2 + correzione — da +1,2 a +1,7 nodi: Malamocco · Valgrande: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata, ICON-D2 sotto 6 nodi con vento Tramontana–Maestrale, 49 ore verificate; +0,0 nodi: Malamocco · Valgrande: fissa pomeriggio (analisi F0 23/11/2026: ICON-D2 del giorno prima nel pomeriggio quasi senza errore (+0,3 / +0,3 / +0,9 nodi), nessuna correzione); ICON-D2 sotto 6 nodi: 17 ore verificate su 40 richieste; +0,0 nodi: Malamocco · Valgrande: fissa pomeriggio (analisi F0 23/11/2026: ICON-D2 del giorno prima nel pomeriggio quasi senza errore (+0,3 / +0,3 / +0,9 nodi), nessuna correzione); ICON-D2 6–12 nodi: 19 ore verificate su 40 richieste; +0,0 nodi: San Leonardo · Melison con bora: zona riparata dalla bora: Forecast Lagoon = ICON-D2 senza correzione. Misure di verifica: Malamocco · Valgrande = Malamocco Porto (interna, ~3 km dalla bocca, ~1 km dal Canale Valgrande); San Leonardo · Melison, Fisolo, Bocca · Alberoni: nessuna stazione di verifica valida, usano la correzione di Malamocco Porto. Colori sul vento medio arrotondato all'intero: verde fino a 6 nodi, giallo da 7 a 12, rosso da 13 (le raffiche non cambiano il colore).",
  "marea": {
   "estremali": [
    {
@@ -1595,8 +1600,7 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  },
-  "aggiornata": "05/12/2026 13:36"
+  }
  },
  "correnti": {
   "ore": [
@@ -1780,41 +1784,41 @@
  },
  "meteo": {
   "pressione": [
-   "1030,9",
-   "1031,0",
+   "1030,6",
+   "1030,7",
    "stabile"
   ],
   "pressione_ore": [
    {
     "ora": "12:00",
-    "hpa": 1030.9
+    "hpa": 1030.6
    },
    {
     "ora": "13:00",
-    "hpa": 1030.5
+    "hpa": 1030.6
    },
    {
     "ora": "14:00",
-    "hpa": 1030.3
+    "hpa": 1030.2
    },
    {
     "ora": "15:00",
-    "hpa": 1030.5
+    "hpa": 1030.2
    },
    {
     "ora": "16:00",
-    "hpa": 1030.5
+    "hpa": 1030.1
    },
    {
     "ora": "17:00",
-    "hpa": 1030.7
+    "hpa": 1030.2
    },
    {
     "ora": "18:00",
-    "hpa": 1031.0
+    "hpa": 1030.7
    }
   ],
-  "nuvolosita": 1,
+  "nuvolosita": 0,
   "pioggia": "0,0",
   "fonte_meteo": "ICON-D2",
   "pioggia_prob": 0,
@@ -1900,9 +1904,9 @@
    {
     "ora": "12:00",
     "livello": 0,
-    "umidita": 68,
+    "umidita": 67,
     "nubi_basse": 0,
-    "vento": 6.0,
+    "vento": 5.2,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80
@@ -1910,17 +1914,7 @@
    {
     "ora": "13:00",
     "livello": 0,
-    "umidita": 64,
-    "nubi_basse": 0,
-    "vento": 4.8,
-    "codice_nebbia": [],
-    "prob": 0,
-    "scenari": 80
-   },
-   {
-    "ora": "14:00",
-    "livello": 0,
-    "umidita": 60,
+    "umidita": 63,
     "nubi_basse": 0,
     "vento": 5.1,
     "codice_nebbia": [],
@@ -1928,11 +1922,21 @@
     "scenari": 80
    },
    {
+    "ora": "14:00",
+    "livello": 0,
+    "umidita": 59,
+    "nubi_basse": 0,
+    "vento": 5.9,
+    "codice_nebbia": [],
+    "prob": 0,
+    "scenari": 80
+   },
+   {
     "ora": "15:00",
     "livello": 0,
-    "umidita": 56,
+    "umidita": 58,
     "nubi_basse": 0,
-    "vento": 5.5,
+    "vento": 5.9,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80
@@ -1940,9 +1944,9 @@
    {
     "ora": "16:00",
     "livello": 0,
-    "umidita": 64,
+    "umidita": 57,
     "nubi_basse": 0,
-    "vento": 6.6,
+    "vento": 6.5,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80
@@ -1952,7 +1956,7 @@
     "livello": 0,
     "umidita": 65,
     "nubi_basse": 0,
-    "vento": 6.8,
+    "vento": 5.8,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80
@@ -1960,77 +1964,77 @@
    {
     "ora": "18:00",
     "livello": 0,
-    "umidita": 66,
+    "umidita": 63,
     "nubi_basse": 0,
-    "vento": 7.7,
+    "vento": 6.9,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80
    }
   ],
   "aria": [
-   "7,2",
-   "11,8"
+   "7,0",
+   "12,0"
   ],
   "aria_punto": "Mestre",
   "aria_ore": [
    {
     "ora": "12:00",
-    "mestre": 9.2,
-    "acqua": 8.2,
+    "mestre": 9.3,
+    "acqua": 8.3,
     "mare": 9.9
    },
    {
     "ora": "13:00",
     "mestre": 10.9,
-    "acqua": 9.1,
-    "mare": 10.8
+    "acqua": 9.0,
+    "mare": 10.6
    },
    {
     "ora": "14:00",
-    "mestre": 11.7,
-    "acqua": 10.7,
-    "mare": 11.0
+    "mestre": 11.8,
+    "acqua": 10.3,
+    "mare": 10.9
    },
    {
     "ora": "15:00",
-    "mestre": 11.8,
+    "mestre": 12.0,
     "acqua": 10.8,
-    "mare": 11.3
+    "mare": 11.4
    },
    {
     "ora": "16:00",
-    "mestre": 10.9,
-    "acqua": 10.2,
-    "mare": 11.7
+    "mestre": 11.1,
+    "acqua": 10.6,
+    "mare": 11.6
    },
    {
     "ora": "17:00",
     "mestre": 8.9,
-    "acqua": 10.0,
-    "mare": 11.7
+    "acqua": 9.9,
+    "mare": 11.5
    },
    {
     "ora": "18:00",
-    "mestre": 7.2,
-    "acqua": 9.6,
+    "mestre": 7.0,
+    "acqua": 9.5,
     "mare": 11.5
    }
   ],
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "05/12 13:30",
-    "valore": "10,7"
+    "ora": "05/12 16:20",
+    "valore": "11,1"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "05/12 13:30",
-    "valore": "13,4"
+    "ora": "05/12 16:20",
+    "valore": "10,2"
    }
   ],
   "aria_acqua": [
-   "8,2",
+   "8,3",
    "10,8"
   ],
   "acqua": null,
@@ -2046,122 +2050,122 @@
  "riflessioni": [
   {
    "tipo": "dato",
-   "testo": "Ora con meno vento: 13:00 (4,6 nodi). Corrente più forte verso le 12:00. Zona meno ventosa: San Leonardo · Melison."
+   "testo": "Ora con meno vento: 13:00 (4,9 nodi). Corrente più forte verso le 12:00. Zona meno ventosa: San Leonardo · Melison."
   }
  ],
  "mare": {
   "righe": [
    {
     "ora": "12:00",
-    "h": 0.64,
-    "dir": "65° ENE",
-    "dir_g": 65,
-    "per": 3.9,
-    "vento": 10.3,
-    "raff_v": 12.6,
-    "dir_v": "36° NE",
+    "h": 0.56,
+    "dir": "64° ENE",
+    "dir_g": 64,
+    "per": 3.75,
+    "vento": 9.2,
+    "raff_v": 11.7,
+    "dir_v": "28° NNE",
     "mod_v": "ICON-D2",
     "nome_v": "Bora",
-    "h_corr": 1.12,
+    "h_corr": 0.98,
     "rapp_h": 1.75,
-    "h_corr_min": 0.76,
-    "h_corr_max": 1.61
+    "h_corr_min": 0.67,
+    "h_corr_max": 1.41
    },
    {
     "ora": "13:00",
-    "h": 0.64,
-    "dir": "65° ENE",
-    "dir_g": 65,
-    "per": 3.9,
+    "h": 0.56,
+    "dir": "64° ENE",
+    "dir_g": 64,
+    "per": 3.7,
     "vento": 11.1,
-    "raff_v": 13.6,
-    "dir_v": "31° NNE",
+    "raff_v": 14.2,
+    "dir_v": "25° NNE",
     "mod_v": "ICON-D2",
     "nome_v": "Bora",
-    "h_corr": 1.12,
+    "h_corr": 0.98,
     "rapp_h": 1.75,
-    "h_corr_min": 0.76,
-    "h_corr_max": 1.61
+    "h_corr_min": 0.67,
+    "h_corr_max": 1.41
    },
    {
     "ora": "14:00",
-    "h": 0.64,
+    "h": 0.54,
     "dir": "65° ENE",
     "dir_g": 65,
-    "per": 3.9,
-    "vento": 12.5,
-    "raff_v": 15.6,
-    "dir_v": "47° NE",
+    "per": 3.7,
+    "vento": 13.1,
+    "raff_v": 15.7,
+    "dir_v": "44° NE",
     "mod_v": "ICON-D2",
     "nome_v": "Bora",
-    "h_corr": 1.12,
+    "h_corr": 0.95,
     "rapp_h": 1.75,
-    "h_corr_min": 0.76,
-    "h_corr_max": 1.61
+    "h_corr_min": 0.64,
+    "h_corr_max": 1.36
    },
    {
     "ora": "15:00",
-    "h": 0.62,
+    "h": 0.54,
     "dir": "65° ENE",
     "dir_g": 65,
-    "per": 3.85,
-    "vento": 12.1,
-    "raff_v": 15.2,
-    "dir_v": "41° NE",
+    "per": 3.7,
+    "vento": 14.7,
+    "raff_v": 16.7,
+    "dir_v": "49° NE",
     "mod_v": "ICON-D2",
     "nome_v": "Bora",
-    "h_corr": 1.08,
+    "h_corr": 0.95,
     "rapp_h": 1.75,
-    "h_corr_min": 0.74,
-    "h_corr_max": 1.56
+    "h_corr_min": 0.64,
+    "h_corr_max": 1.36
    },
    {
     "ora": "16:00",
-    "h": 0.62,
-    "dir": "65° ENE",
-    "dir_g": 65,
-    "per": 3.85,
-    "vento": 12.2,
-    "raff_v": 15.2,
-    "dir_v": "39° NE",
+    "h": 0.52,
+    "dir": "66° ENE",
+    "dir_g": 66,
+    "per": 3.7,
+    "vento": 17.3,
+    "raff_v": 21.0,
+    "dir_v": "51° NE",
     "mod_v": "ICON-D2",
     "nome_v": "Bora",
-    "h_corr": 1.08,
+    "h_corr": 0.91,
     "rapp_h": 1.75,
-    "h_corr_min": 0.74,
-    "h_corr_max": 1.56
+    "h_corr_min": 0.62,
+    "h_corr_max": 1.31
    },
    {
     "ora": "17:00",
-    "h": 0.68,
-    "dir": "65° ENE",
-    "dir_g": 65,
-    "per": 3.85,
-    "vento": 14.6,
-    "raff_v": 17.5,
-    "dir_v": "46° NE",
+    "h": 0.58,
+    "dir": "66° ENE",
+    "dir_g": 66,
+    "per": 3.75,
+    "vento": 18.2,
+    "raff_v": 22.2,
+    "dir_v": "55° NE",
     "mod_v": "ICON-D2",
     "nome_v": "Bora",
-    "h_corr": 1.19,
+    "h_corr": 1.01,
     "rapp_h": 1.75,
-    "h_corr_min": 0.81,
-    "h_corr_max": 1.71
+    "h_corr_min": 0.69,
+    "h_corr_max": 1.46
    },
    {
     "ora": "18:00",
-    "h": 0.72,
-    "dir": "64° ENE",
-    "dir_g": 64,
-    "per": 3.9,
-    "vento": 22.3,
-    "raff_v": 27.4,
-    "dir_v": "59° ENE",
+    "h": 0.66,
+    "dir": "65° ENE",
+    "dir_g": 65,
+    "per": 3.75,
+    "vento": 21.6,
+    "raff_v": 26.6,
+    "dir_v": "62° ENE",
     "mod_v": "ICON-D2",
     "nome_v": "Bora",
-    "h_corr": 1.26,
+    "h_corr": 1.16,
     "rapp_h": 1.75,
-    "h_corr_min": 0.86,
-    "h_corr_max": 1.81
+    "h_corr_min": 0.79,
+    "h_corr_max": 1.66
    }
   ],
   "cella": "45,292 N 12,375 E",
@@ -2179,20 +2183,20 @@
     "ora": "12:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.15,
-      0.27
+      0.14,
+      0.25
      ],
      "San Leonardo · Melison": [
-      0.08,
-      0.14
+      0.06,
+      0.12
      ],
      "Fisolo": [
-      0.11,
-      0.2
+      0.1,
+      0.17
      ],
      "C. Petroli · Fusina": [
-      0.12,
-      0.21
+      0.11,
+      0.2
      ]
     }
    },
@@ -2200,8 +2204,8 @@
     "ora": "13:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.09,
-      0.17
+      0.1,
+      0.19
      ],
      "San Leonardo · Melison": [
       0.05,
@@ -2209,7 +2213,7 @@
      ],
      "Fisolo": [
       0.07,
-      0.12
+      0.13
      ],
      "C. Petroli · Fusina": [
       0.07,
@@ -2221,20 +2225,20 @@
     "ora": "14:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.1,
-      0.17
+      0.11,
+      0.2
      ],
      "San Leonardo · Melison": [
-      0.05,
-      0.09
+      0.06,
+      0.11
      ],
      "Fisolo": [
       0.08,
       0.14
      ],
      "C. Petroli · Fusina": [
-      0.08,
-      0.15
+      0.1,
+      0.18
      ]
     }
    },
@@ -2242,20 +2246,20 @@
     "ora": "15:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.1,
-      0.18
+      0.11,
+      0.2
      ],
      "San Leonardo · Melison": [
       0.09,
-      0.17
+      0.16
      ],
      "Fisolo": [
-      0.07,
-      0.13
+      0.08,
+      0.14
      ],
      "C. Petroli · Fusina": [
-      0.09,
-      0.16
+      0.1,
+      0.17
      ]
     }
    },
@@ -2263,16 +2267,37 @@
     "ora": "16:00",
     "v": {
      "Malamocco · Valgrande": [
+      0.12,
+      0.22
+     ],
+     "San Leonardo · Melison": [
       0.13,
-      0.24
+      0.23
+     ],
+     "Fisolo": [
+      0.1,
+      0.17
+     ],
+     "C. Petroli · Fusina": [
+      0.11,
+      0.2
+     ]
+    }
+   },
+   {
+    "ora": "17:00",
+    "v": {
+     "Malamocco · Valgrande": [
+      0.11,
+      0.2
      ],
      "San Leonardo · Melison": [
       0.08,
       0.14
      ],
      "Fisolo": [
-      0.1,
-      0.17
+      0.09,
+      0.16
      ],
      "C. Petroli · Fusina": [
       0.1,
@@ -2281,44 +2306,23 @@
     }
    },
    {
-    "ora": "17:00",
-    "v": {
-     "Malamocco · Valgrande": [
-      0.14,
-      0.24
-     ],
-     "San Leonardo · Melison": [
-      0.07,
-      0.13
-     ],
-     "Fisolo": [
-      0.1,
-      0.19
-     ],
-     "C. Petroli · Fusina": [
-      0.11,
-      0.19
-     ]
-    }
-   },
-   {
     "ora": "18:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.15,
-      0.27
+      0.13,
+      0.23
      ],
      "San Leonardo · Melison": [
-      0.09,
-      0.17
-     ],
-     "Fisolo": [
       0.12,
       0.22
      ],
+     "Fisolo": [
+      0.11,
+      0.2
+     ],
      "C. Petroli · Fusina": [
-      0.14,
-      0.25
+      0.12,
+      0.22
      ]
     }
    }
@@ -2326,21 +2330,24 @@
   "nota": "Metri: onda significativa (in grassetto) – onda massima. STIMA calcolata, non misura: vento stimato della zona (C. Petroli · Fusina usa quello di Malamocco · Valgrande), direzione ICON-D2, livello di marea previsto, acqua libera controvento e fondali da batimetria_laguna.bin; formula Young & Verhagen (1996) per acque basse, massima = 1,8 × significativa. Non considera corrente contro vento, scie delle navi e barene che spezzano l'onda. Bocca · Alberoni esclusa: lì conta l'onda dal mare. Da tarare con le osservazioni in barca."
  },
  "fonti": "Fonti: dati meteo e mare aperto Open-Meteo.com, CC BY 4.0 (ICON-D2 e ensemble ICON-D2-EPS DWD, ICON-2i ItaliaMeteo-ARPAE, ECMWF IFS, AROME HD Météo-France in prova, Open-Meteo Marine) · marea astronomica, previsione di marea e misure: CPSM, Comune di Venezia (dati.venezia.it, CC BY) · correnti: modello Laguna Viva · storico: diario 2026 · fd_previsione v1.64",
- "generato": "05/12/2026 11:16",
+ "generato": "05/12/2026 16:26",
  "area": "centro",
  "prima": {
   "12": 7.2,
-  "13": 4.6
+  "13": 4.6,
+  "14": 4.9,
+  "15": 5.1,
+  "16": 6.4
  },
  "acqua_misurata": {
-  "valore": 8.1,
+  "valore": 8.0,
   "data": "05/12",
-  "ora": "11:05",
+  "ora": "16:15",
   "stazione": "Punta Salute Canal Grande",
   "fonte": "misura CPSM (Comune di Venezia)",
   "tendenza": {
    "giorni": 5,
-   "diff": -2.0,
+   "diff": -2.3,
    "verso": "in calo"
   }
  },
@@ -2350,15 +2357,15 @@
    "rosso": 13
   },
   "vento": {
-   "min": 4.6,
-   "max": 7.6,
-   "direzione": "13° NNE · Tramontana",
+   "min": 4.9,
+   "max": 7.0,
+   "direzione": "15° NNE · Tramontana in rotazione a 38° NE · Bora",
    "incerta": null,
    "ripiego": []
   },
   "raffica": {
-   "kn": 10.9,
-   "ora": "18:00"
+   "kn": 10.4,
+   "ora": "12:00"
   },
   "marea": {
    "verdetto": [
