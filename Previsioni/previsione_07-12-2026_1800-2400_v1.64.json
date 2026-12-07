@@ -6,16 +6,21 @@
  "zone": "Malamocco · Valgrande · San Leonardo · Fisolo · Alberoni",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 320° NO · Maestrale in rotazione a 299° ONO · Maestrale. Media delle 4 zone di pesca: 4,4–6,4 nodi, raffiche medie fino a 8,2. Marea crescente dalle 16:05 alla massima delle 22:50. Marea calante dalle 22:50 alla minima delle 03:30. (Orari marea: previsione CPSM; previsione CPSM emessa 05/12 13:30, 58 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Andamento: verde 18–22 → giallo dalle 23. Vento da 315° NO · Maestrale in rotazione a 295° ONO · Maestrale. Media delle 4 zone di pesca: 3,7–6,8 nodi, raffiche medie fino a 8,6. Marea crescente dalle 16:05 alla massima delle 22:50. Marea calante dalle 22:50 alla minima delle 03:30. (Orari marea: previsione CPSM; previsione CPSM emessa 05/12 13:30, 58 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
   "andamento": [
    {
     "colore": "verde",
     "da": "18",
+    "a": "22"
+   },
+   {
+    "colore": "giallo",
+    "da": "23",
     "a": "23"
    }
   ],
-  "andamento_txt": "",
-  "nota": "Semaforo = media delle zone Malamocco · Valgrande, San Leonardo · Melison, Fisolo, Bocca · Alberoni (non la zona peggiore)."
+  "andamento_txt": "verde 18–22 → giallo dalle 23",
+  "nota": "Semaforo = media delle zone Malamocco · Valgrande, San Leonardo · Melison, Fisolo, Bocca · Alberoni (non la zona peggiore). Ore con semaforo peggiore: 23."
  },
  "striscia": {
   "zone": [
@@ -28,8 +33,8 @@
    {
     "ora": "18",
     "sem": "verde",
-    "stima": 4.4,
-    "raff": 6.2,
+    "stima": 3.7,
+    "raff": 5.5,
     "marea": "↑",
     "cm_h": 13.8,
     "corr": 0.7,
@@ -40,8 +45,8 @@
    {
     "ora": "19",
     "sem": "verde",
-    "stima": 6.4,
-    "raff": 8.2,
+    "stima": 5.6,
+    "raff": 7.0,
     "marea": "↑",
     "cm_h": 16.8,
     "corr": 0.96,
@@ -52,8 +57,8 @@
    {
     "ora": "20",
     "sem": "verde",
-    "stima": 5.5,
-    "raff": 7.8,
+    "stima": 5.2,
+    "raff": 7.2,
     "marea": "↑",
     "cm_h": 15.8,
     "corr": 0.99,
@@ -64,8 +69,8 @@
    {
     "ora": "21",
     "sem": "verde",
-    "stima": 5.6,
-    "raff": 7.1,
+    "stima": 6.0,
+    "raff": 8.1,
     "marea": "↑",
     "cm_h": 12.7,
     "corr": 0.9,
@@ -76,8 +81,8 @@
    {
     "ora": "22",
     "sem": "verde",
-    "stima": 5.7,
-    "raff": 7.8,
+    "stima": 6.3,
+    "raff": 8.2,
     "marea": "↑",
     "cm_h": 5.9,
     "corr": 0.52,
@@ -87,9 +92,9 @@
    },
    {
     "ora": "23",
-    "sem": "verde",
-    "stima": 6.0,
-    "raff": 8.1,
+    "sem": "giallo",
+    "stima": 6.8,
+    "raff": 8.6,
     "marea": "↓",
     "cm_h": -1.7,
     "corr": 0.09,
@@ -108,260 +113,388 @@
   "Malamocco · Valgrande": [
    {
     "ora": "18:00",
-    "dir": "320° NO",
-    "nome": "Maestrale",
-    "dir_g": 320,
-    "stima": 4.6,
-    "corr": 0.0,
-    "sem": "verde",
-    "d2": 4.6,
-    "i2": 5.2,
-    "raff": 6.4,
-    "raff_d2": 6.4,
-    "ec": 3.2,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.6,
-    "prudenza": false,
-    "ar": 7.0,
-    "raff_ar": 8.9,
-    "dir_ar": 309
-   },
-   {
-    "ora": "19:00",
     "dir": "315° NO",
     "nome": "Maestrale",
     "dir_g": 315,
-    "stima": 6.7,
+    "stima": 3.8,
+    "corr": 0.0,
+    "sem": "verde",
+    "d2": 3.8,
+    "i2": 5.8,
+    "raff": 5.6,
+    "raff_d2": 5.6,
+    "ec": 2.9,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.3,
+    "prudenza": false,
+    "ar": 5.8,
+    "raff_ar": 7.8,
+    "dir_ar": 310
+   },
+   {
+    "ora": "19:00",
+    "dir": "313° NO",
+    "nome": "Maestrale",
+    "dir_g": 313,
+    "stima": 5.7,
     "corr": 1.2,
-    "sem": "giallo",
-    "d2": 5.5,
-    "i2": 6.2,
-    "raff": 8.4,
-    "raff_d2": 7.2,
+    "sem": "verde",
+    "d2": 4.5,
+    "i2": 6.0,
+    "raff": 7.0,
+    "raff_d2": 5.8,
     "ec": 3.3,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.6,
     "prudenza": false,
-    "ar": 6.9,
-    "raff_ar": 8.9,
-    "dir_ar": 308
+    "ar": 5.8,
+    "raff_ar": 8.4,
+    "dir_ar": 310
    },
    {
     "ora": "20:00",
-    "dir": "317° NO",
+    "dir": "313° NO",
     "nome": "Maestrale",
-    "dir_g": 317,
-    "stima": 5.7,
+    "dir_g": 313,
+    "stima": 5.5,
     "corr": 1.2,
     "sem": "verde",
-    "d2": 4.5,
+    "d2": 4.3,
     "i2": 5.6,
-    "raff": 8.2,
-    "raff_d2": 7.0,
+    "raff": 7.4,
+    "raff_d2": 6.2,
     "ec": 3.2,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.5,
     "prudenza": false,
-    "ar": 7.0,
-    "raff_ar": 8.7,
+    "ar": 5.4,
+    "raff_ar": 7.6,
     "dir_ar": 300
    },
    {
     "ora": "21:00",
-    "dir": "310° NO",
+    "dir": "307° NO",
     "nome": "Maestrale",
-    "dir_g": 310,
-    "stima": 5.8,
+    "dir_g": 307,
+    "stima": 6.1,
     "corr": 1.2,
     "sem": "verde",
-    "d2": 4.6,
-    "i2": 5.4,
-    "raff": 7.2,
-    "raff_d2": 6.0,
-    "ec": 2.9,
+    "d2": 4.9,
+    "i2": 4.9,
+    "raff": 8.2,
+    "raff_d2": 7.0,
+    "ec": 2.8,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.2,
+    "ec_c": 7.1,
     "prudenza": false,
-    "ar": 6.5,
-    "raff_ar": 8.7,
-    "dir_ar": 287
+    "ar": 6.0,
+    "raff_ar": 8.0,
+    "dir_ar": 272
    },
    {
     "ora": "22:00",
     "dir": "301° ONO",
     "nome": "Maestrale",
     "dir_g": 301,
-    "stima": 5.7,
+    "stima": 6.4,
     "corr": 1.2,
     "sem": "verde",
-    "d2": 4.5,
-    "i2": 5.6,
-    "raff": 8.0,
-    "raff_d2": 6.8,
-    "ec": 2.7,
+    "d2": 5.2,
+    "i2": 5.1,
+    "raff": 8.2,
+    "raff_d2": 7.0,
+    "ec": 2.5,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.0,
+    "ec_c": 6.8,
     "prudenza": false,
-    "ar": 6.3,
-    "raff_ar": 9.3,
-    "dir_ar": 259
+    "ar": 6.1,
+    "raff_ar": 8.4,
+    "dir_ar": 276
    },
    {
     "ora": "23:00",
-    "dir": "299° ONO",
+    "dir": "295° ONO",
     "nome": "Maestrale",
-    "dir_g": 299,
-    "stima": 6.1,
+    "dir_g": 295,
+    "stima": 6.8,
     "corr": 1.2,
-    "sem": "verde",
-    "d2": 4.9,
-    "i2": 5.6,
-    "raff": 8.2,
-    "raff_d2": 7.0,
-    "ec": 2.7,
+    "sem": "giallo",
+    "d2": 5.6,
+    "i2": 5.1,
+    "raff": 8.6,
+    "raff_d2": 7.4,
+    "ec": 2.8,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.0,
+    "ec_c": 7.1,
     "prudenza": false,
-    "ar": 5.6,
-    "raff_ar": 8.0,
-    "dir_ar": 270
+    "ar": 6.3,
+    "raff_ar": 8.2,
+    "dir_ar": 277
    }
   ],
   "San Leonardo · Melison": [
    {
     "ora": "18:00",
-    "dir": "327° NNO",
+    "dir": "322° NO",
     "nome": "Maestrale",
-    "dir_g": 327,
-    "stima": 3.9,
+    "dir_g": 322,
+    "stima": 3.5,
     "corr": 0.0,
     "sem": "verde",
-    "d2": 3.9,
-    "i2": 5.2,
-    "raff": 5.2,
-    "raff_d2": 5.2,
-    "ec": 3.2,
+    "d2": 3.5,
+    "i2": 5.8,
+    "raff": 4.9,
+    "raff_d2": 4.9,
+    "ec": 2.9,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.6,
+    "ec_c": 6.3,
     "prudenza": false,
-    "ar": 6.7,
-    "raff_ar": 8.6,
-    "dir_ar": 306
+    "ar": 5.7,
+    "raff_ar": 7.6,
+    "dir_ar": 297
    },
    {
     "ora": "19:00",
-    "dir": "320° NO",
+    "dir": "315° NO",
     "nome": "Maestrale",
-    "dir_g": 320,
-    "stima": 6.0,
+    "dir_g": 315,
+    "stima": 5.3,
     "corr": 1.2,
     "sem": "verde",
-    "d2": 4.8,
-    "i2": 6.2,
-    "raff": 7.4,
-    "raff_d2": 6.2,
+    "d2": 4.1,
+    "i2": 5.8,
+    "raff": 6.4,
+    "raff_d2": 5.2,
     "ec": 3.3,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.6,
     "prudenza": false,
-    "ar": 7.2,
-    "raff_ar": 9.1,
-    "dir_ar": 301
+    "ar": 5.3,
+    "raff_ar": 8.0,
+    "dir_ar": 298
    },
    {
     "ora": "20:00",
-    "dir": "317° NO",
+    "dir": "309° NO",
     "nome": "Maestrale",
-    "dir_g": 317,
-    "stima": 5.2,
+    "dir_g": 309,
+    "stima": 4.9,
     "corr": 1.2,
     "sem": "verde",
-    "d2": 4.0,
+    "d2": 3.7,
     "i2": 5.4,
-    "raff": 6.8,
-    "raff_d2": 5.6,
+    "raff": 6.6,
+    "raff_d2": 5.4,
     "ec": 3.2,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.5,
     "prudenza": false,
-    "ar": 6.3,
-    "raff_ar": 8.9,
-    "dir_ar": 288
+    "ar": 4.1,
+    "raff_ar": 7.2,
+    "dir_ar": 278
    },
    {
     "ora": "21:00",
-    "dir": "306° NO",
+    "dir": "303° ONO",
     "nome": "Maestrale",
-    "dir_g": 306,
+    "dir_g": 303,
+    "stima": 5.8,
+    "corr": 1.2,
+    "sem": "verde",
+    "d2": 4.6,
+    "i2": 4.7,
+    "raff": 7.6,
+    "raff_d2": 6.4,
+    "ec": 2.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.1,
+    "prudenza": false,
+    "ar": 6.3,
+    "raff_ar": 8.0,
+    "dir_ar": 263
+   },
+   {
+    "ora": "22:00",
+    "dir": "298° ONO",
+    "nome": "Maestrale",
+    "dir_g": 298,
+    "stima": 6.2,
+    "corr": 1.2,
+    "sem": "verde",
+    "d2": 5.0,
+    "i2": 4.9,
+    "raff": 7.8,
+    "raff_d2": 6.6,
+    "ec": 2.5,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.8,
+    "prudenza": false,
+    "ar": 6.2,
+    "raff_ar": 8.4,
+    "dir_ar": 266
+   },
+   {
+    "ora": "23:00",
+    "dir": "293° ONO",
+    "nome": "Maestrale",
+    "dir_g": 293,
+    "stima": 6.7,
+    "corr": 1.2,
+    "sem": "giallo",
+    "d2": 5.5,
+    "i2": 4.9,
+    "raff": 8.2,
+    "raff_d2": 7.0,
+    "ec": 2.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.1,
+    "prudenza": false,
+    "ar": 5.8,
+    "raff_ar": 7.8,
+    "dir_ar": 270
+   }
+  ],
+  "Fisolo": [
+   {
+    "ora": "18:00",
+    "dir": "308° NO",
+    "nome": "Maestrale",
+    "dir_g": 308,
+    "stima": 3.5,
+    "corr": 0.0,
+    "sem": "verde",
+    "d2": 3.5,
+    "i2": 6.0,
+    "raff": 4.9,
+    "raff_d2": 4.9,
+    "ec": 2.9,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.3,
+    "prudenza": false,
+    "ar": 5.9,
+    "raff_ar": 7.8,
+    "dir_ar": 302
+   },
+   {
+    "ora": "19:00",
+    "dir": "309° NO",
+    "nome": "Maestrale",
+    "dir_g": 309,
     "stima": 5.5,
     "corr": 1.2,
     "sem": "verde",
     "d2": 4.3,
-    "i2": 5.6,
-    "raff": 6.8,
-    "raff_d2": 5.6,
-    "ec": 2.9,
+    "i2": 6.2,
+    "raff": 6.4,
+    "raff_d2": 5.2,
+    "ec": 3.3,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.2,
+    "ec_c": 7.6,
     "prudenza": false,
-    "ar": 5.1,
+    "ar": 6.1,
+    "raff_ar": 8.6,
+    "dir_ar": 305
+   },
+   {
+    "ora": "20:00",
+    "dir": "309° NO",
+    "nome": "Maestrale",
+    "dir_g": 309,
+    "stima": 4.9,
+    "corr": 1.2,
+    "sem": "verde",
+    "d2": 3.7,
+    "i2": 5.6,
+    "raff": 6.6,
+    "raff_d2": 5.4,
+    "ec": 3.2,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.5,
+    "prudenza": false,
+    "ar": 6.2,
+    "raff_ar": 8.0,
+    "dir_ar": 298
+   },
+   {
+    "ora": "21:00",
+    "dir": "304° NO",
+    "nome": "Maestrale",
+    "dir_g": 304,
+    "stima": 5.7,
+    "corr": 1.2,
+    "sem": "verde",
+    "d2": 4.5,
+    "i2": 4.9,
+    "raff": 7.4,
+    "raff_d2": 6.2,
+    "ec": 2.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.1,
+    "prudenza": false,
+    "ar": 6.2,
     "raff_ar": 8.0,
     "dir_ar": 274
    },
    {
     "ora": "22:00",
-    "dir": "299° ONO",
+    "dir": "304° NO",
     "nome": "Maestrale",
-    "dir_g": 299,
-    "stima": 5.6,
+    "dir_g": 304,
+    "stima": 6.1,
     "corr": 1.2,
     "sem": "verde",
-    "d2": 4.4,
-    "i2": 5.2,
-    "raff": 7.2,
-    "raff_d2": 6.0,
-    "ec": 2.7,
+    "d2": 4.9,
+    "i2": 5.1,
+    "raff": 7.6,
+    "raff_d2": 6.4,
+    "ec": 2.5,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.0,
+    "ec_c": 6.8,
     "prudenza": false,
-    "ar": 5.2,
-    "raff_ar": 8.4,
-    "dir_ar": 250
+    "ar": 5.9,
+    "raff_ar": 8.2,
+    "dir_ar": 278
    },
    {
     "ora": "23:00",
-    "dir": "294° ONO",
+    "dir": "297° ONO",
     "nome": "Maestrale",
-    "dir_g": 294,
-    "stima": 5.9,
+    "dir_g": 297,
+    "stima": 6.7,
     "corr": 1.2,
-    "sem": "verde",
-    "d2": 4.7,
-    "i2": 5.4,
-    "raff": 7.8,
-    "raff_d2": 6.6,
-    "ec": 2.7,
+    "sem": "giallo",
+    "d2": 5.5,
+    "i2": 5.2,
+    "raff": 8.0,
+    "raff_d2": 6.8,
+    "ec": 2.8,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.0,
+    "ec_c": 7.1,
     "prudenza": false,
-    "ar": 4.9,
-    "raff_ar": 6.8,
-    "dir_ar": 268
+    "ar": 6.1,
+    "raff_ar": 7.8,
+    "dir_ar": 279
    }
   ],
-  "Fisolo": [
+  "Bocca · Alberoni": [
    {
     "ora": "18:00",
     "dir": "315° NO",
@@ -371,250 +504,122 @@
     "corr": 0.0,
     "sem": "verde",
     "d2": 4.1,
-    "i2": 5.2,
-    "raff": 5.6,
-    "raff_d2": 5.6,
-    "ec": 3.2,
+    "i2": 5.8,
+    "raff": 6.6,
+    "raff_d2": 6.6,
+    "ec": 2.9,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.6,
+    "ec_c": 6.3,
     "prudenza": false,
-    "ar": 7.0,
-    "raff_ar": 8.7,
-    "dir_ar": 306
+    "ar": 6.1,
+    "raff_ar": 8.0,
+    "dir_ar": 310
    },
    {
     "ora": "19:00",
     "dir": "312° NO",
     "nome": "Maestrale",
     "dir_g": 312,
-    "stima": 6.2,
+    "stima": 5.9,
     "corr": 1.2,
     "sem": "verde",
-    "d2": 5.0,
-    "i2": 6.4,
-    "raff": 7.6,
-    "raff_d2": 6.4,
+    "d2": 4.7,
+    "i2": 6.0,
+    "raff": 8.0,
+    "raff_d2": 6.8,
     "ec": 3.3,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.6,
     "prudenza": false,
-    "ar": 7.1,
-    "raff_ar": 9.1,
-    "dir_ar": 305
+    "ar": 5.9,
+    "raff_ar": 8.7,
+    "dir_ar": 311
    },
    {
     "ora": "20:00",
     "dir": "313° NO",
     "nome": "Maestrale",
     "dir_g": 313,
-    "stima": 5.2,
-    "corr": 1.2,
-    "sem": "verde",
-    "d2": 4.0,
-    "i2": 5.6,
-    "raff": 7.2,
-    "raff_d2": 6.0,
-    "ec": 3.2,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.5,
-    "prudenza": false,
-    "ar": 6.5,
-    "raff_ar": 8.7,
-    "dir_ar": 300
-   },
-   {
-    "ora": "21:00",
-    "dir": "308° NO",
-    "nome": "Maestrale",
-    "dir_g": 308,
-    "stima": 5.6,
-    "corr": 1.2,
-    "sem": "verde",
-    "d2": 4.4,
-    "i2": 5.6,
-    "raff": 6.6,
-    "raff_d2": 5.4,
-    "ec": 2.9,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.2,
-    "prudenza": false,
-    "ar": 6.5,
-    "raff_ar": 8.4,
-    "dir_ar": 287
-   },
-   {
-    "ora": "22:00",
-    "dir": "302° ONO",
-    "nome": "Maestrale",
-    "dir_g": 302,
-    "stima": 5.6,
-    "corr": 1.2,
-    "sem": "verde",
-    "d2": 4.4,
-    "i2": 5.6,
-    "raff": 7.2,
-    "raff_d2": 6.0,
-    "ec": 2.7,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.0,
-    "prudenza": false,
-    "ar": 6.8,
-    "raff_ar": 9.1,
-    "dir_ar": 267
-   },
-   {
-    "ora": "23:00",
-    "dir": "300° ONO",
-    "nome": "Maestrale",
-    "dir_g": 300,
-    "stima": 5.9,
-    "corr": 1.2,
-    "sem": "verde",
-    "d2": 4.7,
-    "i2": 5.6,
-    "raff": 7.6,
-    "raff_d2": 6.4,
-    "ec": 2.7,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.0,
-    "prudenza": false,
-    "ar": 5.8,
-    "raff_ar": 8.4,
-    "dir_ar": 272
-   }
-  ],
-  "Bocca · Alberoni": [
-   {
-    "ora": "18:00",
-    "dir": "318° NO",
-    "nome": "Maestrale",
-    "dir_g": 318,
-    "stima": 5.0,
-    "corr": 0.0,
-    "sem": "verde",
-    "d2": 5.0,
-    "i2": 5.1,
-    "raff": 7.4,
-    "raff_d2": 7.4,
-    "ec": 3.2,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.6,
-    "prudenza": false,
-    "ar": 6.6,
-    "raff_ar": 8.7,
-    "dir_ar": 313
-   },
-   {
-    "ora": "19:00",
-    "dir": "316° NO",
-    "nome": "Maestrale",
-    "dir_g": 316,
-    "stima": 6.8,
-    "corr": 1.2,
-    "sem": "giallo",
-    "d2": 5.6,
-    "i2": 6.0,
-    "raff": 9.2,
-    "raff_d2": 8.0,
-    "ec": 3.3,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.6,
-    "prudenza": false,
-    "ar": 6.3,
-    "raff_ar": 8.6,
-    "dir_ar": 310
-   },
-   {
-    "ora": "20:00",
-    "dir": "315° NO",
-    "nome": "Maestrale",
-    "dir_g": 315,
-    "stima": 5.9,
-    "corr": 1.2,
-    "sem": "verde",
-    "d2": 4.7,
-    "i2": 5.6,
-    "raff": 9.2,
-    "raff_d2": 8.0,
-    "ec": 3.2,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.5,
-    "prudenza": false,
-    "ar": 6.7,
-    "raff_ar": 8.6,
-    "dir_ar": 306
-   },
-   {
-    "ora": "21:00",
-    "dir": "308° NO",
-    "nome": "Maestrale",
-    "dir_g": 308,
-    "stima": 5.6,
-    "corr": 1.2,
-    "sem": "verde",
-    "d2": 4.4,
-    "i2": 5.4,
-    "raff": 7.8,
-    "raff_d2": 6.6,
-    "ec": 2.9,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.2,
-    "prudenza": false,
-    "ar": 7.4,
-    "raff_ar": 9.3,
-    "dir_ar": 293
-   },
-   {
-    "ora": "22:00",
-    "dir": "301° ONO",
-    "nome": "Maestrale",
-    "dir_g": 301,
     "stima": 5.7,
     "corr": 1.2,
     "sem": "verde",
     "d2": 4.5,
     "i2": 5.6,
-    "raff": 8.8,
-    "raff_d2": 7.6,
-    "ec": 2.7,
+    "raff": 8.4,
+    "raff_d2": 7.2,
+    "ec": 3.2,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.0,
+    "ec_c": 7.5,
     "prudenza": false,
-    "ar": 7.0,
-    "raff_ar": 9.7,
-    "dir_ar": 265
+    "ar": 6.2,
+    "raff_ar": 8.0,
+    "dir_ar": 302
    },
    {
-    "ora": "23:00",
-    "dir": "298° ONO",
+    "ora": "21:00",
+    "dir": "306° NO",
     "nome": "Maestrale",
-    "dir_g": 298,
+    "dir_g": 306,
     "stima": 6.2,
     "corr": 1.2,
     "sem": "verde",
     "d2": 5.0,
-    "i2": 5.4,
-    "raff": 8.8,
-    "raff_d2": 7.6,
-    "ec": 2.7,
+    "i2": 4.9,
+    "raff": 9.2,
+    "raff_d2": 8.0,
+    "ec": 2.8,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.0,
+    "ec_c": 7.1,
     "prudenza": false,
-    "ar": 6.4,
-    "raff_ar": 8.9,
-    "dir_ar": 270
+    "ar": 6.3,
+    "raff_ar": 8.2,
+    "dir_ar": 277
+   },
+   {
+    "ora": "22:00",
+    "dir": "303° ONO",
+    "nome": "Maestrale",
+    "dir_g": 303,
+    "stima": 6.5,
+    "corr": 1.2,
+    "sem": "giallo",
+    "d2": 5.3,
+    "i2": 5.1,
+    "raff": 9.0,
+    "raff_d2": 7.8,
+    "ec": 2.5,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.8,
+    "prudenza": false,
+    "ar": 6.3,
+    "raff_ar": 8.7,
+    "dir_ar": 281
+   },
+   {
+    "ora": "23:00",
+    "dir": "295° ONO",
+    "nome": "Maestrale",
+    "dir_g": 295,
+    "stima": 6.8,
+    "corr": 1.2,
+    "sem": "giallo",
+    "d2": 5.6,
+    "i2": 5.2,
+    "raff": 9.4,
+    "raff_d2": 8.2,
+    "ec": 2.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.1,
+    "prudenza": false,
+    "ar": 6.6,
+    "raff_ar": 8.6,
+    "dir_ar": 285
    }
   ]
  },
@@ -1522,34 +1527,34 @@
  },
  "meteo": {
   "pressione": [
-   "1035,7",
-   "1035,3",
+   "1035,2",
+   "1034,9",
    "stabile"
   ],
   "pressione_ore": [
    {
     "ora": "18:00",
-    "hpa": 1035.7
-   },
-   {
-    "ora": "19:00",
-    "hpa": 1035.9
-   },
-   {
-    "ora": "20:00",
-    "hpa": 1035.6
-   },
-   {
-    "ora": "21:00",
-    "hpa": 1035.4
-   },
-   {
-    "ora": "22:00",
     "hpa": 1035.2
    },
    {
+    "ora": "19:00",
+    "hpa": 1035.4
+   },
+   {
+    "ora": "20:00",
+    "hpa": 1035.2
+   },
+   {
+    "ora": "21:00",
+    "hpa": 1035.0
+   },
+   {
+    "ora": "22:00",
+    "hpa": 1034.8
+   },
+   {
     "ora": "23:00",
-    "hpa": 1035.3
+    "hpa": 1034.9
    }
   ],
   "nuvolosita": 0,
@@ -1619,7 +1624,7 @@
    "alle": null,
    "regola": "probabile: umidità ≥ 97 % e vento ≤ 5 kn, o codice meteo nebbia; possibile: umidità ≥ 94 % e vento ≤ 8 kn, o nubi basse ≥ 90 %",
    "nota": "probabilità dai modelli, non ancora verificata con le misure",
-   "prob_max": 0,
+   "prob_max": 1,
    "segnala": false,
    "soglia_alta": 50,
    "soglia_min": 20,
@@ -1629,9 +1634,9 @@
    {
     "ora": "18:00",
     "livello": 0,
-    "umidita": 75,
+    "umidita": 70,
     "nubi_basse": 0,
-    "vento": 4.6,
+    "vento": 3.8,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80
@@ -1641,7 +1646,7 @@
     "livello": 0,
     "umidita": 75,
     "nubi_basse": 0,
-    "vento": 5.5,
+    "vento": 4.5,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80
@@ -1649,9 +1654,9 @@
    {
     "ora": "20:00",
     "livello": 0,
-    "umidita": 74,
+    "umidita": 73,
     "nubi_basse": 0,
-    "vento": 4.5,
+    "vento": 4.3,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80
@@ -1661,7 +1666,7 @@
     "livello": 0,
     "umidita": 76,
     "nubi_basse": 0,
-    "vento": 4.6,
+    "vento": 4.9,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80
@@ -1671,7 +1676,7 @@
     "livello": 0,
     "umidita": 80,
     "nubi_basse": 0,
-    "vento": 4.5,
+    "vento": 5.2,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80
@@ -1679,16 +1684,16 @@
    {
     "ora": "23:00",
     "livello": 0,
-    "umidita": 85,
+    "umidita": 86,
     "nubi_basse": 0,
-    "vento": 4.9,
+    "vento": 5.6,
     "codice_nebbia": [],
-    "prob": 0,
+    "prob": 1,
     "scenari": 80
    }
   ],
   "aria": [
-   "2,0",
+   "1,9",
    "5,5"
   ],
   "aria_punto": "Mestre",
@@ -1696,55 +1701,55 @@
    {
     "ora": "18:00",
     "mestre": 5.5,
-    "acqua": 7.4,
-    "mare": 9.1
+    "acqua": 7.5,
+    "mare": 9.2
    },
    {
     "ora": "19:00",
-    "mestre": 4.5,
-    "acqua": 7.0,
-    "mare": 9.0
+    "mestre": 4.4,
+    "acqua": 7.2,
+    "mare": 9.1
    },
    {
     "ora": "20:00",
-    "mestre": 3.7,
-    "acqua": 6.6,
-    "mare": 8.8
+    "mestre": 3.6,
+    "acqua": 6.8,
+    "mare": 8.9
    },
    {
     "ora": "21:00",
-    "mestre": 2.9,
-    "acqua": 6.2,
-    "mare": 8.7
+    "mestre": 2.8,
+    "acqua": 6.3,
+    "mare": 8.8
    },
    {
     "ora": "22:00",
-    "mestre": 2.4,
+    "mestre": 2.3,
     "acqua": 5.8,
-    "mare": 8.4
+    "mare": 8.5
    },
    {
     "ora": "23:00",
-    "mestre": 2.0,
+    "mestre": 1.9,
     "acqua": 5.3,
-    "mare": 8.2
+    "mare": 8.3
    }
   ],
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "06/12 18:25",
-    "valore": "10,2"
+    "ora": "07/12 05:25",
+    "valore": "4,7"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "06/12 18:25",
-    "valore": "6,6"
+    "ora": "07/12 05:25",
+    "valore": "2,2"
    }
   ],
   "aria_acqua": [
    "5,3",
-   "7,4"
+   "7,5"
   ],
   "acqua": null,
   "acqua_tendenza": null,
@@ -1759,35 +1764,51 @@
  "riflessioni": [
   {
    "tipo": "dato",
-   "testo": "Ora con meno vento: 18:00 (4,4 nodi). Corrente più forte verso le 20:00. Zona meno ventosa: San Leonardo · Melison."
+   "testo": "Ora con meno vento: 18:00 (3,7 nodi). Corrente più forte verso le 20:00. Zona meno ventosa: San Leonardo · Melison."
   }
  ],
  "mare": {
   "righe": [
    {
     "ora": "18:00",
-    "h": 0.2,
-    "dir": "78° ENE",
-    "dir_g": 78,
-    "per": 3.25,
-    "vento": 7.8,
-    "raff_v": 9.7,
-    "dir_v": "328° NNO",
+    "h": 0.24,
+    "dir": "80° E",
+    "dir_g": 80,
+    "per": 3.35,
+    "vento": 6.2,
+    "raff_v": 8.4,
+    "dir_v": "336° NNO",
     "mod_v": "ICON-D2",
     "nome_v": "Maestrale",
-    "h_corr": 0.35,
+    "h_corr": 0.42,
     "rapp_h": 1.75,
-    "h_corr_min": 0.2,
-    "h_corr_max": 0.58
+    "h_corr_min": 0.24,
+    "h_corr_max": 0.69
    },
    {
     "ora": "19:00",
+    "h": 0.22,
+    "dir": "80° E",
+    "dir_g": 80,
+    "per": 3.3,
+    "vento": 5.9,
+    "raff_v": 8.0,
+    "dir_v": "333° NNO",
+    "mod_v": "ICON-D2",
+    "nome_v": "Maestrale",
+    "h_corr": 0.39,
+    "rapp_h": 1.75,
+    "h_corr_min": 0.22,
+    "h_corr_max": 0.63
+   },
+   {
+    "ora": "20:00",
     "h": 0.2,
-    "dir": "78° ENE",
-    "dir_g": 78,
-    "per": 3.2,
-    "vento": 7.2,
-    "raff_v": 9.9,
+    "dir": "79° E",
+    "dir_g": 79,
+    "per": 3.3,
+    "vento": 6.4,
+    "raff_v": 8.4,
     "dir_v": "329° NNO",
     "mod_v": "ICON-D2",
     "nome_v": "Maestrale",
@@ -1797,14 +1818,30 @@
     "h_corr_max": 0.58
    },
    {
-    "ora": "20:00",
+    "ora": "21:00",
+    "h": 0.2,
+    "dir": "79° E",
+    "dir_g": 79,
+    "per": 3.3,
+    "vento": 6.6,
+    "raff_v": 8.6,
+    "dir_v": "326° NO",
+    "mod_v": "ICON-D2",
+    "nome_v": "Maestrale",
+    "h_corr": 0.35,
+    "rapp_h": 1.75,
+    "h_corr_min": 0.2,
+    "h_corr_max": 0.58
+   },
+   {
+    "ora": "22:00",
     "h": 0.18,
     "dir": "78° ENE",
     "dir_g": 78,
-    "per": 3.2,
-    "vento": 6.0,
-    "raff_v": 9.1,
-    "dir_v": "335° NNO",
+    "per": 3.3,
+    "vento": 6.3,
+    "raff_v": 8.6,
+    "dir_v": "320° NO",
     "mod_v": "ICON-D2",
     "nome_v": "Maestrale",
     "h_corr": 0.32,
@@ -1813,52 +1850,20 @@
     "h_corr_max": 0.52
    },
    {
-    "ora": "21:00",
+    "ora": "23:00",
     "h": 0.16,
-    "dir": "77° ENE",
-    "dir_g": 77,
-    "per": 3.15,
-    "vento": 5.8,
-    "raff_v": 6.2,
-    "dir_v": "327° NNO",
+    "dir": "79° E",
+    "dir_g": 79,
+    "per": 3.3,
+    "vento": 7.2,
+    "raff_v": 7.4,
+    "dir_v": "313° NO",
     "mod_v": "ICON-D2",
     "nome_v": "Maestrale",
     "h_corr": 0.28,
     "rapp_h": 1.75,
     "h_corr_min": 0.16,
     "h_corr_max": 0.46
-   },
-   {
-    "ora": "22:00",
-    "h": 0.14,
-    "dir": "77° ENE",
-    "dir_g": 77,
-    "per": 3.15,
-    "vento": 6.3,
-    "raff_v": 7.4,
-    "dir_v": "317° NO",
-    "mod_v": "ICON-D2",
-    "nome_v": "Maestrale",
-    "h_corr": 0.25,
-    "rapp_h": 1.75,
-    "h_corr_min": 0.14,
-    "h_corr_max": 0.4
-   },
-   {
-    "ora": "23:00",
-    "h": 0.14,
-    "dir": "78° ENE",
-    "dir_g": 78,
-    "per": 3.15,
-    "vento": 6.9,
-    "raff_v": 7.6,
-    "dir_v": "313° NO",
-    "mod_v": "ICON-D2",
-    "nome_v": "Maestrale",
-    "h_corr": 0.25,
-    "rapp_h": 1.75,
-    "h_corr_min": 0.14,
-    "h_corr_max": 0.4
    }
   ],
   "cella": "45,292 N 12,375 E",
@@ -1876,46 +1881,25 @@
     "ora": "18:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.07,
-      0.13
+      0.06,
+      0.1
      ],
      "San Leonardo · Melison": [
       0.04,
-      0.07
+      0.06
      ],
      "Fisolo": [
-      0.06,
-      0.11
+      0.05,
+      0.09
      ],
      "C. Petroli · Fusina": [
-      0.04,
-      0.07
+      0.03,
+      0.06
      ]
     }
    },
    {
     "ora": "19:00",
-    "v": {
-     "Malamocco · Valgrande": [
-      0.11,
-      0.19
-     ],
-     "San Leonardo · Melison": [
-      0.06,
-      0.12
-     ],
-     "Fisolo": [
-      0.1,
-      0.18
-     ],
-     "C. Petroli · Fusina": [
-      0.06,
-      0.1
-     ]
-    }
-   },
-   {
-    "ora": "20:00",
     "v": {
      "Malamocco · Valgrande": [
       0.09,
@@ -1926,8 +1910,29 @@
       0.1
      ],
      "Fisolo": [
-      0.08,
+      0.09,
+      0.16
+     ],
+     "C. Petroli · Fusina": [
+      0.05,
+      0.09
+     ]
+    }
+   },
+   {
+    "ora": "20:00",
+    "v": {
+     "Malamocco · Valgrande": [
+      0.09,
       0.15
+     ],
+     "San Leonardo · Melison": [
+      0.05,
+      0.09
+     ],
+     "Fisolo": [
+      0.08,
+      0.14
      ],
      "C. Petroli · Fusina": [
       0.05,
@@ -1939,20 +1944,20 @@
     "ora": "21:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.09,
-      0.16
+      0.1,
+      0.17
      ],
      "San Leonardo · Melison": [
       0.06,
-      0.1
+      0.11
      ],
      "Fisolo": [
       0.09,
       0.16
      ],
      "C. Petroli · Fusina": [
-      0.05,
-      0.09
+      0.06,
+      0.1
      ]
     }
    },
@@ -1960,20 +1965,20 @@
     "ora": "22:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.09,
-      0.16
+      0.1,
+      0.18
      ],
      "San Leonardo · Melison": [
       0.06,
-      0.1
+      0.12
      ],
      "Fisolo": [
-      0.09,
-      0.16
+      0.1,
+      0.18
      ],
      "C. Petroli · Fusina": [
       0.06,
-      0.1
+      0.12
      ]
     }
    },
@@ -1981,20 +1986,20 @@
     "ora": "23:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.1,
-      0.17
+      0.11,
+      0.2
      ],
      "San Leonardo · Melison": [
-      0.06,
-      0.11
+      0.07,
+      0.12
      ],
      "Fisolo": [
-      0.1,
-      0.17
+      0.11,
+      0.19
      ],
      "C. Petroli · Fusina": [
-      0.06,
-      0.11
+      0.07,
+      0.13
      ]
     }
    }
@@ -2002,18 +2007,18 @@
   "nota": "Metri: onda significativa (in grassetto) – onda massima. STIMA calcolata, non misura: vento stimato della zona (C. Petroli · Fusina usa quello di Malamocco · Valgrande), direzione ICON-D2, livello di marea previsto, acqua libera controvento e fondali da batimetria_laguna.bin; formula Young & Verhagen (1996) per acque basse, massima = 1,8 × significativa. Non considera corrente contro vento, scie delle navi e barene che spezzano l'onda. Bocca · Alberoni esclusa: lì conta l'onda dal mare. Da tarare con le osservazioni in barca."
  },
  "fonti": "Fonti: dati meteo e mare aperto Open-Meteo.com, CC BY 4.0 (ICON-D2 e ensemble ICON-D2-EPS DWD, ICON-2i ItaliaMeteo-ARPAE, ECMWF IFS, AROME HD Météo-France in prova, Open-Meteo Marine) · marea astronomica, previsione di marea e misure: CPSM, Comune di Venezia (dati.venezia.it, CC BY) · correnti: modello Laguna Viva · storico: diario 2026 · fd_previsione v1.64",
- "generato": "06/12/2026 18:31",
+ "generato": "07/12/2026 05:32",
  "area": "centro",
  "prima": {},
  "acqua_misurata": {
-  "valore": 8.4,
-  "data": "06/12",
-  "ora": "18:20",
+  "valore": 8.2,
+  "data": "07/12",
+  "ora": "05:20",
   "stazione": "Punta Salute Canal Grande",
   "fonte": "misura CPSM (Comune di Venezia)",
   "tendenza": {
    "giorni": 5,
-   "diff": -1.2,
+   "diff": -1.3,
    "verso": "in calo"
   }
  },
@@ -2023,15 +2028,15 @@
    "rosso": 13
   },
   "vento": {
-   "min": 4.4,
-   "max": 6.4,
-   "direzione": "320° NO · Maestrale in rotazione a 299° ONO · Maestrale",
+   "min": 3.7,
+   "max": 6.8,
+   "direzione": "315° NO · Maestrale in rotazione a 295° ONO · Maestrale",
    "incerta": null,
    "ripiego": []
   },
   "raffica": {
-   "kn": 8.2,
-   "ora": "19:00"
+   "kn": 8.6,
+   "ora": "23:00"
   },
   "marea": {
    "verdetto": [
