@@ -6,7 +6,7 @@
  "zone": "Laguna Nord · bacino di Lido",
  "verdetto": {
   "colore": "verde",
-  "testo": "Andamento: giallo 12 → verde dalle 13. Vento da 329° NNO · Maestrale in rotazione a 319° NO · Maestrale. Media delle 4 zone di pesca: 3,2–6,8 nodi, raffiche medie fino a 9,0. Marea calante dalle 08:55 alla minima delle 16:05. Marea crescente dalle 16:05 alla massima delle 22:50. (Orari marea: previsione CPSM; previsione CPSM emessa 05/12 13:30, 52 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Andamento: giallo 12 → verde dalle 13. Vento da 329° NNO · Maestrale in rotazione a 319° NO · Maestrale. Media delle 4 zone di pesca: 3,2–6,8 nodi, raffiche medie fino a 9,0. Marea calante dalle 08:55 alla minima delle 16:05. Marea crescente dalle 16:05 alla massima delle 22:50. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "giallo",
@@ -805,18 +805,18 @@
    {
     "tipo": "min",
     "ora": "08/12 03:30",
-    "cm": 10,
+    "cm": 5,
     "astro_ora": "03:30",
     "astro_cm": 30,
-    "diff_cm": -20,
+    "diff_cm": -25,
     "diff_min": 0,
     "min_curva": 1650
    }
   ],
-  "cpsm_emessa": "05/12 13:30",
+  "cpsm_emessa": "07/12 10:30",
   "fonte_fase": "previsione CPSM",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 52,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 8,
   "ferma": false,
   "vel_max": 20.6,
   "sequenza": [
@@ -1580,7 +1580,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "07/12/2026 10:36"
  },
  "correnti": {
   "ore": [
@@ -2004,13 +2005,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "07/12 08:20",
-    "valore": "6,1"
+    "ora": "07/12 10:30",
+    "valore": "5,8"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "07/12 08:20",
-    "valore": "2,5"
+    "ora": "07/12 10:30",
+    "valore": "7,4"
    }
   ],
   "aria_acqua": [
@@ -2371,7 +2372,7 @@
     }
    ],
    "ferma": false,
-   "vecchia_h": 52,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": true

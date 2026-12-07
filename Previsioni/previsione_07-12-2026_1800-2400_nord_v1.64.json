@@ -6,7 +6,7 @@
  "zone": "Laguna Nord · bacino di Lido",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 319° NO · Maestrale. Media delle 4 zone di pesca: 3,8–5,0 nodi, raffiche medie fino a 6,8. Marea crescente dalle 16:05 alla massima delle 22:50. Marea calante dalle 22:50 alla minima delle 03:30. (Orari marea: previsione CPSM; previsione CPSM emessa 05/12 13:30, 58 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Vento da 319° NO · Maestrale. Media delle 4 zone di pesca: 3,8–5,0 nodi, raffiche medie fino a 6,8. Marea crescente dalle 16:05 alla massima delle 22:50. Marea calante dalle 22:50 alla minima delle 03:30. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "verde",
@@ -80,7 +80,7 @@
     "raff": 5.1,
     "marea": "↑",
     "cm_h": 5.9,
-    "corr": 0.8,
+    "corr": 0.81,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -91,8 +91,8 @@
     "stima": 4.6,
     "raff": 5.6,
     "marea": "↓",
-    "cm_h": -1.7,
-    "corr": 0.24,
+    "cm_h": -2.4,
+    "corr": 0.23,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -704,18 +704,18 @@
    {
     "tipo": "min",
     "ora": "08/12 03:30",
-    "cm": 10,
+    "cm": 5,
     "astro_ora": "03:30",
     "astro_cm": 30,
-    "diff_cm": -20,
+    "diff_cm": -25,
     "diff_min": 0,
     "min_curva": 1650
    }
   ],
-  "cpsm_emessa": "05/12 13:30",
+  "cpsm_emessa": "07/12 10:30",
   "fonte_fase": "previsione CPSM",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 58,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 13,
   "ferma": false,
   "vel_max": 16.8,
   "sequenza": [
@@ -1114,31 +1114,31 @@
    ],
    [
     1380,
-    39.8
+    39.6
    ],
    [
     1390,
-    39.5
+    39.1
    ],
    [
     1400,
-    38.2
+    37.7
    ],
    [
     1410,
-    38.0
+    37.3
    ],
    [
     1420,
-    36.8
+    35.9
    ],
    [
     1430,
-    35.5
+    34.4
    ],
    [
     1440,
-    35.2
+    34.0
    ]
   ],
   "fonte_livello": "previsione CPSM",
@@ -1169,7 +1169,7 @@
    },
    {
     "ora": "23:00",
-    "cm_h": -1.7
+    "cm_h": -2.4
    }
   ],
   "zona": {
@@ -1349,19 +1349,19 @@
     ],
     [
      1460,
-     31.5
+     31.3
     ],
     [
      1470,
-     31.2
+     30.9
     ],
     [
      1480,
-     30.3
+     29.9
     ],
     [
      1490,
-     30.0
+     29.5
     ]
    ],
    "estremi": [
@@ -1386,7 +1386,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "07/12/2026 10:36"
  },
  "correnti": {
   "ore": [
@@ -1418,11 +1419,11 @@
       "verso": "entra"
      },
      {
-      "ms": 0.8,
+      "ms": 0.81,
       "verso": "entra"
      },
      {
-      "ms": 0.24,
+      "ms": 0.23,
       "verso": "entra"
      }
     ]
@@ -1447,11 +1448,11 @@
       "verso": "entra"
      },
      {
-      "ms": 0.69,
+      "ms": 0.7,
       "verso": "entra"
      },
      {
-      "ms": 0.32,
+      "ms": 0.34,
       "verso": "entra"
      }
     ]
@@ -1476,7 +1477,7 @@
       "verso": "entra"
      },
      {
-      "ms": 0.57,
+      "ms": 0.58,
       "verso": "entra"
      },
      {
@@ -1509,7 +1510,7 @@
       "verso": "entra"
      },
      {
-      "ms": 0.18,
+      "ms": 0.19,
       "verso": "entra"
      }
     ]
@@ -1534,11 +1535,11 @@
       "verso": "entra"
      },
      {
-      "ms": 0.76,
+      "ms": 0.77,
       "verso": "entra"
      },
      {
-      "ms": 0.39,
+      "ms": 0.41,
       "verso": "entra"
      }
     ]
@@ -1760,13 +1761,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "07/12 08:20",
-    "valore": "6,1"
+    "ora": "07/12 10:30",
+    "valore": "5,8"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "07/12 08:20",
-    "valore": "2,5"
+    "ora": "07/12 10:30",
+    "valore": "7,4"
    }
   ],
   "aria_acqua": [
@@ -2085,12 +2086,12 @@
     {
      "tipo": "min",
      "ora": "08/12 03:30",
-     "cm": 10,
+     "cm": 5,
      "dentro": false
     }
    ],
    "ferma": false,
-   "vecchia_h": 58,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": true
