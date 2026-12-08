@@ -46,7 +46,7 @@ try:
 except ImportError:
     FV = None
 
-VERSIONE = "1.64"   # v1.64: avviso quando il bollettino marea CPSM (opendata) resta fermo in un giorno feriale dopo le 11 (riga in FL_PROBLEMI, la sentinella lo riferisce al controllo giri); v1.63: tolte dal testo del verdetto le raffiche per punto di calcolo (avviso e "Per zona"); v1.62: raffica del verdetto = valore dell'app (massimo della media delle zone, senza nome di zona); controllo strumenti/prova_verdetto.py; v1.61: pagina Previsione con verdetto in 4 righe, spiegazioni richiudibili ("Come è calcolato"), marea con i soli estremi utili alla fascia, riga unica se asciutto, legenda del vento corretta; v1.60: salvata per le ore gia' iniziate la previsione emessa prima di quell'ora ("prima"); v1.59: riflessioni solo con dati ("Da sapere"), niente frase sul mare formato; "Forecast Lagoon" al posto di "Stima"; v1.58: segnalate le fonti essenziali mancanti (onda al largo, bollettino marea); v1.57: correnti nei canali come fasce colorate, dentro lo schermo del telefono; v1.56: salvata la pressione prevista ora per ora (per l'app e la verifica); v1.55: nella tabella dell'onda una sola altezza in cm (quella corretta), senza spiegazioni; v1.54: la forbice delle ore incerte comprende sempre la stima; v1.53: testo delle ore incerte corretto (la stima segue ICON-D2, il piu' alto dei due); v1.52: fasce 05-12, 12-18, 18-24; aggiornamento della fascia in corso (file _agg, esclusi dalla verifica); --solo-marea; storico bollettini CPSM; colmo dell'astronomica al centro del tratto piatto; v1.51: regola di prudenza con la correzione di ECMWF della fascia; v1.50: tre fasce (05-12, 13-18, 19-24), Open-Meteo una volta per giro, PDF sintetico; v1.49: } mancante nel blocco nebbia
+VERSIONE = "1.65"   # v1.65: nebbia "possibile in banchi locali" nelle ore con probabilita' sotto NEBBIA_SOGLIA_MIN ma codice meteo nebbia di un modello (campo banchi); v1.64: avviso quando il bollettino marea CPSM (opendata) resta fermo in un giorno feriale dopo le 11 (riga in FL_PROBLEMI, la sentinella lo riferisce al controllo giri); v1.63: tolte dal testo del verdetto le raffiche per punto di calcolo (avviso e "Per zona"); v1.62: raffica del verdetto = valore dell'app (massimo della media delle zone, senza nome di zona); controllo strumenti/prova_verdetto.py; v1.61: pagina Previsione con verdetto in 4 righe, spiegazioni richiudibili ("Come è calcolato"), marea con i soli estremi utili alla fascia, riga unica se asciutto, legenda del vento corretta; v1.60: salvata per le ore gia' iniziate la previsione emessa prima di quell'ora ("prima"); v1.59: riflessioni solo con dati ("Da sapere"), niente frase sul mare formato; "Forecast Lagoon" al posto di "Stima"; v1.58: segnalate le fonti essenziali mancanti (onda al largo, bollettino marea); v1.57: correnti nei canali come fasce colorate, dentro lo schermo del telefono; v1.56: salvata la pressione prevista ora per ora (per l'app e la verifica); v1.55: nella tabella dell'onda una sola altezza in cm (quella corretta), senza spiegazioni; v1.54: la forbice delle ore incerte comprende sempre la stima; v1.53: testo delle ore incerte corretto (la stima segue ICON-D2, il piu' alto dei due); v1.52: fasce 05-12, 12-18, 18-24; aggiornamento della fascia in corso (file _agg, esclusi dalla verifica); --solo-marea; storico bollettini CPSM; colmo dell'astronomica al centro del tratto piatto; v1.51: regola di prudenza con la correzione di ECMWF della fascia; v1.50: tre fasce (05-12, 13-18, 19-24), Open-Meteo una volta per giro, PDF sintetico; v1.49: } mancante nel blocco nebbia
 # v1.50: fasce della giornata (scelta di Ennio 23/11/2026). La fascia della sera finisce a mezzanotte: "24:00" = 23:59 interno.
 FINE_GIORNO = dt.time(23, 59)
 PERIODI = [("mattino", 5, 12), ("pomeriggio", 13, 18), ("sera", 19, 23)]
@@ -1309,6 +1309,8 @@ def calcola(giorno, da, a, OM, M, MA, C, CP=([], None), MAR=None, ARIA=None, ENS
     PE = probabilita_nebbia(ENS, [k(h) for h in ore]) if ENS else {}
     for h, r in zip(ore, nebbia_ore):
         r["prob"], r["scenari"] = PE.get(k(h), (None, 0))
+        # v1.65: sotto soglia per gli scenari, ma un modello ha il codice nebbia -> banchi locali possibili
+        r["banchi"] = bool(r["codice_nebbia"]) and r["prob"] is not None and r["prob"] < NEBBIA_SOGLIA_MIN
     nb_max = max((r["livello"] for r in nebbia_ore), default=0)
     ore_n = [r["ora"] for r in nebbia_ore if r["livello"] == nb_max] if nb_max else []
     nebbia = {"livello": nb_max, "testo": NEBBIA_LIVELLI[nb_max],
@@ -1324,7 +1326,8 @@ def calcola(giorno, da, a, OM, M, MA, C, CP=([], None), MAR=None, ARIA=None, ENS
                        "dalle": sopra[0] if sopra else None, "alle": (f"{int(sopra[-1][:2]) + 1:02d}:00" if sopra else None),
                        "soglia_alta": NEBBIA_SOGLIA_ALTA, "soglia_min": NEBBIA_SOGLIA_MIN,
                        "fonte_prob": f"ICON-D2-EPS, {max(r['scenari'] for r in nebbia_ore)} scenari (20 membri × punti della zona)",
-                       "nota": "probabilità dai modelli, non ancora verificata con le misure"})
+                       "nota": "probabilità dai modelli, non ancora verificata con le misure",
+                       "banchi_ore": [r["ora"] for r in nebbia_ore if r.get("banchi")]})   # v1.65
     note_meteo = []
     t0e, t0d = Tec.get(k(ore[0])), (T_d2_mestre if aria_punto else T_d2_acqua).get(k(ore[0]))
     if None not in (t0e, t0d) and abs(t0e - t0d) >= 3:
@@ -1703,13 +1706,14 @@ else if((Me.pioggia_ore||[]).length){const PO=Me.pioggia_ore,N=PO.length,W=380,H
 // v1.47: nebbia ora per ora, come nella pagina della zona del sito (solo a parole, niente percentuali)
 if(Me.nebbia&&(Me.nebbia_ore||[]).length){const N=Me.nebbia,O=Me.nebbia_ore,PR=N.prob_max!=null,
   cat=o=>PR?(o.prob==null?0:o.prob>=N.soglia_alta?2:o.prob>=N.soglia_min?1:0):(o.livello||0),
-  TX=['non probabile','poco probabile','probabile'],CO=['#e2e8f0','#facc15','#475569'],cmax=Math.max(...O.map(cat));
-  const hh=O.filter(o=>cat(o)===cmax&&cmax>0).map(o=>o.ora.slice(0,2));
+  TX=['non probabile','poco probabile','probabile'],CO=['#e2e8f0','#facc15','#475569'],cmax=Math.max(...O.map(cat)),
+  BC='#93c5fd',bk=o=>cmax===0&&o.banchi,hb=O.filter(bk).map(o=>o.ora.slice(0,2));   // v1.65: banchi locali possibili
+  const hh=cmax>0?O.filter(o=>cat(o)===cmax).map(o=>o.ora.slice(0,2)):hb;
   const bar=h('div',{style:'display:flex;gap:3px;margin-top:8px'});
-  O.forEach(o=>bar.append(h('div',{style:'flex:1;text-align:center'},h('div',{style:'height:10px;border-radius:4px;background:'+CO[cat(o)]}),h('div',{style:'font-size:11px;color:#64748b;margin-top:3px'},o.ora.slice(0,2)))));
+  O.forEach(o=>bar.append(h('div',{style:'flex:1;text-align:center'},h('div',{style:'height:10px;border-radius:4px;background:'+(bk(o)?BC:CO[cat(o)])}),h('div',{style:'font-size:11px;color:#64748b;margin-top:3px'},o.ora.slice(0,2)))));
   cmt.append(h('h3',{style:'margin:14px 0 0;font-size:13px;color:var(--mu)'},'🌫 Nebbia ora per ora'),
-    h('div',{style:'font-weight:700;margin-top:6px'},'Nebbia '+TX[cmax]+(hh.length?' · ore '+hh[0]+'–'+String(+hh[hh.length-1]+1).padStart(2,'0'):'')),bar,
-    come(h('div',{cls:'nota',html:'<b style="color:'+CO[2]+'">■</b> probabile · <b style="color:'+CO[1]+'">■</b> poco probabile · <b style="color:#cbd5e1">■</b> non probabile. '+(PR?'Dagli scenari '+(N.fonte_prob||'ICON-D2-EPS')+'. ':'Dal modello deterministico (ensemble non disponibile). ')+'Indicazione dai modelli, non ancora verificata con la visibilità misurata. Non cambia il semaforo.'})));}
+    h('div',{style:'font-weight:700;margin-top:6px'},'Nebbia '+(hb.length?'possibile in banchi locali':TX[cmax])+(hh.length?' · ore '+hh[0]+'–'+String(+hh[hh.length-1]+1).padStart(2,'0'):'')),bar,
+    come(h('div',{cls:'nota',html:'<b style="color:'+CO[2]+'">■</b> probabile · <b style="color:'+CO[1]+'">■</b> poco probabile · '+(hb.length?'<b style="color:'+BC+'">■</b> banchi locali possibili (gli scenari non la danno, ma un modello ha il codice nebbia) · ':'')+'<b style="color:#cbd5e1">■</b> non probabile. '+(PR?'Dagli scenari '+(N.fonte_prob||'ICON-D2-EPS')+'. ':'Dal modello deterministico (ensemble non disponibile). ')+'Indicazione dai modelli, non ancora verificata con la visibilità misurata. Non cambia il semaforo.'})));}
 if(Me.note.length)cmt.append(come(...Me.note.map(t=>h('div',{cls:'nota'},t))));
 let MARE=null;
 if(D.mare){const cv=D.mare.righe.some(r=>r.vento!=null);
@@ -1803,6 +1807,7 @@ def dati_sintesi(giorno, cartella="Previsioni"):
             cat = lambda o: o.get("livello") or 0
         cmax = max((cat(o) for o in NO), default=0)
         hn = [o["ora"][:2] for o in NO if cmax and cat(o) == cmax]
+        hb = [o["ora"][:2] for o in NO if not cmax and o.get("banchi")]       # v1.65
         M = P.get("marea") or {}
         fa = M.get("fascia") or [0, 1440]
         est = [{"tipo": e["tipo"], "ora": e["ora"], "cm": e.get("cm")} for e in ((M.get("zona") or {}).get("estremi") or []) if fa[0] <= e.get("min", -1) <= fa[1]]
@@ -1816,8 +1821,8 @@ def dati_sintesi(giorno, cartella="Previsioni"):
                       "dir": mv.group(1) if mv else None, "estremi": est, "fase": seq[0].get("fase") if seq and not est else None,
                       "pioggia": max(pr) if pr else None, "pioggia_ore": [o["ora"][:2] for o in Me.get("pioggia_ore") or []
                                                                          if ((o.get("prob_D2") if o.get("prob_D2") is not None else o.get("prob_EC")) or 0) >= 20],
-                      "nebbia": ["non probabile", "poco probabile", "probabile"][cmax] if NO else None,
-                      "nebbia_ore": [hn[0], f"{int(hn[-1]) + 1:02d}"] if hn else None,
+                      "nebbia": ("possibile in banchi locali" if hb else ["non probabile", "poco probabile", "probabile"][cmax]) if NO else None,
+                      "nebbia_ore": [hn[0], f"{int(hn[-1]) + 1:02d}"] if hn else [hb[0], f"{int(hb[-1]) + 1:02d}"] if hb else None,
                       "incerta": [o.get("ora") for o in ore if o.get("incerta")],
                       "generato": P.get("generato"), "provvisoria": g.date() < giorno and g.hour < 14 and g.date() == giorno - dt.timedelta(days=1),
                       "versione": P.get("versione")})
