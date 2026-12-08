@@ -46,7 +46,7 @@ try:
 except ImportError:
     FV = None
 
-VERSIONE = "1.65"   # v1.65: nebbia "possibile in banchi locali" nelle ore con probabilita' sotto NEBBIA_SOGLIA_MIN ma codice meteo nebbia di un modello (campo banchi); v1.64: avviso quando il bollettino marea CPSM (opendata) resta fermo in un giorno feriale dopo le 11 (riga in FL_PROBLEMI, la sentinella lo riferisce al controllo giri); v1.63: tolte dal testo del verdetto le raffiche per punto di calcolo (avviso e "Per zona"); v1.62: raffica del verdetto = valore dell'app (massimo della media delle zone, senza nome di zona); controllo strumenti/prova_verdetto.py; v1.61: pagina Previsione con verdetto in 4 righe, spiegazioni richiudibili ("Come è calcolato"), marea con i soli estremi utili alla fascia, riga unica se asciutto, legenda del vento corretta; v1.60: salvata per le ore gia' iniziate la previsione emessa prima di quell'ora ("prima"); v1.59: riflessioni solo con dati ("Da sapere"), niente frase sul mare formato; "Forecast Lagoon" al posto di "Stima"; v1.58: segnalate le fonti essenziali mancanti (onda al largo, bollettino marea); v1.57: correnti nei canali come fasce colorate, dentro lo schermo del telefono; v1.56: salvata la pressione prevista ora per ora (per l'app e la verifica); v1.55: nella tabella dell'onda una sola altezza in cm (quella corretta), senza spiegazioni; v1.54: la forbice delle ore incerte comprende sempre la stima; v1.53: testo delle ore incerte corretto (la stima segue ICON-D2, il piu' alto dei due); v1.52: fasce 05-12, 12-18, 18-24; aggiornamento della fascia in corso (file _agg, esclusi dalla verifica); --solo-marea; storico bollettini CPSM; colmo dell'astronomica al centro del tratto piatto; v1.51: regola di prudenza con la correzione di ECMWF della fascia; v1.50: tre fasce (05-12, 13-18, 19-24), Open-Meteo una volta per giro, PDF sintetico; v1.49: } mancante nel blocco nebbia
+VERSIONE = "1.66"   # v1.66: bollettino CPSM fermo non segnalato nei festivi (nazionali e di Venezia); v1.65: nebbia "possibile in banchi locali" nelle ore con probabilita' sotto NEBBIA_SOGLIA_MIN ma codice meteo nebbia di un modello (campo banchi); v1.64: avviso quando il bollettino marea CPSM (opendata) resta fermo in un giorno feriale dopo le 11 (riga in FL_PROBLEMI, la sentinella lo riferisce al controllo giri); v1.63: tolte dal testo del verdetto le raffiche per punto di calcolo (avviso e "Per zona"); v1.62: raffica del verdetto = valore dell'app (massimo della media delle zone, senza nome di zona); controllo strumenti/prova_verdetto.py; v1.61: pagina Previsione con verdetto in 4 righe, spiegazioni richiudibili ("Come è calcolato"), marea con i soli estremi utili alla fascia, riga unica se asciutto, legenda del vento corretta; v1.60: salvata per le ore gia' iniziate la previsione emessa prima di quell'ora ("prima"); v1.59: riflessioni solo con dati ("Da sapere"), niente frase sul mare formato; "Forecast Lagoon" al posto di "Stima"; v1.58: segnalate le fonti essenziali mancanti (onda al largo, bollettino marea); v1.57: correnti nei canali come fasce colorate, dentro lo schermo del telefono; v1.56: salvata la pressione prevista ora per ora (per l'app e la verifica); v1.55: nella tabella dell'onda una sola altezza in cm (quella corretta), senza spiegazioni; v1.54: la forbice delle ore incerte comprende sempre la stima; v1.53: testo delle ore incerte corretto (la stima segue ICON-D2, il piu' alto dei due); v1.52: fasce 05-12, 12-18, 18-24; aggiornamento della fascia in corso (file _agg, esclusi dalla verifica); --solo-marea; storico bollettini CPSM; colmo dell'astronomica al centro del tratto piatto; v1.51: regola di prudenza con la correzione di ECMWF della fascia; v1.50: tre fasce (05-12, 13-18, 19-24), Open-Meteo una volta per giro, PDF sintetico; v1.49: } mancante nel blocco nebbia
 # v1.50: fasce della giornata (scelta di Ennio 23/11/2026). La fascia della sera finisce a mezzanotte: "24:00" = 23:59 interno.
 FINE_GIORNO = dt.time(23, 59)
 PERIODI = [("mattino", 5, 12), ("pomeriggio", 13, 18), ("sera", 19, 23)]
@@ -500,11 +500,21 @@ def scarica_cpsm(path=None):
     return sorted(out, key=lambda e: e[1]), emessa
 
 
+def festivo(d):
+    """v1.66: festivi nazionali e di Venezia (25/4 San Marco, 21/11 Madonna della Salute), con il Lunedi' dell'Angelo."""
+    a, b, c = d.year % 19, d.year // 100, d.year % 100                       # Pasqua (algoritmo di Meeus/Jones/Butcher)
+    h = (19 * a + b - b // 4 - (b - (b + 8) // 25 + 1) // 3 + 15) % 30
+    l = (32 + 2 * (b % 4) + 2 * (c // 4) - h - c % 4) % 7
+    m = (h + l - 7 * ((a + 11 * h + 22 * l) // 451) + 114)
+    pasquetta = dt.date(d.year, m // 31, m % 31 + 1) + dt.timedelta(days=1)
+    return d == pasquetta or (d.day, d.month) in {(1, 1), (6, 1), (25, 4), (1, 5), (2, 6), (15, 8), (1, 11), (21, 11), (8, 12), (25, 12), (26, 12)}
+
+
 def marea_bollettino_stantio(emessa, adesso):
     """v1.64: True se il bollettino di previsione CPSM (opendata) e' fermo quando dovrebbe essercene uno nuovo:
     giorno feriale (lun-ven), dopo le 11:00 italiane, ed emissione non di oggi. Nel weekend il CPSM puo' non
     emettere, quindi non si segnala (niente falsi allarmi). 'emessa' e' "gg/mm HH:MM" come da scarica_cpsm."""
-    if adesso.weekday() >= 5 or adesso.hour < 11:
+    if adesso.weekday() >= 5 or adesso.hour < 11 or festivo(adesso.date()):   # v1.66: anche nei festivi
         return False
     if not emessa:
         return True
