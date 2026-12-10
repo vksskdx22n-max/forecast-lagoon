@@ -81,11 +81,13 @@ h1 span{color:var(--teal)}
 .zmeta{font-size:12.5px;line-height:1.15;color:var(--mut);margin-top:1px;white-space:nowrap}
 /* v3.58: due banner nello stesso stile (testo bianco, maiuscolo, stessa grandezza e font) */
 .adMap,.ppill2{font-size:15px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--txt);border:1.5px solid rgba(95,212,208,.75);border-radius:999px;padding:6px 15px;box-shadow:0 2px 12px rgba(0,0,0,.35)}
-.vcv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.hero svg.sopra{pointer-events:none}   /* v4.03: scie del vento tra la cartina e le scritte */
-.vbtn{width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(95,212,208,.8);background:rgba(6,19,29,.86);color:var(--txt);font-size:15px;padding:0;flex:none;cursor:pointer}
-.hero:has(.vbar.on) .credit{bottom:50px}
-.vbar{position:absolute;left:8px;bottom:8px;display:flex;align-items:center;gap:8px}.vbar.on{right:8px}.vbar input{flex:1;min-width:0;height:36px;margin:0;accent-color:#5fd4d0}
-.vbar .vet{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(6,19,29,.86);border:1.5px solid rgba(95,212,208,.8);border-radius:999px;padding:0 12px;height:38px;display:flex;align-items:center;cursor:pointer}
+.vapri{position:absolute;left:8px;bottom:8px;height:34px;border-radius:999px;border:1.5px solid rgba(95,212,208,.8);background:rgba(6,19,29,.86);color:var(--txt);font-size:11.5px;font-weight:800;font-family:inherit;letter-spacing:.06em;text-transform:uppercase;padding:0 13px;cursor:pointer}   /* v4.04 */
+#vpop{position:fixed;inset:0;z-index:50;background:#06131d;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#vpop .vtesta{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px}#vpop .adMap{position:static}
+#vpop .vmappa{position:relative;flex:1;min-height:0;overflow:hidden}#vpop .vmappa svg,.vcv{position:absolute;inset:0;width:100%;height:100%}.vcv,#vpop svg.sopra{pointer-events:none}
+#vpop .credit{bottom:4px}
+.vbtn{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(95,212,208,.8);background:rgba(6,19,29,.86);color:var(--txt);font-size:16px;padding:0;flex:none;cursor:pointer}
+.vbar{display:flex;align-items:center;gap:12px;padding:10px 14px 14px;width:100%;max-width:640px;margin:0 auto;box-sizing:border-box}.vbar input{flex:1;min-width:0;height:40px;margin:0;accent-color:#5fd4d0}
 .adMap{position:absolute;left:12px;top:10px;background:rgba(6,19,29,.84);pointer-events:none}.adMap:empty{display:none}
 .adMap small{letter-spacing:.11em;text-transform:uppercase;color:var(--txt);font-weight:800;font-size:15px;margin-left:6px}
 .prevband{display:flex;justify-content:center;border-top:3px solid var(--teal);box-shadow:0 2px 10px rgba(95,212,208,.22);margin:8px 0 4px;padding:14px 0 8px}   /* v3.58: PREVISIONE centrata, stacco teal marcato */
@@ -468,14 +470,14 @@ function home(){
  const TG=titoloGiorno(),ult=TG.data;
  let h=`<div class="home h24"><header class="testa"><div><h1>Forecast <span>Lagoon</span></h1><div class="sub">Laguna di Venezia · v${esc(VERSIONE)}${D.autore?' · a cura di '+esc(D.autore):''}</div></div><div class="infos"><div class="info" role="button" aria-label="Quanto è affidabile la previsione" onclick="location.hash='affidabilita'" style="font-style:normal;font-family:inherit;font-size:13px">%</div><div class="info" role="button" aria-label="Istruzioni" onclick="istruzioni()">i</div></div></header>
  <div class="hero">${mappa('40 -60 1000 1360',{meet:true,labels:true,click:true,k:'h',fo:.4,sw:4.5,adesso:true})}<div class="shade" style="background:linear-gradient(180deg,rgba(6,19,29,.55) 0%,rgba(6,19,29,0) 18%,rgba(6,19,29,0) 84%,rgba(6,19,29,.95) 100%)"></div>
- <div class="adMap" data-admap></div><div class="credit">© ESA · Copernicus Sentinel-2</div><div class="vbar" data-vbar></div></div>${TG.h}${ritardo()}<div class="zones">`;
+ <div class="adMap" data-admap></div><div class="credit">© ESA · Copernicus Sentinel-2</div><button class="vapri" onclick="event.stopPropagation();apriVento()">▶ Vento animato</button></div>${TG.h}${ritardo()}<div class="zones">`;
  D.zone.forEach(z=>{const v=ultima(z),s=v&&v.sintesi;
   if(!z.attiva||!v){h+=`<div class="zc off" ${z.attiva?`onclick="location.hash='zona/${z.id}'"`:''}><div class="bar" style="background:var(--nd)"></div><div class="in"><div class="r1"><span class="zname">${esc(z.nome)}</span><span class="sp"></span><span class="chip" style="background:#22394B;color:var(--mut)">In arrivo</span></div></div></div>`;return}
   const nota=v.data!==ult||(v.provvisoria!==TG.rif&&relativo(v.data)!=='Oggi')?`<span class="zmeta">${v.data!==ult?esc(etichetta(v.data))+' · ':''}${v.provvisoria?'Provvisoria':'Definitiva'}${v.emessa?' '+esc(v.emessa):''}</span>`:'';
   h+=`<div class="zc" onclick="location.hash='zona/${z.id}/${v.data}/${v.finestra.slice(0,2)}'"><div class="bar" style="background:${col(v.colore)}"></div><div class="in">
   <div class="r1"><span class="zname">${esc(z.nome)}</span>${piogZona(s)}<span class="sp"></span><span class="wind">${rng(s.vento_min,s.vento_max)} kn${s.direzione?' · '+esc(s.direzione):''}${incSegno(s)}</span></div>
   ${nota?`<div class="r2">${nota}</div>`:''}${m24(adessoIT().d,z.id)||m24(v.data,z.id)?`<div class="g24h" data-g24="${v.data}|${z.id}|${esc(v.finestra)}" data-casa="1" data-h="${nota?70:89}"></div>`:''}</div></div>`});
- app.innerHTML=h+'</div><div class="foot">Indicativa: non sostituisce i bollettini ufficiali · <span class="flink" role="button" onclick="istruzioni()">Fonti e licenze → (i)</span></div></div>';window.scrollTo(0,0);disegna24();avviaCartina()}
+ app.innerHTML=h+'</div><div class="foot">Indicativa: non sostituisce i bollettini ufficiali · <span class="flink" role="button" onclick="istruzioni()">Fonti e licenze → (i)</span></div></div>';window.scrollTo(0,0);disegna24()}
 function curva(s){
  const C=s.marea_curva||[],A=s.marea_astro||[];if(C.length<2)return '';
  const all=C.concat(A).map(p=>p[1]),mn=Math.min(...all)-5,mx=Math.max(...all)+5,x0=C[0][0],x1=C[C.length-1][0],W=330,H=110;
@@ -707,8 +709,7 @@ async function allerteUI(msg){
    else if(a==='prova'){const s=await (await navigator.serviceWorker.ready).pushManager.getSubscription();const r=await allPost('prova',s.toJSON());allerteUI(r.push_http<300?'Prova inviata: la notifica arriva tra pochi secondi.':'Prova non riuscita ('+(r.push_http||r.error)+').')}
   }catch(err){allerteUI('Errore: '+(err&&err.message||err))}})
 }
-// v4.03: cartina animata. Adesso = vento misurato per zona (niente scie dove manca; in mare non c'e' un vento misurato).
-// Previsione (tasto ▶) = vento previsto ora per ora, anche al largo. PV = ora scelta "data|ora" (null = adesso).
+// v4.04: previsione animata del vento in un riquadro a tutto schermo (in prima pagina la cartina resta ferma). PV = ora scelta "data|ora".
 let PV=null,PT=null,RAF=0;
 const MARE_C=[830,850,185];   // cerchio indicativo del mare aperto, in coordinate della cartina
 function orePrev(){const N=adessoIT(),min=N.d+'|'+String(Math.floor(N.m/60)).padStart(2,'0'),M={};
@@ -719,21 +720,19 @@ function orePrev(){const N=adessoIT(),min=N.d+'|'+String(Math.floor(N.m/60)).pad
 function oraPrev(){if(PV==null)return null;const L=orePrev(),i=Math.max(0,L.findIndex(o=>o.k>=PV));return L.length?{L,i,o:L[i]}:null}
 const semDi=kn=>{const r=D.regole||{},n=Math.round(kn),v=r.verde_fino_a??6,x=r.rosso_da??13;return n<=v?'verde':n<x?'giallo':'rosso'};
 const cardDi=g=>g==null?'':['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSO','SO','OSO','O','ONO','NO','NNO'][Math.floor((g+11.25)%360/22.5)];
-function ventoCartina(){const P=oraPrev(),R={};
- if(P){for(const k in P.o.zone){const o=P.o.zone[k];if(o.dir_g!=null)R[k]={kn:o.stima,g:o.dir_g}}
-  if(P.o.mare&&P.o.mare.dir_g!=null)R.mare={kn:P.o.mare.kn,g:P.o.mare.dir_g};return R}
- for(const k in (AD&&AD.zone)||{}){const a=AD.zone[k];if(a&&a.kn!=null&&a.dir_g!=null&&(a.disponibile||(a.eta_min!=null&&a.eta_min<=45)))R[k]={kn:a.kn,g:a.dir_g}}
- return R}
+function ventoCartina(){const P=oraPrev(),R={};if(!P)return R;
+ for(const k in P.o.zone){const o=P.o.zone[k];if(o.dir_g!=null)R[k]={kn:o.stima,g:o.dir_g}}
+ if(P.o.mare&&P.o.mare.dir_g!=null)R.mare={kn:P.o.mare.kn,g:P.o.mare.dir_g};return R}
 function targa(g,txt,dg,colore){const x=+g.dataset.x,y=+g.dataset.y,fr=dg!=null,tx=x+(fr?66:28);
  g.innerHTML=`<rect x="${x}" y="${y}" width="10" height="72" rx="36" fill="#06131d" fill-opacity=".82" stroke="#5fd4d0" stroke-opacity=".55"/>`+
   (fr?`<g transform="translate(${x+35},${y+36}) rotate(${dg+180}) scale(1.28)"><path d="M0,-17 L11,8 L0,3 L-11,8 Z" fill="#eaf3f7"/></g>`:'')+
   `<text x="${tx}" y="${y+51}" fill="${colore}" font-size="47" font-weight="700">${esc(txt)}</text>`;   // v3.59: nodi 47 (prima 37)
  let wd=txt.length*25+92;try{wd=Math.round(tx-x+g.querySelector('text').getBBox().width+28)}catch(e){}g.querySelector('rect').setAttribute('width',wd);const vb=(g.ownerSVGElement&&g.ownerSVGElement.viewBox.baseVal)||null,dx=vb?Math.min(0,vb.x+vb.width-12-(x+wd)):0;g.setAttribute('transform',dx?`translate(${dx},0)`:'')}
-function cartinaPrev(){const P=oraPrev(),h=document.querySelector('.hero');if(!h||!P)return;const o=P.o,r=relativo(o.data),d=dataDi(o.data);
- h.querySelector('[data-admap]').innerHTML=`Previsione<small>${esc(r||GG[d.getDay()]+' '+d.getDate())} ${o.ora}:00</small>`;
- h.querySelectorAll('[data-azona]').forEach(el=>{const z=o.zone[el.dataset.azona],hex=getComputedStyle(document.documentElement).getPropertyValue('--'+(z&&TXT[z.sem]?z.sem:'nd')).trim();el.setAttribute('fill',hex);el.setAttribute('stroke',hex)});
- h.querySelectorAll('[data-adm]').forEach(g=>{const z=o.zone[g.dataset.adm];targa(g,z?`${Math.round(z.stima)} kn${z.dir?' '+z.dir:''}${z.raff!=null?' · raff. '+Math.round(z.raff):''}`:'non disponibile',z?z.dir_g:null,'#eaf3f7')});
- h.querySelectorAll('[data-admo]').forEach(g=>{const m=o.mare;if(!m){g.innerHTML='';return}const x=668,y=776,w=336;
+function cartinaPrev(){const P=oraPrev(),h=document.getElementById('vpop');if(!h||!P)return;const o=P.o,r=relativo(o.data),d=dataDi(o.data);
+ h.querySelector('[data-padmap]').innerHTML=`Previsione<small>${esc(r||GG[d.getDay()]+' '+d.getDate())} ${o.ora}:00</small>`;
+ h.querySelectorAll('[data-pzona]').forEach(el=>{const z=o.zone[el.dataset.pzona],hex=getComputedStyle(document.documentElement).getPropertyValue('--'+(z&&TXT[z.sem]?z.sem:'nd')).trim();el.setAttribute('fill',hex);el.setAttribute('stroke',hex)});
+ h.querySelectorAll('[data-padm]').forEach(g=>{const z=o.zone[g.dataset.padm];targa(g,z?`${Math.round(z.stima)} kn${z.dir?' '+z.dir:''}${z.raff!=null?' · raff. '+Math.round(z.raff):''}`:'non disponibile',z?z.dir_g:null,'#eaf3f7')});
+ h.querySelectorAll('[data-padmo]').forEach(g=>{const m=o.mare;if(!m){g.innerHTML='';return}const x=668,y=776,w=336;
   g.innerHTML=`<circle cx="${MARE_C[0]}" cy="${MARE_C[1]}" r="${MARE_C[2]}" fill="var(--${semDi(m.kn)})" fill-opacity=".14" stroke="var(--${semDi(m.kn)})" stroke-width="3" stroke-dasharray="10 9"/>
    <rect x="${x}" y="${y}" width="${w}" height="168" rx="36" fill="#06131d" fill-opacity=".82" stroke="#5fd4d0" stroke-opacity=".55"/>
    <path d="M${x+26},${y+48} q12,-17 24,0 t24,0 t24,0" fill="none" stroke="#5fd4d0" stroke-width="7" stroke-linecap="round"/>
@@ -741,31 +740,37 @@ function cartinaPrev(){const P=oraPrev(),h=document.querySelector('.hero');if(!h
    <text x="${x+w/2}" y="${y+106}" text-anchor="middle" fill="#b9ccd8" font-size="32" font-weight="600">mare aperto</text>
    <text x="${x+w/2}" y="${y+146}" text-anchor="middle" fill="#eaf3f7" font-size="32" font-weight="700">vento ${Math.round(m.kn)} kn ${cardDi(m.dir_g)}</text>`})}
 function ferma(){clearInterval(PT);PT=null}
-function comandi(){const el=document.querySelector('[data-vbar]');if(!el)return;el.onclick=e=>e.stopPropagation();const P=oraPrev();el.classList.toggle('on',!!P);
- if(!P){el.innerHTML=orePrev().length?'<button class="vbtn" aria-label="Guarda la previsione ora per ora">▶</button>':'';const b=el.querySelector('button');if(b)b.onclick=()=>{PV=orePrev()[0].k;comandi();riempiAdesso();suona()};return}
- el.innerHTML=`<button class="vbtn" aria-label="Avvia o ferma">${PT?'❚❚':'▶'}</button><input type="range" min="0" max="${P.L.length-1}" step="1" value="${P.i}" aria-label="Ora della previsione"><span class="vet" role="button">Adesso</span>`;
+function comandi(){const el=document.querySelector('#vpop [data-vbar]');if(!el)return;const P=oraPrev();if(!P){el.innerHTML='';return}
+ el.innerHTML=`<button class="vbtn" aria-label="Avvia o ferma">${PT?'❚❚':'▶'}</button><input type="range" min="0" max="${P.L.length-1}" step="1" value="${P.i}" aria-label="Ora della previsione">`;
  el.querySelector('button').onclick=()=>{if(PT){ferma();comandi()}else suona()};
- el.querySelector('input').oninput=e=>{if(PT){ferma();el.querySelector('button').textContent='▶'}PV=P.L[+e.target.value].k;cartinaPrev()};
- el.querySelector('.vet').onclick=()=>{ferma();PV=null;comandi();riempiAdesso()}}
-function suona(){ferma();let P=oraPrev();if(!P)return;if(P.i>=P.L.length-1)PV=P.L[0].k;
- PT=setInterval(()=>{const q=oraPrev(),s=document.querySelector('[data-vbar] input');if(!q||!s||q.i>=q.L.length-1){ferma();comandi();return}PV=q.L[q.i+1].k;s.value=q.i+1;cartinaPrev()},1400);comandi();cartinaPrev()}
-function avviaCartina(){cancelAnimationFrame(RAF);const h=document.querySelector('.hero'),base=h&&h.querySelector('svg');if(!base)return;
- const sopra=base.cloneNode(false);sopra.classList.add('sopra');base.querySelectorAll('.alto').forEach(e=>sopra.appendChild(e));
- const cv=document.createElement('canvas');cv.className='vcv';base.after(cv,sopra);comandi();if(PV!=null)cartinaPrev();
- const x=cv.getContext('2d'),sc=document.createElement('canvas'),s=sc.getContext('2d'),m=document.createElement('canvas').getContext('2d');
+ el.querySelector('input').oninput=e=>{if(PT){ferma();el.querySelector('button').textContent='▶'}PV=P.L[+e.target.value].k;cartinaPrev()}}
+function suona(){ferma();const P=oraPrev();if(!P)return;if(P.i>=P.L.length-1)PV=P.L[0].k;
+ PT=setInterval(()=>{const q=oraPrev(),s=document.querySelector('#vpop input');if(!q||!s||q.i>=q.L.length-1){ferma();comandi();return}PV=q.L[q.i+1].k;s.value=q.i+1;cartinaPrev()},2000);comandi();cartinaPrev()}
+function chiudiVento(){ferma();cancelAnimationFrame(RAF);PV=null;const p=document.getElementById('vpop');if(p)p.remove()}
+function apriVento(){chiudiVento();const L=orePrev();if(!L.length||!G)return;PV=L[0].k;
+ const p=document.createElement('div');p.id='vpop';p.setAttribute('role','dialog');p.setAttribute('aria-label','Vento previsto ora per ora');
+ const svg=mappa('125 10 910 1170',{meet:true,labels:true,k:'v',fo:.3,sw:3,adesso:true}).replace(/data-azona/g,'data-pzona').replace(/data-admo/g,'data-padmo').replace(/data-adm=/g,'data-padm=');
+ p.innerHTML=`<div class="vtesta"><div class="adMap" data-padmap></div><button class="vbtn" data-chiudi aria-label="Chiudi">✕</button></div><div class="vmappa">${svg}<div class="credit">© ESA · Copernicus Sentinel-2</div></div><div class="vbar" data-vbar></div>`;
+ document.body.appendChild(p);p.querySelector('[data-chiudi]').onclick=chiudiVento;scie(p.querySelector('.vmappa'));comandi();suona()}
+// scie: trattini lunghi e fini con la coda che sfuma; velocita' e lunghezza crescono con i nodi
+function scie(h){const base=h.querySelector('svg'),sopra=base.cloneNode(false);sopra.classList.add('sopra');base.querySelectorAll('.alto').forEach(e=>sopra.appendChild(e));
+ const cv=document.createElement('canvas');cv.className='vcv';base.after(cv,sopra);
+ const x=cv.getContext('2d'),m=document.createElement('canvas').getContext('2d');
  const F={mare:new Path2D()};F.mare.arc(...MARE_C,0,7);const BB={mare:[645,665,1015,1035]};
  for(const k in G.bacini){F[k]=new Path2D(G.bacini[k]);BB[k]=G.bbox[k]}
- const nuovo=k=>{const b=BB[k];for(let n=0;n<60;n++){const px=b[0]+Math.random()*(b[2]-b[0]),py=b[1]+Math.random()*(b[3]-b[1]);if(m.isPointInPath(F[k],px,py))return{x:px,y:py,v:0}}return{x:b[0],y:b[1],v:99}};
- const Q={};for(const k in F)Q[k]=Array.from({length:k==='sud'?90:140},()=>{const p=nuovo(k);p.v=Math.random()*90;return p});
+ const punto=k=>{const b=BB[k];for(let n=0;n<60;n++){const px=b[0]+Math.random()*(b[2]-b[0]),py=b[1]+Math.random()*(b[3]-b[1]);if(m.isPointInPath(F[k],px,py))return{x:px,y:py,v:0,max:3+Math.random()*3}}return{x:b[0],y:b[1],v:0,max:1}};
+ const Q={};for(const k in F)Q[k]=Array.from({length:k==='sud'?32:48},()=>{const p=punto(k);p.v=Math.random()*p.max;return p});
  let ult=0,T=null,W=0,H=0;
- const giro=t=>{if(!cv.isConnected)return;RAF=requestAnimationFrame(giro);if(t-ult<32)return;const dt=Math.min((t-ult)/1000,.06);ult=t;
+ const giro=t=>{if(!cv.isConnected)return;RAF=requestAnimationFrame(giro);const dt=Math.min((t-ult)/1000||0,.05);ult=t;
   const d=Math.min(devicePixelRatio||1,2),w=Math.round(h.clientWidth*d),hh=Math.round(h.clientHeight*d);if(!w||!hh)return;
-  if(w!==W||hh!==H){W=cv.width=sc.width=w;H=cv.height=sc.height=hh;const c=base.getScreenCTM(),r=cv.getBoundingClientRect();if(!c)return;T=[c.a*d,0,0,c.d*d,(c.e-r.left)*d,(c.f-r.top)*d]}
-  s.setTransform(1,0,0,1,0,0);s.globalCompositeOperation='destination-in';s.fillStyle='rgba(0,0,0,.83)';s.fillRect(0,0,W,H);s.globalCompositeOperation='source-over';
-  s.setTransform(...T);s.strokeStyle='rgba(255,255,255,.85)';s.lineWidth=1.3*d/T[0];s.lineCap='round';const V=ventoCartina();
-  for(const k in V){if(!F[k])continue;const a=V[k].g*Math.PI/180,v=(8+V[k].kn*11)*dt,ux=-Math.sin(a)*v,uy=Math.cos(a)*v;s.save();s.clip(F[k]);s.beginPath();
-   Q[k].forEach((p,i)=>{const nx=p.x+ux,ny=p.y+uy;s.moveTo(p.x,p.y);s.lineTo(nx,ny);p.x=nx;p.y=ny;p.v+=dt*30;if(p.v>90||!m.isPointInPath(F[k],nx,ny))Q[k][i]=nuovo(k)});s.stroke();s.restore()}
-  x.clearRect(0,0,W,H);x.drawImage(sc,0,0)};
+  if(w!==W||hh!==H){const c=base.getScreenCTM(),r=cv.getBoundingClientRect();if(!c)return;W=cv.width=w;H=cv.height=hh;T=[c.a*d,0,0,c.d*d,(c.e-r.left)*d,(c.f-r.top)*d]}
+  x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,W,H);x.setTransform(...T);x.lineWidth=.7*d/T[0];x.lineCap='round';const V=ventoCartina();
+  for(const k in V){if(!F[k])continue;const a=V[k].g*Math.PI/180,dx=-Math.sin(a),dy=Math.cos(a),vel=4+V[k].kn*5.5,len=40+V[k].kn*9;
+   x.save();x.clip(F[k]);
+   Q[k].forEach((p,i)=>{p.x+=dx*vel*dt;p.y+=dy*vel*dt;p.v+=dt;if(p.v>p.max){Q[k][i]=punto(k);return}
+    const f=Math.min(1,p.v/.6,(p.max-p.v)/.6),tx=p.x-dx*len,ty=p.y-dy*len,g=x.createLinearGradient(tx,ty,p.x,p.y);
+    g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(1,`rgba(255,255,255,${(.95*f).toFixed(2)})`);x.strokeStyle=g;x.beginPath();x.moveTo(tx,ty);x.lineTo(p.x,p.y);x.stroke()});
+   x.restore()}};
  RAF=requestAnimationFrame(giro)}
 async function caricaAdesso(){if(!D||!D.adesso_url)return;try{const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);
  AD=await (await fetch(D.adesso_url,{cache:'no-store',signal:c.signal})).json();clearTimeout(t)}catch(e){AD=null}riempiAdesso()}
@@ -803,7 +808,7 @@ function riempiAdesso(){try{disegna24()}catch(e){console.error(e)}   // v3.72: r
   const gr=SV.length>1&&T?`<div class="ln"><span>${esc(fm(T.da_m))}</span><svg viewBox="0 0 300 34" preserveAspectRatio="none"><polyline fill="none" stroke="#cfe0e8" stroke-width="2.5" vector-effect="non-scaling-stroke" points="${SV.map((x,i)=>px(i)+','+py(x)).join(' ')}"/></svg><span>${esc(fm(W.m))}</span></div>`:'';
   el.style.display='';el.innerHTML=`<div class="t"><span>Visibilità adesso · misurata</span></div><div class="n"><span class="lv l${l}">${t}</span><span class="mt">${esc(fm(W.m))}</span></div>${l>0&&/BCFG/.test(W.wx||'')?'<div class="r">a banchi: a tratti si vede, a tratti no</div>':''}
   ${T?`<div class="r">${esc(T.testo)}</div>`:''}${gr}<div class="r" style="margin-top:6px">Venezia Tessera (aeroporto), ${esc(W.ora||'')}${z.tessera?' · '+esc(z.tessera):''}</div>`});
- disegnaVento();disegnaOnda();disegnaPressione();cartinaPrev()}
+ disegnaVento();disegnaOnda();disegnaPressione()}
 async function controlla(){caricaAdesso();try{
  const V=await (await fetch('versione.json',{cache:'no-store'})).json();
  if(V.codice&&V.codice!==CODICE&&!CODICE.startsWith('__')){autoAggiorna(V);return}
@@ -812,12 +817,13 @@ async function controlla(){caricaAdesso();try{
 let NASC=0;   // v3.53: tornando all'app dopo almeno 2 minuti la scelta di giorno e fascia riparte dalla fascia dell'orario
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){NASC=Date.now();return}
  if(document.visibilityState!=='visible')return;
- if(NASC){const vecchio=Date.now()-NASC>=2*60*1000;if(vecchio){FS=null;TFS=null;PV=null;ferma()}   // v3.68: rientrando nell'app si torna sempre alla prima pagina
+ if(NASC){const vecchio=Date.now()-NASC>=2*60*1000;if(vecchio){FS=null;TFS=null;chiudiVento()}   // v3.68: rientrando nell'app si torna sempre alla prima pagina
   if(location.hash.length>1){history.replaceState(null,'',location.pathname+location.search);vai();window.scrollTo(0,0)}else if(vecchio)vai()}
  NASC=0;controlla()});
 setInterval(controlla,15*60*1000);
 function vai(){if(!D||!G)return;const p=location.hash.replace(/^#/,'').split('/');if(p[0]==='zona')zona(p[1],p[2],p[3],p[4]);else if(p[0]==='giorni')giorni();else if(p[0]==='affidabilita')affidabilita();else home();riempiAdesso()}   // v3.55: p[4]='g' = aperta da Prossimi giorni
-window.addEventListener('hashchange',vai);
+window.addEventListener('hashchange',()=>{chiudiVento();vai()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')chiudiVento()});
 let T0=Date.now();   // v3.9: tocchi su fasce e mappa ignorati per 600 ms dopo il caricamento (tocco "rimbalzato" dal ricaricamento)
 document.addEventListener('click',e=>{if(Date.now()-T0<600&&e.target.closest&&e.target.closest('.zc,.hero')){e.preventDefault();e.stopPropagation()}},true);
 if(/[?&]v=/.test(location.search))history.replaceState(null,'',location.pathname+location.hash);   // v3.9: tolto ?v= dall'indirizzo
