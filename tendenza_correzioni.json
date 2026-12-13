@@ -3,14 +3,14 @@
  "nota": "Correzione media del vento (nodi da aggiungere) per modello e zona, dall'errore medio misurato con le stazioni CPSM: 22/08-21/11/2026, ore 05-12, Previous Runs Open-Meteo (ECMWF a 2-3 giorni, ICON-2i a 2 giorni). ICON-D2 al Centro usa la correzione di fd_verifica.",
  "kn": {
   "ecmwf_ifs025": {
-   "centro": 4.5,
-   "nord": 2.4,
-   "sud": 4.3
+   "centro": 6.1,
+   "nord": 2.7,
+   "sud": 6.0
   },
   "italia_meteo_arpae_icon_2i": {
-   "centro": 1.4,
-   "nord": 0.6,
-   "sud": 0.5
+   "centro": 2.1,
+   "nord": 1.4,
+   "sud": 1.7
   }
  },
  "iniziali": {
@@ -28,30 +28,30 @@
  "stato": {
   "ecmwf_ifs025": {
    "centro": {
-    "fonte": "iniziale",
-    "giorni": 19
+    "fonte": "misure",
+    "giorni": 20
    },
    "nord": {
-    "fonte": "iniziale",
-    "giorni": 19
+    "fonte": "misure",
+    "giorni": 20
    },
    "sud": {
-    "fonte": "iniziale",
-    "giorni": 19
+    "fonte": "misure",
+    "giorni": 20
    }
   },
   "italia_meteo_arpae_icon_2i": {
    "centro": {
-    "fonte": "iniziale",
-    "giorni": 19
+    "fonte": "misure",
+    "giorni": 20
    },
    "nord": {
-    "fonte": "iniziale",
-    "giorni": 19
+    "fonte": "misure",
+    "giorni": 20
    },
    "sud": {
-    "fonte": "iniziale",
-    "giorni": 19
+    "fonte": "misure",
+    "giorni": 20
    }
   }
  },
