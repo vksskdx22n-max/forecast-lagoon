@@ -6,7 +6,7 @@
  "zone": "Laguna Nord · bacino di Lido",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 326° NO · Maestrale. Media delle 4 zone di pesca: 2,3–3,9 nodi, raffiche medie fino a 4,6. Marea calante dalle 03:55 alla minima delle 09:40. Marea crescente dalle 09:40 alla massima delle 14:40. (Orari marea: previsione CPSM.)",
+  "testo": "Vento da 326° NO · Maestrale. Media delle 4 zone di pesca: 2,3–3,9 nodi, raffiche medie fino a 4,6. Marea calante dalle 03:55 alla minima delle 09:40. Marea crescente dalle 09:40 alla massima delle 14:00. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "verde",
@@ -90,10 +90,10 @@
     "sem": "verde",
     "stima": 3.2,
     "raff": 3.7,
-    "marea": "≈",
-    "cm_h": 1.4,
-    "corr": 0.03,
-    "verso": "esce",
+    "marea": "↑",
+    "cm_h": 2.3,
+    "corr": 0.02,
+    "verso": "entra",
     "incerta": false,
     "forbice": null
    },
@@ -103,8 +103,8 @@
     "stima": 2.6,
     "raff": 3.6,
     "marea": "↑",
-    "cm_h": 3.6,
-    "corr": 0.23,
+    "cm_h": 4.1,
+    "corr": 0.24,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -115,8 +115,8 @@
     "stima": 2.3,
     "raff": 2.7,
     "marea": "↑",
-    "cm_h": 3.6,
-    "corr": 0.25,
+    "cm_h": 3.8,
+    "corr": 0.34,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -875,13 +875,13 @@
    },
    {
     "tipo": "max",
-    "ora": "16/12 14:40",
+    "ora": "16/12 14:00",
     "cm": 30,
     "astro_ora": "14:37",
     "astro_cm": 37,
     "diff_cm": -7,
-    "diff_min": 2,
-    "min_curva": 880
+    "diff_min": -38,
+    "min_curva": 840
    },
    {
     "tipo": "min",
@@ -896,18 +896,18 @@
    {
     "tipo": "max",
     "ora": "17/12 04:45",
-    "cm": 55,
+    "cm": 50,
     "astro_ora": "04:47",
     "astro_cm": 64,
-    "diff_cm": -9,
+    "diff_cm": -14,
     "diff_min": -2,
     "min_curva": 1725
    }
   ],
-  "cpsm_emessa": "15/12 13:30",
+  "cpsm_emessa": "15/12 17:00",
   "fonte_fase": "previsione CPSM",
   "cpsm_vecchia": false,
-  "cpsm_eta_h": 22,
+  "cpsm_eta_h": 19,
   "ferma": false,
   "vel_max": 8.2,
   "sequenza": [
@@ -1378,103 +1378,103 @@
    ],
    [
     600,
-    15.5
+    15.6
    ],
    [
     610,
-    15.8
+    15.9
    ],
    [
     620,
-    16.1
+    16.2
    ],
    [
     630,
-    16.3
+    17.3
    ],
    [
     640,
-    17.6
+    17.8
    ],
    [
     650,
-    17.9
+    18.2
    ],
    [
     660,
-    18.1
+    18.7
    ],
    [
     670,
-    18.4
+    19.8
    ],
    [
     680,
-    19.7
+    20.1
    ],
    [
     690,
-    19.9
+    21.4
    ],
    [
     700,
-    20.9
-   ],
-   [
-    710,
-    21.5
-   ],
-   [
-    720,
     21.7
    ],
    [
-    730,
+    710,
     22.5
    ],
    [
-    740,
+    720,
     23.3
    ],
    [
+    730,
+    23.8
+   ],
+   [
+    740,
+    24.9
+   ],
+   [
     750,
-    23.5
+    25.2
    ],
    [
     760,
-    24.8
+    26.5
    ],
    [
     770,
-    25.1
+    26.8
    ],
    [
     780,
-    25.8
+    27.2
    ],
    [
     790,
-    26.6
+    28.5
    ],
    [
     800,
-    26.9
+    28.8
    ],
    [
     810,
-    27.1
+    29.1
    ],
    [
     820,
-    28.3
+    29.4
    ],
    [
     830,
-    28.7
+    29.7
    ],
    [
     840,
-    28.9
+    30.0
    ]
   ],
   "fonte_livello": "previsione CPSM",
@@ -1505,15 +1505,15 @@
    },
    {
     "ora": "10:00",
-    "cm_h": 1.4
+    "cm_h": 2.3
    },
    {
     "ora": "11:00",
-    "cm_h": 3.6
+    "cm_h": 4.1
    },
    {
     "ora": "12:00",
-    "cm_h": 3.6
+    "cm_h": 3.8
    }
   ],
   "zona": {
@@ -1681,11 +1681,11 @@
     ],
     [
      660,
-     15.3
+     15.4
     ],
     [
      670,
-     15.6
+     15.7
     ],
     [
      680,
@@ -1693,43 +1693,43 @@
     ],
     [
      690,
-     16.1
+     16.8
     ],
     [
      700,
-     17.0
+     17.4
     ],
     [
      710,
-     17.5
+     17.8
     ],
     [
      720,
-     17.7
+     18.2
     ],
     [
      730,
-     18.0
+     19.1
     ],
     [
      740,
-     18.9
+     19.5
     ],
     [
      750,
-     19.4
+     20.5
     ],
     [
      760,
-     20.1
+     21.0
     ],
     [
      770,
-     20.8
+     21.6
     ],
     [
      780,
-     21.1
+     22.4
     ]
    ],
    "estremi": [
@@ -1754,7 +1754,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "15/12/2026 16:55"
  },
  "correnti": {
   "ore": [
@@ -1792,15 +1793,15 @@
       "verso": "esce"
      },
      {
-      "ms": 0.03,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.23,
+      "ms": 0.02,
       "verso": "entra"
      },
      {
-      "ms": 0.25,
+      "ms": 0.24,
+      "verso": "entra"
+     },
+     {
+      "ms": 0.34,
       "verso": "entra"
      }
     ]
@@ -1829,7 +1830,7 @@
       "verso": "esce"
      },
      {
-      "ms": 0.08,
+      "ms": 0.06,
       "verso": "esce"
      },
      {
@@ -1837,7 +1838,7 @@
       "verso": "entra"
      },
      {
-      "ms": 0.16,
+      "ms": 0.25,
       "verso": "entra"
      }
     ]
@@ -1866,15 +1867,15 @@
       "verso": "esce"
      },
      {
-      "ms": 0.03,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.16,
+      "ms": 0.01,
       "verso": "entra"
      },
      {
-      "ms": 0.18,
+      "ms": 0.17,
+      "verso": "entra"
+     },
+     {
+      "ms": 0.24,
       "verso": "entra"
      }
     ]
@@ -1903,7 +1904,7 @@
       "verso": "esce"
      },
      {
-      "ms": 0.04,
+      "ms": 0.03,
       "verso": "esce"
      },
      {
@@ -1911,7 +1912,7 @@
       "verso": "entra"
      },
      {
-      "ms": 0.1,
+      "ms": 0.15,
       "verso": "entra"
      }
     ]
@@ -1936,19 +1937,19 @@
       "verso": "esce"
      },
      {
-      "ms": 0.33,
+      "ms": 0.34,
       "verso": "esce"
      },
      {
-      "ms": 0.1,
+      "ms": 0.08,
       "verso": "esce"
      },
      {
-      "ms": 0.13,
+      "ms": 0.12,
       "verso": "entra"
      },
      {
-      "ms": 0.16,
+      "ms": 0.26,
       "verso": "entra"
      }
     ]
@@ -2261,13 +2262,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "15/12 16:20",
-    "valore": "7,2"
+    "ora": "15/12 16:50",
+    "valore": "7,1"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "15/12 16:20",
-    "valore": "8,8"
+    "ora": "15/12 16:50",
+    "valore": "8,3"
    }
   ],
   "aria_acqua": [
@@ -2659,7 +2660,7 @@
     },
     {
      "tipo": "max",
-     "ora": "16/12 14:40",
+     "ora": "16/12 14:00",
      "cm": 30,
      "dentro": false
     }
