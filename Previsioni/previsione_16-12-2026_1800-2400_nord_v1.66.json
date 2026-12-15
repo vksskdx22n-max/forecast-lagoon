@@ -6,7 +6,7 @@
  "zone": "Laguna Nord · bacino di Lido",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 252° OSO · Ponente in rotazione a 23° NNE · Bora. Media delle 4 zone di pesca: 2,0–2,7 nodi, raffiche medie fino a 3,7. Marea calante dalle 14:40 alla minima delle 21:10. Marea crescente dalle 21:10 alla massima delle 04:45. (Orari marea: previsione CPSM; previsione CPSM emessa 14/12 17:00, 55 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Vento da 252° OSO · Ponente in rotazione a 23° NNE · Bora. Media delle 4 zone di pesca: 2,0–2,7 nodi, raffiche medie fino a 3,7. Marea calante dalle 14:40 alla minima delle 21:10. Marea crescente dalle 21:10 alla massima delle 04:45. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "verde",
@@ -664,22 +664,22 @@
    {
     "tipo": "max",
     "ora": "16/12 03:55",
-    "cm": 50,
+    "cm": 45,
     "astro_ora": "03:57",
     "astro_cm": 62,
-    "diff_cm": -12,
+    "diff_cm": -17,
     "diff_min": -2,
     "min_curva": 235
    },
    {
     "tipo": "min",
-    "ora": "16/12 10:00",
+    "ora": "16/12 09:40",
     "cm": 15,
     "astro_ora": "10:37",
     "astro_cm": 30,
     "diff_cm": -15,
-    "diff_min": -38,
-    "min_curva": 600
+    "diff_min": -58,
+    "min_curva": 580
    },
    {
     "tipo": "max",
@@ -712,10 +712,10 @@
     "min_curva": 1725
    }
   ],
-  "cpsm_emessa": "14/12 17:00",
+  "cpsm_emessa": "15/12 10:30",
   "fonte_fase": "previsione CPSM",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 55,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 37,
   "ferma": false,
   "vel_max": 8.5,
   "sequenza": [
@@ -1379,7 +1379,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "15/12/2026 10:16"
  },
  "correnti": {
   "ore": [
@@ -1778,13 +1779,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "15/12 08:20",
-    "valore": "5,7"
+    "ora": "15/12 10:10",
+    "valore": "6,8"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "15/12 08:20",
-    "valore": "5,2"
+    "ora": "15/12 10:10",
+    "valore": "7,0"
    }
   ],
   "aria_acqua": [
@@ -2108,7 +2109,7 @@
     }
    ],
    "ferma": false,
-   "vecchia_h": 55,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": true
