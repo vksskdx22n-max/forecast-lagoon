@@ -6,7 +6,7 @@
  "zone": "Laguna Sud · bacino di Chioggia",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 3° N · Tramontana in rotazione a 23° NNE · Bora. Media delle 4 zone di pesca: 4,1–5,0 nodi, raffiche medie fino a 6,4. Marea calante dalle 04:45 alla minima delle 12:05. Marea crescente dalle 12:05 alla massima delle 16:00. Marea calante dalle 16:00 alla minima delle 22:10. (Orari marea: previsione CPSM.)",
+  "testo": "Vento da 3° N · Tramontana in rotazione a 23° NNE · Bora. Media delle 4 zone di pesca: 4,1–5,0 nodi, raffiche medie fino a 6,4. Marea calante dalle 04:45 alla minima delle 12:05. Marea crescente dalle 12:05 alla massima delle 16:00. Marea calante dalle 16:00 alla minima delle 21:15. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "verde",
@@ -79,7 +79,7 @@
     "stima": 4.1,
     "raff": 5.5,
     "marea": "≈",
-    "cm_h": 0.1,
+    "cm_h": -0.4,
     "corr": 0.04,
     "verso": "entra",
     "incerta": false,
@@ -91,8 +91,8 @@
     "stima": 5.0,
     "raff": 6.3,
     "marea": "↓",
-    "cm_h": -1.8,
-    "corr": 0.05,
+    "cm_h": -3.8,
+    "corr": 0.1,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -103,8 +103,8 @@
     "stima": 5.0,
     "raff": 6.4,
     "marea": "↓",
-    "cm_h": -2.8,
-    "corr": 0.07,
+    "cm_h": -4.5,
+    "corr": 0.16,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -749,13 +749,13 @@
   "cpsm": [
    {
     "tipo": "min",
-    "ora": "16/12 21:10",
-    "cm": -5,
+    "ora": "16/12 20:40",
+    "cm": -10,
     "astro_ora": "21:07",
     "astro_cm": 9,
-    "diff_cm": -14,
-    "diff_min": 2,
-    "min_curva": -170
+    "diff_cm": -19,
+    "diff_min": -28,
+    "min_curva": -200
    },
    {
     "tipo": "max",
@@ -789,21 +789,31 @@
    },
    {
     "tipo": "min",
-    "ora": "17/12 22:10",
-    "cm": 10,
+    "ora": "17/12 21:15",
+    "cm": 5,
     "astro_ora": "22:07",
     "astro_cm": 16,
-    "diff_cm": -6,
-    "diff_min": 2,
-    "min_curva": 1330
+    "diff_cm": -11,
+    "diff_min": -52,
+    "min_curva": 1275
+   },
+   {
+    "tipo": "max",
+    "ora": "18/12 05:40",
+    "cm": 75,
+    "astro_ora": "05:40",
+    "astro_cm": 67,
+    "diff_cm": 8,
+    "diff_min": 0,
+    "min_curva": 1780
    }
   ],
-  "cpsm_emessa": "16/12 13:30",
+  "cpsm_emessa": "16/12 17:00",
   "fonte_fase": "previsione CPSM",
   "cpsm_vecchia": false,
-  "cpsm_eta_h": 28,
+  "cpsm_eta_h": 25,
   "ferma": false,
-  "vel_max": 4.0,
+  "vel_max": 4.5,
   "sequenza": [
    {
     "da": "16/12 21:07",
@@ -1228,99 +1238,99 @@
    ],
    [
     970,
-    25.0
+    24.9
    ],
    [
     980,
-    25.1
+    24.7
    ],
    [
     990,
-    25.1
+    24.6
    ],
    [
     1000,
-    25.1
+    24.3
    ],
    [
     1010,
-    24.4
+    23.4
    ],
    [
     1020,
-    24.2
-   ],
-   [
-    1030,
-    24.2
-   ],
-   [
-    1040,
-    23.3
-   ],
-   [
-    1050,
     23.2
    ],
    [
+    1030,
+    22.1
+   ],
+   [
+    1040,
+    22.0
+   ],
+   [
+    1050,
+    20.9
+   ],
+   [
     1060,
-    22.8
+    20.7
    ],
    [
     1070,
-    22.3
+    19.6
    ],
    [
     1080,
-    22.3
+    18.9
    ],
    [
     1090,
-    21.4
+    18.3
    ],
    [
     1100,
-    21.0
+    17.2
    ],
    [
     1110,
-    20.4
+    16.4
    ],
    [
     1120,
-    19.5
+    15.2
    ],
    [
     1130,
-    19.5
+    14.8
    ],
    [
     1140,
-    18.5
+    13.7
    ],
    [
     1150,
-    17.5
+    12.6
    ],
    [
     1160,
-    17.5
+    11.5
    ],
    [
     1170,
-    16.6
+    11.3
    ],
    [
     1180,
-    15.6
+    10.2
    ],
    [
     1190,
-    15.5
+    9.1
    ],
    [
     1200,
-    14.6
+    8.8
    ]
   ],
   "fonte_livello": "previsione CPSM",
@@ -1347,15 +1357,15 @@
    },
    {
     "ora": "16:00",
-    "cm_h": 0.1
+    "cm_h": -0.4
    },
    {
     "ora": "17:00",
-    "cm_h": -1.8
+    "cm_h": -3.8
    },
    {
     "ora": "18:00",
-    "cm_h": -2.8
+    "cm_h": -4.5
    }
   ],
   "zona": {
@@ -1483,79 +1493,79 @@
     ],
     [
      960,
-     24.3
-    ],
-    [
-     970,
-     24.4
-    ],
-    [
-     980,
-     24.4
-    ],
-    [
-     990,
      24.2
     ],
     [
-     1000,
-     23.8
+     970,
+     24.0
     ],
     [
-     1010,
-     23.7
+     980,
+     23.9
     ],
     [
-     1020,
+     990,
      23.4
     ],
     [
-     1030,
-     23.0
+     1000,
+     22.9
     ],
     [
-     1040,
-     22.8
-    ],
-    [
-     1050,
+     1010,
      22.5
     ],
     [
-     1060,
-     22.3
+     1020,
+     21.9
     ],
     [
-     1070,
-     22.0
-    ],
-    [
-     1080,
+     1030,
      21.5
     ],
     [
-     1090,
-     21.1
+     1040,
+     20.9
     ],
     [
-     1100,
-     20.6
+     1050,
+     20.4
     ],
     [
-     1110,
-     20.2
+     1060,
+     19.7
     ],
     [
-     1120,
-     19.9
-    ],
-    [
-     1130,
+     1070,
      19.1
     ],
     [
+     1080,
+     18.4
+    ],
+    [
+     1090,
+     17.7
+    ],
+    [
+     1100,
+     16.8
+    ],
+    [
+     1110,
+     16.2
+    ],
+    [
+     1120,
+     15.6
+    ],
+    [
+     1130,
+     14.7
+    ],
+    [
      1140,
-     18.8
+     13.8
     ]
    ],
    "estremi": [
@@ -1580,7 +1590,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "16/12/2026 17:00"
  },
  "correnti": {
   "ore": [
@@ -1617,11 +1628,11 @@
       "verso": "entra"
      },
      {
-      "ms": 0.05,
+      "ms": 0.1,
       "verso": "esce"
      },
      {
-      "ms": 0.07,
+      "ms": 0.16,
       "verso": "esce"
      }
     ]
@@ -1650,11 +1661,11 @@
       "verso": "entra"
      },
      {
-      "ms": 0.04,
+      "ms": 0.07,
       "verso": "esce"
      },
      {
-      "ms": 0.05,
+      "ms": 0.1,
       "verso": "esce"
      }
     ]
@@ -1683,11 +1694,11 @@
       "verso": "entra"
      },
      {
-      "ms": 0.02,
+      "ms": 0.04,
       "verso": "esce"
      },
      {
-      "ms": 0.03,
+      "ms": 0.07,
       "verso": "esce"
      }
     ]
@@ -1716,11 +1727,11 @@
       "verso": "entra"
      },
      {
-      "ms": 0.04,
+      "ms": 0.08,
       "verso": "esce"
      },
      {
-      "ms": 0.06,
+      "ms": 0.14,
       "verso": "esce"
      }
     ]
@@ -1745,21 +1756,21 @@
       "verso": "entra"
      },
      {
-      "ms": 0.02,
+      "ms": 0.01,
       "verso": "entra"
      },
      {
-      "ms": 0.05,
+      "ms": 0.1,
       "verso": "esce"
      },
      {
-      "ms": 0.07,
+      "ms": 0.14,
       "verso": "esce"
      }
     ]
    }
   ],
-  "nota": "Velocità in m/s, massimo lungo il canale; ▲ entra, ▼ esce. Marea usata: previsione CPSM. Stima del modello di Laguna Viva, non misura: il livello varia al massimo di 4,0 cm/h (marea di quadratura): correnti deboli, verso e velocità poco attendibili.",
+  "nota": "Velocità in m/s, massimo lungo il canale; ▲ entra, ▼ esce. Marea usata: previsione CPSM. Stima del modello di Laguna Viva, non misura: il livello varia al massimo di 4,5 cm/h (marea di quadratura): correnti deboli, verso e velocità poco attendibili.",
   "solo_verso": null
  },
  "meteo": {
@@ -2012,13 +2023,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "16/12 16:20",
-    "valore": "6,8"
+    "ora": "16/12 16:55",
+    "valore": "7,1"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "16/12 16:20",
-    "valore": "7,6"
+    "ora": "16/12 16:55",
+    "valore": "7,4"
    }
   ],
   "aria_acqua": [
@@ -2280,7 +2291,7 @@
       0.13
      ],
      "Chioggia · Canale Lombardo": [
-      0.11,
+      0.1,
       0.19
      ],
      "Sud ovest · verso Fogolana": [
@@ -2385,8 +2396,8 @@
     },
     {
      "tipo": "min",
-     "ora": "17/12 22:10",
-     "cm": 10,
+     "ora": "17/12 21:15",
+     "cm": 5,
      "dentro": false
     }
    ],

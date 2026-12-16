@@ -6,7 +6,7 @@
  "zone": "Laguna Nord · bacino di Lido",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 24° NNE · Bora in rotazione a 36° NE · Bora. Media delle 4 zone di pesca: 3,8–6,2 nodi, raffiche medie fino a 8,6. Marea calante dalle 16:45 alla minima delle 22:07. Marea crescente dalle 22:07 alla massima delle 05:40. (Orari marea: astronomica.)",
+  "testo": "Vento da 24° NNE · Bora in rotazione a 36° NE · Bora. Media delle 4 zone di pesca: 3,8–6,2 nodi, raffiche medie fino a 8,6. Marea calante dalle 16:00 alla minima delle 21:15. Marea crescente dalle 21:15 alla massima delle 05:40. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "verde",
@@ -31,8 +31,8 @@
     "stima": 3.8,
     "raff": 5.6,
     "marea": "↓",
-    "cm_h": -2.0,
-    "corr": 0.1,
+    "cm_h": -4.5,
+    "corr": 0.3,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -44,7 +44,7 @@
     "raff": 6.0,
     "marea": "↓",
     "cm_h": -5.0,
-    "corr": 0.28,
+    "corr": 0.41,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -55,8 +55,8 @@
     "stima": 5.5,
     "raff": 7.4,
     "marea": "↓",
-    "cm_h": -4.0,
-    "corr": 0.36,
+    "cm_h": -4.8,
+    "corr": 0.44,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -66,9 +66,9 @@
     "sem": "verde",
     "stima": 5.4,
     "raff": 7.6,
-    "marea": "↓",
-    "cm_h": -3.0,
-    "corr": 0.34,
+    "marea": "≈",
+    "cm_h": -1.0,
+    "corr": 0.41,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -78,10 +78,10 @@
     "sem": "verde",
     "stima": 5.5,
     "raff": 7.5,
-    "marea": "≈",
-    "cm_h": -1.0,
-    "corr": 0.29,
-    "verso": "esce",
+    "marea": "↑",
+    "cm_h": 4.3,
+    "corr": 0.17,
+    "verso": "entra",
     "incerta": false,
     "forbice": null
    },
@@ -91,8 +91,8 @@
     "stima": 6.2,
     "raff": 8.6,
     "marea": "↑",
-    "cm_h": 4.0,
-    "corr": 0.15,
+    "cm_h": 8.0,
+    "corr": 0.43,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -101,7 +101,7 @@
   "riparo": [],
   "alba": "07:44",
   "tramonto": "16:27",
-  "fonte_marea": "astronomica",
+  "fonte_marea": "previsione CPSM",
   "canale": "Bocca di Lido"
  },
  "vento": {
@@ -653,13 +653,13 @@
   "cpsm": [
    {
     "tipo": "min",
-    "ora": "16/12 21:10",
-    "cm": -5,
+    "ora": "16/12 20:40",
+    "cm": -10,
     "astro_ora": "21:07",
     "astro_cm": 9,
-    "diff_cm": -14,
-    "diff_min": 2,
-    "min_curva": -170
+    "diff_cm": -19,
+    "diff_min": -28,
+    "min_curva": -200
    },
    {
     "tipo": "max",
@@ -693,21 +693,31 @@
    },
    {
     "tipo": "min",
-    "ora": "17/12 22:10",
-    "cm": 10,
+    "ora": "17/12 21:15",
+    "cm": 5,
     "astro_ora": "22:07",
     "astro_cm": 16,
-    "diff_cm": -6,
-    "diff_min": 2,
-    "min_curva": 1330
+    "diff_cm": -11,
+    "diff_min": -52,
+    "min_curva": 1275
+   },
+   {
+    "tipo": "max",
+    "ora": "18/12 05:40",
+    "cm": 75,
+    "astro_ora": "05:40",
+    "astro_cm": 67,
+    "diff_cm": 8,
+    "diff_min": 0,
+    "min_curva": 1780
    }
   ],
-  "cpsm_emessa": "16/12 13:30",
-  "fonte_fase": "astronomica",
+  "cpsm_emessa": "16/12 17:00",
+  "fonte_fase": "previsione CPSM",
   "cpsm_vecchia": false,
-  "cpsm_eta_h": 34,
+  "cpsm_eta_h": 31,
   "ferma": false,
-  "vel_max": 5.0,
+  "vel_max": 8.0,
   "sequenza": [
    {
     "da": "16/12 21:07",
@@ -933,8 +943,205 @@
     23.0
    ]
   ],
-  "curva_cpsm": [],
-  "fonte_livello": "astronomica",
+  "curva_cpsm": [
+   [
+    960,
+    25.0
+   ],
+   [
+    970,
+    24.9
+   ],
+   [
+    980,
+    24.7
+   ],
+   [
+    990,
+    24.6
+   ],
+   [
+    1000,
+    24.3
+   ],
+   [
+    1010,
+    23.4
+   ],
+   [
+    1020,
+    23.2
+   ],
+   [
+    1030,
+    22.1
+   ],
+   [
+    1040,
+    22.0
+   ],
+   [
+    1050,
+    20.9
+   ],
+   [
+    1060,
+    20.7
+   ],
+   [
+    1070,
+    19.6
+   ],
+   [
+    1080,
+    18.9
+   ],
+   [
+    1090,
+    18.3
+   ],
+   [
+    1100,
+    17.2
+   ],
+   [
+    1110,
+    16.4
+   ],
+   [
+    1120,
+    15.2
+   ],
+   [
+    1130,
+    14.8
+   ],
+   [
+    1140,
+    13.7
+   ],
+   [
+    1150,
+    12.6
+   ],
+   [
+    1160,
+    11.5
+   ],
+   [
+    1170,
+    11.3
+   ],
+   [
+    1180,
+    10.2
+   ],
+   [
+    1190,
+    9.1
+   ],
+   [
+    1200,
+    8.8
+   ],
+   [
+    1210,
+    7.8
+   ],
+   [
+    1220,
+    7.5
+   ],
+   [
+    1230,
+    6.6
+   ],
+   [
+    1240,
+    6.4
+   ],
+   [
+    1250,
+    5.9
+   ],
+   [
+    1260,
+    5.2
+   ],
+   [
+    1270,
+    5.1
+   ],
+   [
+    1280,
+    5.2
+   ],
+   [
+    1290,
+    5.6
+   ],
+   [
+    1300,
+    5.9
+   ],
+   [
+    1310,
+    7.3
+   ],
+   [
+    1320,
+    7.7
+   ],
+   [
+    1330,
+    8.4
+   ],
+   [
+    1340,
+    9.4
+   ],
+   [
+    1350,
+    9.8
+   ],
+   [
+    1360,
+    11.2
+   ],
+   [
+    1370,
+    12.6
+   ],
+   [
+    1380,
+    13.3
+   ],
+   [
+    1390,
+    14.4
+   ],
+   [
+    1400,
+    16.6
+   ],
+   [
+    1410,
+    17.8
+   ],
+   [
+    1420,
+    18.9
+   ],
+   [
+    1430,
+    20.8
+   ],
+   [
+    1440,
+    22.3
+   ]
+  ],
+  "fonte_livello": "previsione CPSM",
   "fascia": [
    1080,
    1439
@@ -942,7 +1149,7 @@
   "velocita": [
    {
     "ora": "18:00",
-    "cm_h": -2.0
+    "cm_h": -4.5
    },
    {
     "ora": "19:00",
@@ -950,19 +1157,19 @@
    },
    {
     "ora": "20:00",
-    "cm_h": -4.0
+    "cm_h": -4.8
    },
    {
     "ora": "21:00",
-    "cm_h": -3.0
-   },
-   {
-    "ora": "22:00",
     "cm_h": -1.0
    },
    {
+    "ora": "22:00",
+    "cm_h": 4.3
+   },
+   {
     "ora": "23:00",
-    "cm_h": 4.0
+    "cm_h": 8.0
    }
   ],
   "zona": {
@@ -970,162 +1177,206 @@
    "curva": [
     [
      1030,
-     31.2
+     24.3
     ],
     [
      1040,
-     31.4
+     24.1
     ],
     [
      1050,
-     31.4
+     24.0
     ],
     [
      1060,
-     31.4
+     23.7
     ],
     [
      1070,
-     31.4
+     22.9
     ],
     [
      1080,
-     31.4
+     22.5
     ],
     [
      1090,
-     31.4
+     21.5
     ],
     [
      1100,
-     31.4
-    ],
-    [
-     1110,
-     30.5
-    ],
-    [
-     1120,
-     30.2
-    ],
-    [
-     1130,
-     30.2
-    ],
-    [
-     1140,
-     29.4
-    ],
-    [
-     1150,
-     29.1
-    ],
-    [
-     1160,
-     28.2
-    ],
-    [
-     1170,
-     27.9
-    ],
-    [
-     1180,
-     27.0
-    ],
-    [
-     1190,
-     25.9
-    ],
-    [
-     1200,
-     25.6
-    ],
-    [
-     1210,
-     24.7
-    ],
-    [
-     1220,
-     23.6
-    ],
-    [
-     1230,
-     22.4
-    ],
-    [
-     1240,
-     22.2
-    ],
-    [
-     1250,
      21.2
     ],
     [
-     1260,
-     20.1
+     1110,
+     20.2
     ],
     [
-     1270,
-     18.9
+     1120,
+     19.8
     ],
     [
-     1280,
-     18.7
+     1130,
+     18.8
     ],
     [
-     1290,
-     17.8
+     1140,
+     18.0
     ],
     [
-     1300,
-     16.6
+     1150,
+     17.3
     ],
     [
-     1310,
-     16.4
+     1160,
+     16.2
     ],
     [
-     1320,
-     15.4
-    ],
-    [
-     1330,
+     1170,
      15.3
     ],
     [
+     1180,
+     14.1
+    ],
+    [
+     1190,
+     13.5
+    ],
+    [
+     1200,
+     12.4
+    ],
+    [
+     1210,
+     11.2
+    ],
+    [
+     1220,
+     10.0
+    ],
+    [
+     1230,
+     9.6
+    ],
+    [
+     1240,
+     8.6
+    ],
+    [
+     1250,
+     7.4
+    ],
+    [
+     1260,
+     7.0
+    ],
+    [
+     1270,
+     6.0
+    ],
+    [
+     1280,
+     5.6
+    ],
+    [
+     1290,
+     4.7
+    ],
+    [
+     1300,
+     4.3
+    ],
+    [
+     1310,
+     3.9
+    ],
+    [
+     1320,
+     3.1
+    ],
+    [
+     1330,
+     2.9
+    ],
+    [
      1340,
-     14.3
+     3.0
     ],
     [
      1350,
-     14.1
+     3.3
     ],
     [
      1360,
-     14.1
+     3.6
     ],
     [
      1370,
-     13.1
+     4.6
     ],
     [
      1380,
-     13.0
+     5.2
+    ],
+    [
+     1390,
+     5.7
+    ],
+    [
+     1400,
+     6.5
+    ],
+    [
+     1410,
+     7.1
+    ],
+    [
+     1420,
+     7.9
+    ],
+    [
+     1430,
+     9.2
+    ],
+    [
+     1440,
+     10.1
+    ],
+    [
+     1450,
+     10.9
+    ],
+    [
+     1460,
+     12.3
+    ],
+    [
+     1470,
+     13.9
+    ],
+    [
+     1480,
+     14.9
+    ],
+    [
+     1490,
+     16.1
     ]
    ],
    "estremi": [
     {
      "tipo": "alta",
-     "min": 1068,
-     "ora": "17:48",
-     "cm": 31,
+     "min": 1022,
+     "ora": "17:02",
+     "cm": 24,
      "incertezza_min": 14
     },
     {
      "tipo": "bassa",
-     "min": 1388,
-     "ora": "23:08",
-     "cm": 13,
+     "min": 1337,
+     "ora": "22:17",
+     "cm": 3,
      "incertezza_min": 15
     }
    ],
@@ -1133,9 +1384,10 @@
     1080,
     1439
    ],
-   "fonte": "marea astronomica Punta Salute",
+   "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "16/12/2026 17:01"
  },
  "correnti": {
   "ore": [
@@ -1151,27 +1403,27 @@
     "canale": "Bocca di Lido",
     "valori": [
      {
-      "ms": 0.1,
+      "ms": 0.3,
       "verso": "esce"
      },
      {
-      "ms": 0.28,
+      "ms": 0.41,
       "verso": "esce"
      },
      {
-      "ms": 0.36,
+      "ms": 0.44,
       "verso": "esce"
      },
      {
-      "ms": 0.34,
+      "ms": 0.41,
       "verso": "esce"
      },
      {
-      "ms": 0.29,
-      "verso": "esce"
+      "ms": 0.17,
+      "verso": "entra"
      },
      {
-      "ms": 0.15,
+      "ms": 0.43,
       "verso": "entra"
      }
     ]
@@ -1180,19 +1432,7 @@
     "canale": "C. Treporti",
     "valori": [
      {
-      "ms": 0.05,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.15,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.27,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.28,
+      "ms": 0.19,
       "verso": "esce"
      },
      {
@@ -1200,7 +1440,19 @@
       "verso": "esce"
      },
      {
-      "ms": 0.05,
+      "ms": 0.33,
+      "verso": "esce"
+     },
+     {
+      "ms": 0.42,
+      "verso": "esce"
+     },
+     {
+      "ms": 0.06,
+      "verso": "entra"
+     },
+     {
+      "ms": 0.23,
       "verso": "entra"
      }
     ]
@@ -1209,27 +1461,27 @@
     "canale": "C. Sant'Erasmo",
     "valori": [
      {
-      "ms": 0.07,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.2,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.26,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.24,
-      "verso": "esce"
-     },
-     {
       "ms": 0.21,
       "verso": "esce"
      },
      {
-      "ms": 0.1,
+      "ms": 0.29,
+      "verso": "esce"
+     },
+     {
+      "ms": 0.31,
+      "verso": "esce"
+     },
+     {
+      "ms": 0.3,
+      "verso": "esce"
+     },
+     {
+      "ms": 0.11,
+      "verso": "entra"
+     },
+     {
+      "ms": 0.3,
       "verso": "entra"
      }
     ]
@@ -1238,27 +1490,27 @@
     "canale": "C. Burano",
     "valori": [
      {
-      "ms": 0.03,
+      "ms": 0.12,
       "verso": "esce"
      },
      {
-      "ms": 0.1,
+      "ms": 0.17,
       "verso": "esce"
      },
      {
-      "ms": 0.16,
+      "ms": 0.19,
       "verso": "esce"
      },
      {
-      "ms": 0.16,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.16,
+      "ms": 0.23,
       "verso": "esce"
      },
      {
       "ms": 0.04,
+      "verso": "entra"
+     },
+     {
+      "ms": 0.15,
       "verso": "entra"
      }
     ]
@@ -1267,11 +1519,7 @@
     "canale": "C. San Felice",
     "valori": [
      {
-      "ms": 0.04,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.13,
+      "ms": 0.18,
       "verso": "esce"
      },
      {
@@ -1279,21 +1527,25 @@
       "verso": "esce"
      },
      {
-      "ms": 0.3,
+      "ms": 0.35,
       "verso": "esce"
      },
      {
-      "ms": 0.33,
+      "ms": 0.48,
       "verso": "esce"
      },
      {
-      "ms": 0.02,
+      "ms": 0.03,
+      "verso": "entra"
+     },
+     {
+      "ms": 0.2,
       "verso": "entra"
      }
     ]
    }
   ],
-  "nota": "Velocità in m/s, massimo lungo il canale; ▲ entra, ▼ esce. Marea usata: astronomica. Stima del modello di Laguna Viva, non misura: il verso è attendibile, le velocità indicative.",
+  "nota": "Velocità in m/s, massimo lungo il canale; ▲ entra, ▼ esce. Marea usata: previsione CPSM. Stima del modello di Laguna Viva, non misura: il verso è attendibile, le velocità indicative.",
   "solo_verso": null
  },
  "meteo": {
@@ -1516,13 +1768,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "16/12 16:20",
-    "valore": "6,8"
+    "ora": "16/12 16:55",
+    "valore": "7,1"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "16/12 16:20",
-    "valore": "7,6"
+    "ora": "16/12 16:55",
+    "valore": "7,4"
    }
   ],
   "aria_acqua": [
@@ -1542,7 +1794,7 @@
  "riflessioni": [
   {
    "tipo": "dato",
-   "testo": "Ora con meno vento: 18:00 (3,8 nodi). Corrente più forte verso le 20:00. Zona meno ventosa: Murano nord."
+   "testo": "Ora con meno vento: 18:00 (3,8 nodi). Corrente più forte verso le 21:00. Zona meno ventosa: Murano nord."
   }
  ],
  "mare": {
@@ -1688,7 +1940,7 @@
       0.06
      ],
      "Sant'Erasmo nord": [
-      0.04,
+      0.03,
       0.06
      ],
      "Murano nord": [
@@ -1727,7 +1979,7 @@
      ],
      "Burano sud": [
       0.05,
-      0.09
+      0.08
      ],
      "Sant'Erasmo nord": [
       0.06,
@@ -1764,7 +2016,7 @@
     "ora": "23:00",
     "v": {
      "Giudecca sud": [
-      0.05,
+      0.04,
       0.08
      ],
      "Burano sud": [
@@ -1820,8 +2072,8 @@
    "verdetto": [
     {
      "tipo": "min",
-     "ora": "17/12 22:10",
-     "cm": 10,
+     "ora": "17/12 21:15",
+     "cm": 5,
      "dentro": true
     }
    ],
@@ -1834,9 +2086,15 @@
     },
     {
      "tipo": "min",
-     "ora": "17/12 22:10",
-     "cm": 10,
+     "ora": "17/12 21:15",
+     "cm": 5,
      "dentro": true
+    },
+    {
+     "tipo": "max",
+     "ora": "18/12 05:40",
+     "cm": 75,
+     "dentro": false
     }
    ],
    "ferma": false,

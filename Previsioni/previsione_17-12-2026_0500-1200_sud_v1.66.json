@@ -31,8 +31,8 @@
     "stima": 4.7,
     "raff": 6.3,
     "marea": "≈",
-    "cm_h": -0.6,
-    "corr": 0.06,
+    "cm_h": -0.5,
+    "corr": 0.08,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -845,13 +845,13 @@
   "cpsm": [
    {
     "tipo": "min",
-    "ora": "16/12 21:10",
-    "cm": -5,
+    "ora": "16/12 20:40",
+    "cm": -10,
     "astro_ora": "21:07",
     "astro_cm": 9,
-    "diff_cm": -14,
-    "diff_min": 2,
-    "min_curva": -170
+    "diff_cm": -19,
+    "diff_min": -28,
+    "min_curva": -200
    },
    {
     "tipo": "max",
@@ -885,19 +885,29 @@
    },
    {
     "tipo": "min",
-    "ora": "17/12 22:10",
-    "cm": 10,
+    "ora": "17/12 21:15",
+    "cm": 5,
     "astro_ora": "22:07",
     "astro_cm": 16,
-    "diff_cm": -6,
-    "diff_min": 2,
-    "min_curva": 1330
+    "diff_cm": -11,
+    "diff_min": -52,
+    "min_curva": 1275
+   },
+   {
+    "tipo": "max",
+    "ora": "18/12 05:40",
+    "cm": 75,
+    "astro_ora": "05:40",
+    "astro_cm": 67,
+    "diff_cm": 8,
+    "diff_min": 0,
+    "min_curva": 1780
    }
   ],
-  "cpsm_emessa": "16/12 13:30",
+  "cpsm_emessa": "16/12 17:00",
   "fonte_fase": "previsione CPSM",
   "cpsm_vecchia": false,
-  "cpsm_eta_h": 22,
+  "cpsm_eta_h": 19,
   "ferma": false,
   "vel_max": 8.8,
   "sequenza": [
@@ -1200,43 +1210,43 @@
   "curva_cpsm": [
    [
     180,
-    47.1
+    46.8
    ],
    [
     190,
-    48.2
+    48.5
    ],
    [
     200,
-    50.1
+    49.6
    ],
    [
     210,
-    51.2
+    50.5
    ],
    [
     220,
-    51.6
+    51.7
    ],
    [
     230,
-    52.8
+    52.9
    ],
    [
     240,
-    53.5
+    53.1
    ],
    [
     250,
-    54.0
+    54.1
    ],
    [
     260,
-    54.7
+    54.5
    ],
    [
     270,
-    54.8
+    54.7
    ],
    [
     280,
@@ -1475,7 +1485,7 @@
   "velocita": [
    {
     "ora": "05:00",
-    "cm_h": -0.6
+    "cm_h": -0.5
    },
    {
     "ora": "06:00",
@@ -1511,11 +1521,11 @@
    "curva": [
     [
      240,
-     54.4
+     54.3
     ],
     [
      250,
-     54.6
+     54.5
     ],
     [
      260,
@@ -1531,7 +1541,7 @@
     ],
     [
      290,
-     54.9
+     55.0
     ],
     [
      300,
@@ -1539,7 +1549,7 @@
     ],
     [
      310,
-     54.1
+     54.2
     ],
     [
      320,
@@ -1587,7 +1597,7 @@
     ],
     [
      430,
-     42.1
+     42.0
     ],
     [
      440,
@@ -1595,11 +1605,11 @@
     ],
     [
      450,
-     39.3
+     39.2
     ],
     [
      460,
-     38.3
+     38.4
     ],
     [
      470,
@@ -1752,7 +1762,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "16/12/2026 17:00"
  },
  "correnti": {
   "ore": [
@@ -1770,7 +1781,7 @@
     "canale": "Bocca di Chioggia",
     "valori": [
      {
-      "ms": 0.06,
+      "ms": 0.08,
       "verso": "entra"
      },
      {
@@ -1807,7 +1818,7 @@
     "canale": "C. Lombardo",
     "valori": [
      {
-      "ms": 0.03,
+      "ms": 0.04,
       "verso": "entra"
      },
      {
@@ -1844,7 +1855,7 @@
     "canale": "C. Pellestrina",
     "valori": [
      {
-      "ms": 0.05,
+      "ms": 0.06,
       "verso": "entra"
      },
      {
@@ -1881,7 +1892,7 @@
     "canale": "C. Ca' Roman",
     "valori": [
      {
-      "ms": 0.07,
+      "ms": 0.08,
       "verso": "entra"
      },
      {
@@ -1918,7 +1929,7 @@
     "canale": "C. Sottomarina",
     "valori": [
      {
-      "ms": 0.02,
+      "ms": 0.03,
       "verso": "entra"
      },
      {
@@ -2235,13 +2246,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "16/12 16:20",
-    "valore": "6,8"
+    "ora": "16/12 16:55",
+    "valore": "7,1"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "16/12 16:20",
-    "valore": "7,6"
+    "ora": "16/12 16:55",
+    "valore": "7,4"
    }
   ],
   "aria_acqua": [
