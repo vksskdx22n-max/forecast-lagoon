@@ -6,7 +6,7 @@
  "zone": "Laguna Nord · bacino di Lido",
  "verdetto": {
   "colore": "verde",
-  "testo": "Andamento: giallo 18 → verde dalle 19. Vento da 177° S · Ostro in rotazione a 45° NE · Bora. Media delle 4 zone di pesca: 1,9–9,3 nodi, raffiche medie fino a 15,6. Marea crescente dalle 13:12 alla massima delle 18:55. Marea calante dalle 18:55 alla minima delle 23:22. (Orari marea: astronomica; previsione CPSM emessa 16/12 17:00, 55 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Andamento: giallo 18 → verde dalle 19. Vento da 177° S · Ostro in rotazione a 45° NE · Bora. Media delle 4 zone di pesca: 1,9–9,3 nodi, raffiche medie fino a 15,6. Marea crescente dalle 13:12 alla massima delle 18:55. Marea calante dalle 18:55 alla minima delle 23:22. (Orari marea: astronomica.)",
   "andamento": [
    {
     "colore": "giallo",
@@ -661,21 +661,21 @@
   "cpsm": [
    {
     "tipo": "min",
-    "ora": "17/12 21:15",
-    "cm": 5,
+    "ora": "17/12 22:10",
+    "cm": 15,
     "astro_ora": "22:07",
     "astro_cm": 16,
-    "diff_cm": -11,
-    "diff_min": -52,
-    "min_curva": -165
+    "diff_cm": -1,
+    "diff_min": 2,
+    "min_curva": -110
    },
    {
     "tipo": "max",
     "ora": "18/12 05:40",
-    "cm": 75,
+    "cm": 80,
     "astro_ora": "05:40",
     "astro_cm": 67,
-    "diff_cm": 8,
+    "diff_cm": 13,
     "diff_min": 0,
     "min_curva": 340
    },
@@ -691,29 +691,29 @@
    },
    {
     "tipo": "max",
-    "ora": "18/12 17:45",
-    "cm": 45,
+    "ora": "18/12 18:55",
+    "cm": 55,
     "astro_ora": "18:55",
     "astro_cm": 33,
-    "diff_cm": 12,
-    "diff_min": -70,
-    "min_curva": 1065
+    "diff_cm": 22,
+    "diff_min": 0,
+    "min_curva": 1135
    },
    {
     "tipo": "min",
     "ora": "18/12 23:25",
-    "cm": 30,
+    "cm": 35,
     "astro_ora": "23:22",
     "astro_cm": 22,
-    "diff_cm": 8,
+    "diff_cm": 13,
     "diff_min": 2,
     "min_curva": 1405
    }
   ],
-  "cpsm_emessa": "16/12 17:00",
+  "cpsm_emessa": "17/12 10:30",
   "fonte_fase": "astronomica",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 55,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 37,
   "ferma": false,
   "vel_max": 4.0,
   "sequenza": [
@@ -1170,7 +1170,8 @@
    ],
    "fonte": "marea astronomica Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "17/12/2026 10:36"
  },
  "correnti": {
   "ore": [
@@ -1551,13 +1552,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "17/12 08:20",
-    "valore": "6,5"
+    "ora": "17/12 10:30",
+    "valore": "6,1"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "17/12 08:20",
-    "valore": "6,5"
+    "ora": "17/12 10:30",
+    "valore": "7,7"
    }
   ],
   "aria_acqua": [
@@ -1861,28 +1862,40 @@
   "marea": {
    "verdetto": [
     {
+     "tipo": "max",
+     "ora": "18/12 18:55",
+     "cm": 55,
+     "dentro": true
+    },
+    {
      "tipo": "min",
      "ora": "18/12 23:25",
-     "cm": 30,
+     "cm": 35,
      "dentro": true
     }
    ],
    "elenco": [
     {
-     "tipo": "max",
-     "ora": "18/12 17:45",
-     "cm": 45,
+     "tipo": "min",
+     "ora": "18/12 13:10",
+     "cm": 30,
      "dentro": false
+    },
+    {
+     "tipo": "max",
+     "ora": "18/12 18:55",
+     "cm": 55,
+     "dentro": true
     },
     {
      "tipo": "min",
      "ora": "18/12 23:25",
-     "cm": 30,
+     "cm": 35,
      "dentro": true
     }
    ],
    "ferma": false,
-   "vecchia_h": 55,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": false
