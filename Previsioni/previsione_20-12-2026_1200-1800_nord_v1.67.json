@@ -6,25 +6,25 @@
  "zone": "Laguna Nord · bacino di Lido",
  "verdetto": {
   "colore": "rosso",
-  "testo": "Andamento: rosso 12–15 → giallo dalle 16 → verde dalle 18. Vento da 167° SSE · Ostro in rotazione a 182° S · Ostro. Media delle 4 zone di pesca: 5,4–20,1 nodi, raffiche medie fino a 33,3. Marea calante dalle 08:30 alla minima delle 14:45. Marea crescente dalle 14:45 alla massima delle 19:15. (Orari marea: previsione CPSM.)",
+  "testo": "Andamento: rosso 12–14 → giallo dalle 15 → verde dalle 17. Vento da 164° SSE · Ostro in rotazione a 194° SSO · Ostro. Media delle 4 zone di pesca: 4,5–19,5 nodi, raffiche medie fino a 35,1. Marea calante dalle 08:30 alla minima delle 14:45. Marea crescente dalle 14:45 alla massima delle 19:15. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "rosso",
     "da": "12",
-    "a": "15"
+    "a": "14"
    },
    {
     "colore": "giallo",
-    "da": "16",
-    "a": "17"
+    "da": "15",
+    "a": "16"
    },
    {
     "colore": "verde",
-    "da": "18",
+    "da": "17",
     "a": "18"
    }
   ],
-  "andamento_txt": "rosso 12–15 → giallo dalle 16 → verde dalle 18",
+  "andamento_txt": "rosso 12–14 → giallo dalle 15 → verde dalle 17",
   "nota": "Semaforo = media delle zone Burano sud, Sant'Erasmo nord, Murano nord, Giudecca sud (non la zona peggiore)."
  },
  "striscia": {
@@ -38,8 +38,8 @@
    {
     "ora": "12",
     "sem": "rosso",
-    "stima": 20.1,
-    "raff": 33.3,
+    "stima": 19.5,
+    "raff": 34.0,
     "marea": "↓",
     "cm_h": -13.9,
     "corr": 1.2,
@@ -50,8 +50,8 @@
    {
     "ora": "13",
     "sem": "rosso",
-    "stima": 17.2,
-    "raff": 29.7,
+    "stima": 17.8,
+    "raff": 35.1,
     "marea": "↓",
     "cm_h": -8.8,
     "corr": 1.04,
@@ -62,35 +62,35 @@
    {
     "ora": "14",
     "sem": "rosso",
-    "stima": 17.1,
-    "raff": 27.1,
+    "stima": 18.6,
+    "raff": 30.7,
     "marea": "≈",
     "cm_h": -0.6,
     "corr": 0.44,
+    "verso": "esce",
+    "incerta": true,
+    "forbice": [
+     14.4,
+     18.6
+    ]
+   },
+   {
+    "ora": "15",
+    "sem": "giallo",
+    "stima": 10.6,
+    "raff": 30.9,
+    "marea": "↑",
+    "cm_h": 2.0,
+    "corr": 0.04,
     "verso": "esce",
     "incerta": false,
     "forbice": null
    },
    {
-    "ora": "15",
-    "sem": "rosso",
-    "stima": 15.9,
-    "raff": 28.5,
-    "marea": "↑",
-    "cm_h": 2.0,
-    "corr": 0.04,
-    "verso": "esce",
-    "incerta": true,
-    "forbice": [
-     7.1,
-     15.9
-    ]
-   },
-   {
     "ora": "16",
     "sem": "giallo",
-    "stima": 7.7,
-    "raff": 23.5,
+    "stima": 7.1,
+    "raff": 14.4,
     "marea": "↑",
     "cm_h": 11.2,
     "corr": 0.41,
@@ -98,29 +98,26 @@
     "incerta": true,
     "forbice": [
      3.0,
-     7.7
+     7.1
     ]
    },
    {
     "ora": "17",
-    "sem": "giallo",
-    "stima": 7.6,
-    "raff": 12.2,
+    "sem": "verde",
+    "stima": 6.4,
+    "raff": 11.2,
     "marea": "↑",
     "cm_h": 14.2,
     "corr": 1.21,
     "verso": "entra",
-    "incerta": true,
-    "forbice": [
-     3.8,
-     7.6
-    ]
+    "incerta": false,
+    "forbice": null
    },
    {
     "ora": "18",
     "sem": "verde",
-    "stima": 5.4,
-    "raff": 10.8,
+    "stima": 4.5,
+    "raff": 9.1,
     "marea": "↑",
     "cm_h": 8.8,
     "corr": 1.17,
@@ -139,417 +136,119 @@
   "Burano sud": [
    {
     "ora": "12:00",
-    "dir": "167° SSE",
-    "nome": "Ostro",
-    "dir_g": 167,
-    "stima": 22.5,
-    "corr": 1.5,
-    "sem": "rosso",
-    "d2": 21.0,
-    "i2": 18.1,
-    "raff": 32.5,
-    "raff_d2": 32.5,
-    "ec": 18.1,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 20.5,
-    "prudenza": false,
-    "ar": 21.0,
-    "raff_ar": 39.3,
-    "dir_ar": 163
-   },
-   {
-    "ora": "13:00",
-    "dir": "146° SE",
-    "nome": "Scirocco",
-    "dir_g": 146,
-    "stima": 18.7,
-    "corr": 0.0,
-    "sem": "rosso",
-    "d2": 18.7,
-    "i2": 16.1,
-    "raff": 29.4,
-    "raff_d2": 29.4,
-    "ec": 17.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 19.4,
-    "prudenza": false,
-    "ar": 14.8,
-    "raff_ar": 28.8,
-    "dir_ar": 185
-   },
-   {
-    "ora": "14:00",
-    "dir": "160° SSE",
-    "nome": "Ostro",
-    "dir_g": 160,
-    "stima": 18.6,
-    "corr": 0.0,
-    "sem": "rosso",
-    "d2": 18.6,
-    "i2": 18.3,
-    "raff": 25.5,
-    "raff_d2": 25.5,
-    "ec": 12.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 14.4,
-    "prudenza": false,
-    "ar": 10.1,
-    "raff_ar": 18.1,
-    "dir_ar": 155
-   },
-   {
-    "ora": "15:00",
-    "dir": "181° S",
-    "nome": "Ostro",
-    "dir_g": 181,
-    "stima": 17.9,
-    "corr": 0.0,
-    "sem": "rosso",
-    "d2": 17.9,
-    "i2": 11.1,
-    "raff": 27.2,
-    "raff_d2": 27.2,
-    "ec": 5.1,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.1,
-    "prudenza": false,
-    "ar": 15.4,
-    "raff_ar": 20.6,
-    "dir_ar": 159
-   },
-   {
-    "ora": "16:00",
-    "dir": "196° SSO",
-    "nome": "Ostro",
-    "dir_g": 196,
-    "stima": 8.3,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 8.3,
-    "i2": 7.8,
-    "raff": 24.3,
-    "raff_d2": 24.3,
-    "ec": 1.0,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 3.0,
-    "prudenza": true,
-    "ar": 17.0,
-    "raff_ar": 21.8,
-    "dir_ar": 170
-   },
-   {
-    "ora": "17:00",
-    "dir": "175° S",
-    "nome": "Ostro",
-    "dir_g": 175,
-    "stima": 8.6,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 8.6,
-    "i2": 1.4,
-    "raff": 12.2,
-    "raff_d2": 12.2,
-    "ec": 1.8,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 3.8,
-    "prudenza": true,
-    "ar": 12.3,
-    "raff_ar": 21.4,
-    "dir_ar": 184
-   },
-   {
-    "ora": "18:00",
-    "dir": "182° S",
-    "nome": "Ostro",
-    "dir_g": 182,
-    "stima": 6.0,
-    "corr": 0.7,
-    "sem": "verde",
-    "d2": 5.3,
-    "i2": 3.9,
-    "raff": 11.7,
-    "raff_d2": 11.7,
-    "ec": 3.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 5.4,
-    "prudenza": false,
-    "ar": 8.7,
-    "raff_ar": 14.8,
-    "dir_ar": 148
-   }
-  ],
-  "Sant'Erasmo nord": [
-   {
-    "ora": "12:00",
-    "dir": "167° SSE",
-    "nome": "Ostro",
-    "dir_g": 167,
-    "stima": 22.1,
-    "corr": 1.5,
-    "sem": "rosso",
-    "d2": 20.6,
-    "i2": 20.4,
-    "raff": 35.4,
-    "raff_d2": 35.4,
-    "ec": 18.1,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 20.5,
-    "prudenza": false,
-    "ar": 19.5,
-    "raff_ar": 41.4,
-    "dir_ar": 163
-   },
-   {
-    "ora": "13:00",
-    "dir": "147° SSE",
-    "nome": "Scirocco",
-    "dir_g": 147,
-    "stima": 18.0,
-    "corr": 0.0,
-    "sem": "rosso",
-    "d2": 18.0,
-    "i2": 17.9,
-    "raff": 32.1,
-    "raff_d2": 32.1,
-    "ec": 17.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 19.4,
-    "prudenza": false,
-    "ar": 13.1,
-    "raff_ar": 29.4,
-    "dir_ar": 184
-   },
-   {
-    "ora": "14:00",
-    "dir": "162° SSE",
-    "nome": "Ostro",
-    "dir_g": 162,
-    "stima": 18.6,
-    "corr": 0.0,
-    "sem": "rosso",
-    "d2": 18.6,
-    "i2": 21.4,
-    "raff": 28.2,
-    "raff_d2": 28.2,
-    "ec": 12.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 14.4,
-    "prudenza": false,
-    "ar": 9.5,
-    "raff_ar": 17.9,
-    "dir_ar": 154
-   },
-   {
-    "ora": "15:00",
-    "dir": "182° S",
-    "nome": "Ostro",
-    "dir_g": 182,
-    "stima": 18.1,
-    "corr": 0.0,
-    "sem": "rosso",
-    "d2": 18.1,
-    "i2": 12.1,
-    "raff": 29.7,
-    "raff_d2": 29.7,
-    "ec": 5.1,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.1,
-    "prudenza": false,
-    "ar": 14.6,
-    "raff_ar": 22.2,
-    "dir_ar": 161
-   },
-   {
-    "ora": "16:00",
-    "dir": "196° SSO",
-    "nome": "Ostro",
-    "dir_g": 196,
-    "stima": 8.3,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 8.3,
-    "i2": 8.0,
-    "raff": 26.0,
-    "raff_d2": 26.0,
-    "ec": 1.0,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 3.0,
-    "prudenza": true,
-    "ar": 15.6,
-    "raff_ar": 23.5,
-    "dir_ar": 169
-   },
-   {
-    "ora": "17:00",
-    "dir": "179° S",
-    "nome": "Ostro",
-    "dir_g": 179,
-    "stima": 8.6,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 8.6,
-    "i2": 1.4,
-    "raff": 13.0,
-    "raff_d2": 13.0,
-    "ec": 1.8,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 3.8,
-    "prudenza": true,
-    "ar": 11.5,
-    "raff_ar": 22.2,
-    "dir_ar": 185
-   },
-   {
-    "ora": "18:00",
-    "dir": "184° S",
-    "nome": "Ostro",
-    "dir_g": 184,
-    "stima": 6.5,
-    "corr": 0.8,
-    "sem": "giallo",
-    "d2": 5.7,
-    "i2": 4.3,
-    "raff": 12.4,
-    "raff_d2": 12.4,
-    "ec": 3.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 5.4,
-    "prudenza": false,
-    "ar": 8.1,
-    "raff_ar": 16.3,
-    "dir_ar": 147
-   }
-  ],
-  "Murano nord": [
-   {
-    "ora": "12:00",
-    "dir": "174° S",
-    "nome": "Ostro",
-    "dir_g": 174,
-    "stima": 17.1,
-    "corr": 1.5,
-    "sem": "rosso",
-    "d2": 15.6,
-    "i2": 19.0,
-    "raff": 32.5,
-    "raff_d2": 32.5,
-    "ec": 18.1,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 20.5,
-    "prudenza": false,
-    "ar": 21.2,
-    "raff_ar": 37.5,
-    "dir_ar": 165
-   },
-   {
-    "ora": "13:00",
-    "dir": "154° SSE",
-    "nome": "Scirocco",
-    "dir_g": 154,
-    "stima": 15.3,
-    "corr": 0.0,
-    "sem": "rosso",
-    "d2": 15.3,
-    "i2": 14.4,
-    "raff": 28.0,
-    "raff_d2": 28.0,
-    "ec": 17.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 19.4,
-    "prudenza": false,
-    "ar": 16.3,
-    "raff_ar": 29.7,
-    "dir_ar": 179
-   },
-   {
-    "ora": "14:00",
     "dir": "164° SSE",
     "nome": "Ostro",
     "dir_g": 164,
-    "stima": 14.2,
+    "stima": 20.7,
+    "corr": 1.5,
+    "sem": "rosso",
+    "d2": 19.2,
+    "i2": 18.1,
+    "raff": 33.6,
+    "raff_d2": 33.6,
+    "ec": 18.1,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 20.5,
+    "prudenza": false,
+    "ar": 18.3,
+    "raff_ar": 39.3,
+    "dir_ar": 177
+   },
+   {
+    "ora": "13:00",
+    "dir": "157° SSE",
+    "nome": "Scirocco",
+    "dir_g": 157,
+    "stima": 18.6,
     "corr": 0.0,
     "sem": "rosso",
-    "d2": 14.2,
-    "i2": 7.2,
-    "raff": 26.8,
-    "raff_d2": 26.8,
+    "d2": 18.6,
+    "i2": 16.1,
+    "raff": 35.2,
+    "raff_d2": 35.2,
+    "ec": 17.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 19.4,
+    "prudenza": false,
+    "ar": 12.9,
+    "raff_ar": 24.5,
+    "dir_ar": 201
+   },
+   {
+    "ora": "14:00",
+    "dir": "163° SSE",
+    "nome": "Ostro",
+    "dir_g": 163,
+    "stima": 19.7,
+    "corr": 0.0,
+    "sem": "rosso",
+    "d2": 19.7,
+    "i2": 18.3,
+    "raff": 28.8,
+    "raff_d2": 28.8,
     "ec": 12.4,
     "riparo": false,
     "ripiego": null,
     "ec_c": 14.4,
     "prudenza": false,
-    "ar": 9.9,
-    "raff_ar": 22.9,
-    "dir_ar": 135
+    "ar": 11.5,
+    "raff_ar": 17.1,
+    "dir_ar": 168
    },
    {
     "ora": "15:00",
-    "dir": "188° S",
-    "nome": "Ostro",
-    "dir_g": 188,
-    "stima": 13.6,
+    "dir": "205° SSO",
+    "nome": "Libeccio",
+    "dir_g": 205,
+    "stima": 10.5,
     "corr": 0.0,
-    "sem": "rosso",
-    "d2": 13.6,
-    "i2": 7.0,
-    "raff": 26.8,
-    "raff_d2": 26.8,
+    "sem": "giallo",
+    "d2": 10.5,
+    "i2": 11.1,
+    "raff": 28.6,
+    "raff_d2": 28.6,
     "ec": 5.1,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.1,
     "prudenza": true,
-    "ar": 19.1,
-    "raff_ar": 25.1,
-    "dir_ar": 178
+    "ar": 23.2,
+    "raff_ar": 29.9,
+    "dir_ar": 171
    },
    {
     "ora": "16:00",
-    "dir": "188° S",
+    "dir": "178° S",
     "nome": "Ostro",
-    "dir_g": 188,
-    "stima": 6.9,
+    "dir_g": 178,
+    "stima": 7.4,
     "corr": 0.0,
     "sem": "giallo",
-    "d2": 6.9,
-    "i2": 5.6,
-    "raff": 21.8,
-    "raff_d2": 21.8,
+    "d2": 7.4,
+    "i2": 7.8,
+    "raff": 13.4,
+    "raff_d2": 13.4,
     "ec": 1.0,
     "riparo": false,
     "ripiego": null,
     "ec_c": 3.0,
     "prudenza": true,
-    "ar": 17.1,
-    "raff_ar": 25.1,
-    "dir_ar": 172
+    "ar": 16.0,
+    "raff_ar": 31.7,
+    "dir_ar": 167
    },
    {
     "ora": "17:00",
-    "dir": "189° S",
+    "dir": "177° S",
     "nome": "Ostro",
-    "dir_g": 189,
-    "stima": 5.6,
-    "corr": 0.7,
-    "sem": "verde",
-    "d2": 4.9,
-    "i2": 0.8,
+    "dir_g": 177,
+    "stima": 7.6,
+    "corr": 1.0,
+    "sem": "giallo",
+    "d2": 6.6,
+    "i2": 1.4,
     "raff": 11.5,
     "raff_d2": 11.5,
     "ec": 1.8,
@@ -557,38 +256,336 @@
     "ripiego": null,
     "ec_c": 3.8,
     "prudenza": false,
-    "ar": 13.3,
-    "raff_ar": 21.8,
-    "dir_ar": 187
+    "ar": 11.9,
+    "raff_ar": 19.4,
+    "dir_ar": 198
    },
    {
     "ora": "18:00",
-    "dir": "174° S",
+    "dir": "194° SSO",
     "nome": "Ostro",
-    "dir_g": 174,
-    "stima": 4.0,
-    "corr": 0.5,
+    "dir_g": 194,
+    "stima": 5.4,
+    "corr": 0.6,
     "sem": "verde",
-    "d2": 3.5,
-    "i2": 4.3,
-    "raff": 8.9,
-    "raff_d2": 8.9,
+    "d2": 4.8,
+    "i2": 3.9,
+    "raff": 9.7,
+    "raff_d2": 9.7,
     "ec": 3.4,
     "riparo": false,
     "ripiego": null,
     "ec_c": 5.4,
     "prudenza": false,
     "ar": 8.7,
-    "raff_ar": 15.9,
-    "dir_ar": 146
+    "raff_ar": 14.4,
+    "dir_ar": 164
    }
   ],
-  "Giudecca sud": [
+  "Sant'Erasmo nord": [
+   {
+    "ora": "12:00",
+    "dir": "165° SSE",
+    "nome": "Ostro",
+    "dir_g": 165,
+    "stima": 20.4,
+    "corr": 1.5,
+    "sem": "rosso",
+    "d2": 18.9,
+    "i2": 20.4,
+    "raff": 38.1,
+    "raff_d2": 38.1,
+    "ec": 18.1,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 20.5,
+    "prudenza": false,
+    "ar": 17.2,
+    "raff_ar": 40.0,
+    "dir_ar": 175
+   },
+   {
+    "ora": "13:00",
+    "dir": "158° SSE",
+    "nome": "Ostro",
+    "dir_g": 158,
+    "stima": 18.0,
+    "corr": 0.0,
+    "sem": "rosso",
+    "d2": 18.0,
+    "i2": 17.9,
+    "raff": 38.9,
+    "raff_d2": 38.9,
+    "ec": 17.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 19.4,
+    "prudenza": false,
+    "ar": 13.1,
+    "raff_ar": 25.9,
+    "dir_ar": 186
+   },
+   {
+    "ora": "14:00",
+    "dir": "164° SSE",
+    "nome": "Ostro",
+    "dir_g": 164,
+    "stima": 19.6,
+    "corr": 0.0,
+    "sem": "rosso",
+    "d2": 19.6,
+    "i2": 21.4,
+    "raff": 32.5,
+    "raff_d2": 32.5,
+    "ec": 12.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 14.4,
+    "prudenza": false,
+    "ar": 12.1,
+    "raff_ar": 17.7,
+    "dir_ar": 159
+   },
+   {
+    "ora": "15:00",
+    "dir": "207° SSO",
+    "nome": "Libeccio",
+    "dir_g": 207,
+    "stima": 11.2,
+    "corr": 1.2,
+    "sem": "giallo",
+    "d2": 10.0,
+    "i2": 12.1,
+    "raff": 31.5,
+    "raff_d2": 31.5,
+    "ec": 5.1,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.1,
+    "prudenza": false,
+    "ar": 23.2,
+    "raff_ar": 33.4,
+    "dir_ar": 167
+   },
+   {
+    "ora": "16:00",
+    "dir": "179° S",
+    "nome": "Ostro",
+    "dir_g": 179,
+    "stima": 7.6,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 7.6,
+    "i2": 8.0,
+    "raff": 14.6,
+    "raff_d2": 14.6,
+    "ec": 1.0,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 3.0,
+    "prudenza": true,
+    "ar": 13.9,
+    "raff_ar": 33.2,
+    "dir_ar": 165
+   },
+   {
+    "ora": "17:00",
+    "dir": "175° S",
+    "nome": "Ostro",
+    "dir_g": 175,
+    "stima": 7.6,
+    "corr": 1.0,
+    "sem": "giallo",
+    "d2": 6.6,
+    "i2": 1.4,
+    "raff": 12.2,
+    "raff_d2": 12.2,
+    "ec": 1.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 3.8,
+    "prudenza": false,
+    "ar": 11.7,
+    "raff_ar": 19.0,
+    "dir_ar": 199
+   },
+   {
+    "ora": "18:00",
+    "dir": "190° S",
+    "nome": "Ostro",
+    "dir_g": 190,
+    "stima": 6.0,
+    "corr": 0.7,
+    "sem": "verde",
+    "d2": 5.3,
+    "i2": 4.3,
+    "raff": 10.5,
+    "raff_d2": 10.5,
+    "ec": 3.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 5.4,
+    "prudenza": false,
+    "ar": 9.3,
+    "raff_ar": 15.7,
+    "dir_ar": 164
+   }
+  ],
+  "Murano nord": [
    {
     "ora": "12:00",
     "dir": "169° S",
     "nome": "Ostro",
     "dir_g": 169,
+    "stima": 18.1,
+    "corr": 1.5,
+    "sem": "rosso",
+    "d2": 16.6,
+    "i2": 19.0,
+    "raff": 31.5,
+    "raff_d2": 31.5,
+    "ec": 18.1,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 20.5,
+    "prudenza": false,
+    "ar": 18.7,
+    "raff_ar": 39.5,
+    "dir_ar": 178
+   },
+   {
+    "ora": "13:00",
+    "dir": "159° SSE",
+    "nome": "Ostro",
+    "dir_g": 159,
+    "stima": 16.2,
+    "corr": 0.0,
+    "sem": "rosso",
+    "d2": 16.2,
+    "i2": 14.4,
+    "raff": 32.5,
+    "raff_d2": 32.5,
+    "ec": 17.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 19.4,
+    "prudenza": false,
+    "ar": 12.1,
+    "raff_ar": 23.9,
+    "dir_ar": 222
+   },
+   {
+    "ora": "14:00",
+    "dir": "167° SSE",
+    "nome": "Ostro",
+    "dir_g": 167,
+    "stima": 16.8,
+    "corr": 0.0,
+    "sem": "rosso",
+    "d2": 16.8,
+    "i2": 7.2,
+    "raff": 29.9,
+    "raff_d2": 29.9,
+    "ec": 12.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 14.4,
+    "prudenza": false,
+    "ar": 11.2,
+    "raff_ar": 13.8,
+    "dir_ar": 162
+   },
+   {
+    "ora": "15:00",
+    "dir": "195° SSO",
+    "nome": "Ostro",
+    "dir_g": 195,
+    "stima": 10.9,
+    "corr": 1.2,
+    "sem": "giallo",
+    "d2": 9.7,
+    "i2": 7.0,
+    "raff": 31.3,
+    "raff_d2": 31.3,
+    "ec": 5.1,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.1,
+    "prudenza": false,
+    "ar": 22.3,
+    "raff_ar": 29.5,
+    "dir_ar": 174
+   },
+   {
+    "ora": "16:00",
+    "dir": "174° S",
+    "nome": "Ostro",
+    "dir_g": 174,
+    "stima": 6.5,
+    "corr": 0.8,
+    "sem": "giallo",
+    "d2": 5.7,
+    "i2": 5.6,
+    "raff": 16.5,
+    "raff_d2": 16.5,
+    "ec": 1.0,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 3.0,
+    "prudenza": false,
+    "ar": 16.7,
+    "raff_ar": 32.1,
+    "dir_ar": 171
+   },
+   {
+    "ora": "17:00",
+    "dir": "183° S",
+    "nome": "Ostro",
+    "dir_g": 183,
+    "stima": 4.6,
+    "corr": 0.5,
+    "sem": "verde",
+    "d2": 4.1,
+    "i2": 0.8,
+    "raff": 10.3,
+    "raff_d2": 10.3,
+    "ec": 1.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 3.8,
+    "prudenza": false,
+    "ar": 12.1,
+    "raff_ar": 23.3,
+    "dir_ar": 191
+   },
+   {
+    "ora": "18:00",
+    "dir": "189° S",
+    "nome": "Ostro",
+    "dir_g": 189,
+    "stima": 2.9,
+    "corr": 0.5,
+    "sem": "verde",
+    "d2": 2.4,
+    "i2": 4.3,
+    "raff": 7.2,
+    "raff_d2": 7.2,
+    "ec": 3.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 5.4,
+    "prudenza": false,
+    "ar": 7.8,
+    "raff_ar": 14.2,
+    "dir_ar": 181
+   }
+  ],
+  "Giudecca sud": [
+   {
+    "ora": "12:00",
+    "dir": "166° SSE",
+    "nome": "Ostro",
+    "dir_g": 166,
     "stima": 18.9,
     "corr": 1.5,
     "sem": "rosso",
@@ -601,135 +598,135 @@
     "ripiego": null,
     "ec_c": 20.5,
     "prudenza": false,
-    "ar": 20.6,
-    "raff_ar": 36.2,
-    "dir_ar": 165
+    "ar": 17.8,
+    "raff_ar": 36.9,
+    "dir_ar": 173
    },
    {
     "ora": "13:00",
-    "dir": "153° SSE",
-    "nome": "Scirocco",
-    "dir_g": 153,
-    "stima": 17.0,
+    "dir": "159° SSE",
+    "nome": "Ostro",
+    "dir_g": 159,
+    "stima": 18.3,
     "corr": 0.0,
     "sem": "rosso",
-    "d2": 17.0,
+    "d2": 18.3,
     "i2": 16.7,
-    "raff": 29.4,
-    "raff_d2": 29.4,
+    "raff": 34.0,
+    "raff_d2": 34.0,
     "ec": 17.4,
     "riparo": false,
     "ripiego": null,
     "ec_c": 19.4,
     "prudenza": false,
-    "ar": 14.4,
-    "raff_ar": 27.6,
-    "dir_ar": 177
+    "ar": 12.1,
+    "raff_ar": 22.0,
+    "dir_ar": 208
    },
    {
     "ora": "14:00",
-    "dir": "167° SSE",
+    "dir": "166° SSE",
     "nome": "Ostro",
-    "dir_g": 167,
-    "stima": 17.2,
+    "dir_g": 166,
+    "stima": 18.2,
     "corr": 0.0,
     "sem": "rosso",
-    "d2": 17.2,
+    "d2": 18.2,
     "i2": 20.2,
-    "raff": 28.0,
-    "raff_d2": 28.0,
+    "raff": 31.7,
+    "raff_d2": 31.7,
     "ec": 12.4,
     "riparo": false,
     "ripiego": null,
     "ec_c": 14.4,
     "prudenza": false,
-    "ar": 11.0,
-    "raff_ar": 19.6,
-    "dir_ar": 144
+    "ar": 13.5,
+    "raff_ar": 16.9,
+    "dir_ar": 159
    },
    {
     "ora": "15:00",
-    "dir": "184° S",
-    "nome": "Ostro",
-    "dir_g": 184,
-    "stima": 14.0,
-    "corr": 0.0,
-    "sem": "rosso",
-    "d2": 14.0,
+    "dir": "207° SSO",
+    "nome": "Libeccio",
+    "dir_g": 207,
+    "stima": 9.9,
+    "corr": 1.2,
+    "sem": "giallo",
+    "d2": 8.7,
     "i2": 10.9,
-    "raff": 30.3,
-    "raff_d2": 30.3,
+    "raff": 32.1,
+    "raff_d2": 32.1,
     "ec": 5.1,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.1,
     "prudenza": false,
-    "ar": 18.1,
-    "raff_ar": 22.4,
-    "dir_ar": 177
+    "ar": 23.5,
+    "raff_ar": 29.0,
+    "dir_ar": 174
    },
    {
     "ora": "16:00",
-    "dir": "183° S",
+    "dir": "178° S",
     "nome": "Ostro",
-    "dir_g": 183,
-    "stima": 7.2,
+    "dir_g": 178,
+    "stima": 6.8,
     "corr": 0.0,
     "sem": "giallo",
-    "d2": 7.2,
+    "d2": 6.8,
     "i2": 6.6,
-    "raff": 22.0,
-    "raff_d2": 22.0,
+    "raff": 13.0,
+    "raff_d2": 13.0,
     "ec": 1.0,
     "riparo": false,
     "ripiego": null,
     "ec_c": 3.0,
     "prudenza": true,
-    "ar": 16.7,
-    "raff_ar": 22.2,
-    "dir_ar": 165
+    "ar": 16.4,
+    "raff_ar": 30.5,
+    "dir_ar": 170
    },
    {
     "ora": "17:00",
-    "dir": "175° S",
+    "dir": "187° S",
     "nome": "Ostro",
-    "dir_g": 175,
-    "stima": 7.6,
-    "corr": 1.0,
-    "sem": "giallo",
-    "d2": 6.6,
+    "dir_g": 187,
+    "stima": 5.8,
+    "corr": 0.7,
+    "sem": "verde",
+    "d2": 5.1,
     "i2": 1.0,
-    "raff": 11.9,
-    "raff_d2": 11.9,
+    "raff": 10.7,
+    "raff_d2": 10.7,
     "ec": 1.8,
     "riparo": false,
     "ripiego": null,
     "ec_c": 3.8,
     "prudenza": false,
-    "ar": 10.7,
-    "raff_ar": 19.8,
-    "dir_ar": 180
+    "ar": 10.9,
+    "raff_ar": 19.6,
+    "dir_ar": 176
    },
    {
     "ora": "18:00",
-    "dir": "173° S",
+    "dir": "197° SSO",
     "nome": "Ostro",
-    "dir_g": 173,
-    "stima": 5.1,
-    "corr": 0.6,
+    "dir_g": 197,
+    "stima": 3.8,
+    "corr": 0.5,
     "sem": "verde",
-    "d2": 4.5,
+    "d2": 3.3,
     "i2": 4.5,
-    "raff": 10.1,
-    "raff_d2": 10.1,
+    "raff": 8.9,
+    "raff_d2": 8.9,
     "ec": 3.4,
     "riparo": false,
     "ripiego": null,
     "ec_c": 5.4,
     "prudenza": false,
-    "ar": 5.4,
-    "raff_ar": 12.6,
-    "dir_ar": 134
+    "ar": 10.9,
+    "raff_ar": 12.4,
+    "dir_ar": 174
    }
   ]
  },
@@ -741,7 +738,7 @@
  ],
  "testo_riparo": "zona riparata dalla bora: Forecast Lagoon = ICON-D2 senza correzione",
  "ore_ripiego": [],
- "vento_nota": "Nodi. D2 = ICON-D2, 2i = ICON-2i, Raff. = raffiche ICON-D2 corrette (raffiche ICON-D2 senza correzione; raffiche ICON-D2 senza correzione (modelli in disaccordo)), EC = ECMWF. Forecast Lagoon = ICON-D2 + correzione — +1,5 nodi: Laguna Nord: fissa (analisi 3 mesi: ICON-D2 del giorno prima contro Laguna Nord Saline, 92 giorni, 733 ore (22/08–21/11/2026)); ICON-D2 da 12 nodi: 9 ore verificate su 40 richieste; +0,0 nodi: Laguna Nord: fissa pomeriggio (analisi F0 23/11/2026: ICON-D2 del giorno prima nel pomeriggio quasi senza errore (+0,3 / +0,3 / +0,9 nodi), nessuna correzione); ICON-D2 da 12 nodi: 4 ore verificate su 40 richieste; +0,0 nodi: modelli in disaccordo (ICON-D2 molto sopra ECMWF corretto): Forecast Lagoon = ICON-D2 senza correzione, per prudenza; da +0,6 a +0,8 nodi: Laguna Nord: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata (pomeriggio), ICON-D2 sotto 6 nodi, 111 ore verificate; +0,5 nodi: Laguna Nord: misurata (pomeriggio), ICON-D2 sotto 6 nodi, 111 ore verificate; +1,0 nodi: Laguna Nord: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata (pomeriggio), ICON-D2 6–12 nodi, 41 ore verificate. Correzione misurata con Laguna Nord (Saline, interna, 45,4956 N 12,4720 E) (media dei punti di calcolo confrontata con la stazione; raffiche non corrette). Colori sul vento medio arrotondato all'intero: verde fino a 6 nodi, giallo da 7 a 12, rosso da 13 (le raffiche non cambiano il colore).",
+ "vento_nota": "Nodi. D2 = ICON-D2, 2i = ICON-2i, Raff. = raffiche ICON-D2 corrette (raffiche ICON-D2 senza correzione; raffiche ICON-D2 senza correzione (modelli in disaccordo)), EC = ECMWF. Forecast Lagoon = ICON-D2 + correzione — +1,5 nodi: Laguna Nord: fissa (analisi 3 mesi: ICON-D2 del giorno prima contro Laguna Nord Saline, 92 giorni, 733 ore (22/08–21/11/2026)); ICON-D2 da 12 nodi: 9 ore verificate su 40 richieste; +0,0 nodi: Laguna Nord: fissa pomeriggio (analisi F0 23/11/2026: ICON-D2 del giorno prima nel pomeriggio quasi senza errore (+0,3 / +0,3 / +0,9 nodi), nessuna correzione); ICON-D2 da 12 nodi: 4 ore verificate su 40 richieste; +0,0 nodi: modelli in disaccordo (ICON-D2 molto sopra ECMWF corretto): Forecast Lagoon = ICON-D2 senza correzione, per prudenza; +1,0 nodi: Laguna Nord: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata (pomeriggio), ICON-D2 6–12 nodi, 41 ore verificate; da +0,5 a +0,8 nodi: Laguna Nord: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata (pomeriggio), ICON-D2 sotto 6 nodi, 111 ore verificate; +1,2 nodi: Laguna Nord: graduale tra fascia 6–12 e fascia da 12 nodi; fascia di ICON-D2 misurata (pomeriggio), ICON-D2 6–12 nodi, 41 ore verificate; +1,2 nodi: Laguna Nord: misurata (pomeriggio), ICON-D2 6–12 nodi, 41 ore verificate; +0,5 nodi: Laguna Nord: misurata (pomeriggio), ICON-D2 sotto 6 nodi, 111 ore verificate. Correzione misurata con Laguna Nord (Saline, interna, 45,4956 N 12,4720 E) (media dei punti di calcolo confrontata con la stazione; raffiche non corrette). Colori sul vento medio arrotondato all'intero: verde fino a 6 nodi, giallo da 7 a 12, rosso da 13 (le raffiche non cambiano il colore).",
  "marea": {
   "estremali": [
    {
@@ -1778,51 +1775,51 @@
  },
  "meteo": {
   "pressione": [
-   "997,7",
-   "998,9",
+   "997,4",
+   "998,7",
    "in salita"
   ],
   "pressione_ore": [
    {
     "ora": "12:00",
-    "hpa": 997.7
+    "hpa": 997.4
    },
    {
     "ora": "13:00",
-    "hpa": 996.9
+    "hpa": 996.8
    },
    {
     "ora": "14:00",
-    "hpa": 996.1
+    "hpa": 995.9
    },
    {
     "ora": "15:00",
-    "hpa": 996.6
+    "hpa": 997.0
    },
    {
     "ora": "16:00",
-    "hpa": 997.5
+    "hpa": 997.1
    },
    {
     "ora": "17:00",
-    "hpa": 998.4
+    "hpa": 998.1
    },
    {
     "ora": "18:00",
-    "hpa": 998.9
+    "hpa": 998.7
    }
   ],
   "nuvolosita": 100,
-  "pioggia": "1,5",
+  "pioggia": "2,5",
   "fonte_meteo": "ICON-D2",
-  "pioggia_prob": 100,
+  "pioggia_prob": 95,
   "pioggia_ore": [
    {
     "ora": "12:00",
-    "prob_D2": 85,
+    "prob_D2": 95,
     "prob_2i": null,
     "prob_EC": 100,
-    "mm_D2": 0.3,
+    "mm_D2": 0.9,
     "mm_2i": 1.2,
     "mm_EC": 1.07
    },
@@ -1831,25 +1828,25 @@
     "prob_D2": 85,
     "prob_2i": null,
     "prob_EC": 100,
-    "mm_D2": 0.9,
+    "mm_D2": 0.3,
     "mm_2i": 2.3,
     "mm_EC": 1.07
    },
    {
     "ora": "14:00",
-    "prob_D2": 80,
+    "prob_D2": 95,
     "prob_2i": null,
     "prob_EC": 100,
-    "mm_D2": 0.3,
+    "mm_D2": 0.1,
     "mm_2i": 1.0,
     "mm_EC": 2.9
    },
    {
     "ora": "15:00",
-    "prob_D2": 100,
+    "prob_D2": 95,
     "prob_2i": null,
     "prob_EC": 100,
-    "mm_D2": 0.9,
+    "mm_D2": 2.5,
     "mm_2i": 6.8,
     "mm_EC": 2.9
    },
@@ -1858,25 +1855,25 @@
     "prob_D2": 80,
     "prob_2i": null,
     "prob_EC": 100,
-    "mm_D2": 1.5,
+    "mm_D2": 0.6,
     "mm_2i": 1.7,
     "mm_EC": 2.9
    },
    {
     "ora": "17:00",
-    "prob_D2": 65,
+    "prob_D2": 70,
     "prob_2i": null,
     "prob_EC": 78,
-    "mm_D2": 0.1,
+    "mm_D2": 0.0,
     "mm_2i": 0.2,
     "mm_EC": 0.0
    },
    {
     "ora": "18:00",
-    "prob_D2": 60,
+    "prob_D2": 45,
     "prob_2i": null,
     "prob_EC": 48,
-    "mm_D2": 0.3,
+    "mm_D2": 0.0,
     "mm_2i": 0.0,
     "mm_EC": 0.0
    }
@@ -1884,12 +1881,12 @@
   "nebbia": {
    "livello": 1,
    "testo": "possibile",
-   "dalle": "18:00",
-   "alle": "19:00",
+   "dalle": null,
+   "alle": null,
    "regola": "probabile: umidità ≥ 97 % e vento ≤ 5 kn, o codice meteo nebbia; possibile: umidità ≥ 94 % e vento ≤ 8 kn, o nubi basse ≥ 90 %",
    "nota": "probabilità dai modelli, non ancora verificata con le misure",
-   "prob_max": 20,
-   "segnala": true,
+   "prob_max": 11,
+   "segnala": false,
    "soglia_alta": 50,
    "soglia_min": 20,
    "fonte_prob": "ICON-D2-EPS, 80 scenari (20 membri × punti della zona)",
@@ -1899,9 +1896,9 @@
    {
     "ora": "12:00",
     "livello": 0,
-    "umidita": 85,
-    "nubi_basse": 81,
-    "vento": 21.0,
+    "umidita": 81,
+    "nubi_basse": 76,
+    "vento": 19.2,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80,
@@ -1910,19 +1907,8 @@
    {
     "ora": "13:00",
     "livello": 0,
-    "umidita": 86,
-    "nubi_basse": 79,
-    "vento": 18.7,
-    "codice_nebbia": [],
-    "prob": 0,
-    "scenari": 80,
-    "banchi": false
-   },
-   {
-    "ora": "14:00",
-    "livello": 0,
-    "umidita": 85,
-    "nubi_basse": 83,
+    "umidita": 83,
+    "nubi_basse": 50,
     "vento": 18.6,
     "codice_nebbia": [],
     "prob": 0,
@@ -1930,114 +1916,125 @@
     "banchi": false
    },
    {
+    "ora": "14:00",
+    "livello": 0,
+    "umidita": 83,
+    "nubi_basse": 87,
+    "vento": 19.7,
+    "codice_nebbia": [],
+    "prob": 0,
+    "scenari": 80,
+    "banchi": false
+   },
+   {
     "ora": "15:00",
-    "livello": 1,
-    "umidita": 89,
-    "nubi_basse": 90,
-    "vento": 17.9,
+    "livello": 0,
+    "umidita": 94,
+    "nubi_basse": 64,
+    "vento": 10.5,
+    "codice_nebbia": [],
+    "prob": 0,
+    "scenari": 80,
+    "banchi": false
+   },
+   {
+    "ora": "16:00",
+    "livello": 0,
+    "umidita": 93,
+    "nubi_basse": 6,
+    "vento": 7.4,
     "codice_nebbia": [],
     "prob": 1,
     "scenari": 80,
     "banchi": false
    },
    {
-    "ora": "16:00",
-    "livello": 0,
-    "umidita": 89,
-    "nubi_basse": 50,
-    "vento": 8.3,
-    "codice_nebbia": [],
-    "prob": 4,
-    "scenari": 80,
-    "banchi": false
-   },
-   {
     "ora": "17:00",
-    "livello": 0,
+    "livello": 1,
     "umidita": 94,
     "nubi_basse": 0,
-    "vento": 8.6,
+    "vento": 6.6,
     "codice_nebbia": [],
-    "prob": 4,
+    "prob": 5,
     "scenari": 80,
     "banchi": false
    },
    {
     "ora": "18:00",
     "livello": 1,
-    "umidita": 96,
-    "nubi_basse": 60,
-    "vento": 5.3,
+    "umidita": 94,
+    "nubi_basse": 55,
+    "vento": 4.8,
     "codice_nebbia": [],
-    "prob": 20,
+    "prob": 11,
     "scenari": 80,
     "banchi": false
    }
   ],
   "aria": [
-   "12,0",
-   "13,5"
+   "11,8",
+   "13,3"
   ],
   "aria_punto": "Mestre",
   "aria_ore": [
    {
     "ora": "12:00",
-    "mestre": 13.5,
-    "acqua": 13.4,
-    "mare": 13.4
+    "mestre": 13.1,
+    "acqua": 13.7,
+    "mare": 13.8
    },
    {
     "ora": "13:00",
-    "mestre": 13.0,
-    "acqua": 13.2,
-    "mare": 13.2
+    "mestre": 13.3,
+    "acqua": 13.4,
+    "mare": 13.3
    },
    {
     "ora": "14:00",
-    "mestre": 12.9,
-    "acqua": 13.2,
+    "mestre": 13.1,
+    "acqua": 13.4,
     "mare": 13.7
    },
    {
     "ora": "15:00",
-    "mestre": 12.8,
-    "acqua": 12.5,
-    "mare": 12.8
+    "mestre": 13.1,
+    "acqua": 11.5,
+    "mare": 12.7
    },
    {
     "ora": "16:00",
-    "mestre": 12.6,
-    "acqua": 11.9,
-    "mare": 12.0
+    "mestre": 12.5,
+    "acqua": 11.6,
+    "mare": 12.2
    },
    {
     "ora": "17:00",
-    "mestre": 12.6,
-    "acqua": 11.0,
-    "mare": 11.9
+    "mestre": 12.2,
+    "acqua": 11.1,
+    "mare": 12.0
    },
    {
     "ora": "18:00",
-    "mestre": 12.0,
-    "acqua": 10.7,
-    "mare": 11.8
+    "mestre": 11.8,
+    "acqua": 10.8,
+    "mare": 12.1
    }
   ],
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "20/12 05:25",
-    "valore": "14,7"
+    "ora": "20/12 08:20",
+    "valore": "15,1"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "20/12 05:25",
-    "valore": "10,3"
+    "ora": "20/12 08:20",
+    "valore": "13,0"
    }
   ],
   "aria_acqua": [
-   "10,7",
-   "13,4"
+   "10,8",
+   "13,7"
   ],
   "acqua": null,
   "acqua_tendenza": null,
@@ -2052,11 +2049,11 @@
  "riflessioni": [
   {
    "tipo": "dato",
-   "testo": "Previsione incerta alle 15:00, 16:00, 17:00: il vento può stare tra 3,0 e 15,9 nodi."
+   "testo": "Previsione incerta alle 14:00, 16:00: il vento può stare tra 3,0 e 18,6 nodi."
   },
   {
    "tipo": "dato",
-   "testo": "Ora con meno vento: 18:00 (5,4 nodi). Corrente più forte verso le 18:00. Zona meno ventosa: Murano nord."
+   "testo": "Ora con meno vento: 18:00 (4,5 nodi). Corrente più forte verso le 18:00. Zona meno ventosa: Murano nord."
   }
  ],
  "mare": {
@@ -2067,9 +2064,9 @@
     "dir": "145° SE",
     "dir_g": 145,
     "per": 5.2,
-    "vento": 23.5,
-    "raff_v": 35.0,
-    "dir_v": "161° SSE",
+    "vento": 27.8,
+    "raff_v": 36.3,
+    "dir_v": "162° SSE",
     "mod_v": "ICON-D2",
     "nome_v": "Ostro",
     "h_corr": 2.6,
@@ -2083,11 +2080,11 @@
     "dir": "145° SE",
     "dir_g": 145,
     "per": 5.2,
-    "vento": 18.9,
-    "raff_v": 30.7,
-    "dir_v": "143° SE",
+    "vento": 20.7,
+    "raff_v": 32.9,
+    "dir_v": "164° SSE",
     "mod_v": "ICON-D2",
-    "nome_v": "Scirocco",
+    "nome_v": "Ostro",
     "h_corr": 2.6,
     "rapp_h": 2.06,
     "h_corr_min": 1.56,
@@ -2099,9 +2096,9 @@
     "dir": "142° SE",
     "dir_g": 142,
     "per": 5.35,
-    "vento": 23.7,
-    "raff_v": 29.2,
-    "dir_v": "162° SSE",
+    "vento": 23.3,
+    "raff_v": 29.0,
+    "dir_v": "165° SSE",
     "mod_v": "ICON-D2",
     "nome_v": "Ostro",
     "h_corr": 2.43,
@@ -2115,15 +2112,15 @@
     "dir": "140° SE",
     "dir_g": 140,
     "per": 5.6,
-    "vento": 13.8,
-    "raff_v": 28.2,
-    "dir_v": "211° SSO",
+    "vento": 13.7,
+    "raff_v": 27.4,
+    "dir_v": "198° SSO",
     "mod_v": "ICON-D2",
-    "nome_v": "Libeccio",
-    "h_corr": 2.99,
-    "rapp_h": 2.72,
-    "h_corr_min": 1.03,
-    "h_corr_max": 4.75
+    "nome_v": "Ostro",
+    "h_corr": 2.27,
+    "rapp_h": 2.06,
+    "h_corr_min": 1.36,
+    "h_corr_max": 10.18
    },
    {
     "ora": "16:00",
@@ -2131,9 +2128,9 @@
     "dir": "137° SE",
     "dir_g": 137,
     "per": 5.85,
-    "vento": 9.4,
-    "raff_v": 21.0,
-    "dir_v": "201° SSO",
+    "vento": 9.8,
+    "raff_v": 17.7,
+    "dir_v": "185° S",
     "mod_v": "ICON-D2",
     "nome_v": "Ostro",
     "h_corr": 2.1,
@@ -2147,9 +2144,9 @@
     "dir": "135° SE",
     "dir_g": 135,
     "per": 6.05,
-    "vento": 10.9,
-    "raff_v": 14.8,
-    "dir_v": "184° S",
+    "vento": 9.2,
+    "raff_v": 12.8,
+    "dir_v": "186° S",
     "mod_v": "ICON-D2",
     "nome_v": "Ostro",
     "h_corr": 2.02,
@@ -2163,9 +2160,9 @@
     "dir": "134° SE",
     "dir_g": 134,
     "per": 6.2,
-    "vento": 5.4,
-    "raff_v": 12.6,
-    "dir_v": "182° S",
+    "vento": 7.0,
+    "raff_v": 12.2,
+    "dir_v": "177° S",
     "mod_v": "ICON-D2",
     "nome_v": "Ostro",
     "h_corr": 1.94,
@@ -2175,7 +2172,7 @@
    }
   ],
   "cella": "45,292 N 12,375 E",
-  "fonte_corr": "onda corretta con vento Levante–Scirocco: misurata alla Piattaforma CNR = modello × 2,06 in media, 46 ore verificate; onda corretta con vento Libeccio–Ponente: misurata alla Piattaforma CNR = modello × 2,72 in media, 88 ore verificate"
+  "fonte_corr": "onda corretta con vento Levante–Scirocco: misurata alla Piattaforma CNR = modello × 2,06 in media, 46 ore verificate"
  },
  "onda_laguna": {
   "punti": [
@@ -2189,28 +2186,7 @@
     "ora": "12:00",
     "v": {
      "Giudecca sud": [
-      0.23,
-      0.42
-     ],
-     "Burano sud": [
-      0.12,
-      0.22
-     ],
-     "Sant'Erasmo nord": [
-      0.15,
-      0.28
-     ],
-     "Murano nord": [
-      0.2,
-      0.36
-     ]
-    }
-   },
-   {
-    "ora": "13:00",
-    "v": {
-     "Giudecca sud": [
-      0.25,
+      0.24,
       0.44
      ],
      "Burano sud": [
@@ -2218,12 +2194,33 @@
       0.2
      ],
      "Sant'Erasmo nord": [
+      0.14,
+      0.25
+     ],
+     "Murano nord": [
+      0.23,
+      0.41
+     ]
+    }
+   },
+   {
+    "ora": "13:00",
+    "v": {
+     "Giudecca sud": [
+      0.26,
+      0.47
+     ],
+     "Burano sud": [
+      0.1,
+      0.18
+     ],
+     "Sant'Erasmo nord": [
       0.12,
       0.21
      ],
      "Murano nord": [
-      0.22,
-      0.4
+      0.23,
+      0.42
      ]
     }
    },
@@ -2231,20 +2228,20 @@
     "ora": "14:00",
     "v": {
      "Giudecca sud": [
-      0.21,
-      0.39
+      0.23,
+      0.41
      ],
      "Burano sud": [
-      0.1,
-      0.18
+      0.11,
+      0.19
      ],
      "Sant'Erasmo nord": [
       0.13,
-      0.23
+      0.24
      ],
      "Murano nord": [
-      0.19,
-      0.35
+      0.22,
+      0.39
      ]
     }
    },
@@ -2252,20 +2249,20 @@
     "ora": "15:00",
     "v": {
      "Giudecca sud": [
-      0.15,
-      0.26
+      0.16,
+      0.29
      ],
      "Burano sud": [
-      0.11,
+      0.1,
       0.19
      ],
      "Sant'Erasmo nord": [
-      0.16,
-      0.29
+      0.18,
+      0.32
      ],
      "Murano nord": [
-      0.16,
-      0.29
+      0.15,
+      0.26
      ]
     }
    },
@@ -2274,19 +2271,19 @@
     "v": {
      "Giudecca sud": [
       0.07,
-      0.13
+      0.12
      ],
      "Burano sud": [
-      0.08,
-      0.15
+      0.04,
+      0.08
      ],
      "Sant'Erasmo nord": [
-      0.12,
-      0.22
+      0.06,
+      0.1
      ],
      "Murano nord": [
       0.08,
-      0.15
+      0.14
      ]
     }
    },
@@ -2294,20 +2291,20 @@
     "ora": "17:00",
     "v": {
      "Giudecca sud": [
-      0.08,
-      0.15
-     ],
-     "Burano sud": [
-      0.05,
-      0.09
-     ],
-     "Sant'Erasmo nord": [
-      0.06,
-      0.11
-     ],
-     "Murano nord": [
       0.07,
       0.12
+     ],
+     "Burano sud": [
+      0.04,
+      0.08
+     ],
+     "Sant'Erasmo nord": [
+      0.05,
+      0.1
+     ],
+     "Murano nord": [
+      0.05,
+      0.09
      ]
     }
    },
@@ -2316,19 +2313,19 @@
     "v": {
      "Giudecca sud": [
       0.06,
-      0.11
+      0.1
      ],
      "Burano sud": [
-      0.04,
-      0.07
+      0.05,
+      0.1
      ],
      "Sant'Erasmo nord": [
-      0.06,
-      0.12
+      0.08,
+      0.14
      ],
      "Murano nord": [
-      0.05,
-      0.08
+      0.03,
+      0.06
      ]
     }
    }
@@ -2336,13 +2333,13 @@
   "nota": "Metri: onda significativa (in grassetto) – onda massima. STIMA calcolata, non misura: vento stimato della zona (C. Petroli · Fusina usa quello di Malamocco · Valgrande), direzione ICON-D2, livello di marea previsto, acqua libera controvento e fondali da batimetria_laguna.bin; formula Young & Verhagen (1996) per acque basse, massima = 1,8 × significativa. Non considera corrente contro vento, scie delle navi e barene che spezzano l'onda. Bocca · Alberoni esclusa: lì conta l'onda dal mare. Da tarare con le osservazioni in barca."
  },
  "fonti": "Fonti: dati meteo e mare aperto Open-Meteo.com, CC BY 4.0 (ICON-D2 e ensemble ICON-D2-EPS DWD, ICON-2i ItaliaMeteo-ARPAE, ECMWF IFS, AROME HD Météo-France in prova, Open-Meteo Marine) · marea astronomica, previsione di marea e misure: CPSM, Comune di Venezia (dati.venezia.it, CC BY) · correnti: modello Laguna Viva · storico: diario 2026 · fd_previsione v1.67",
- "generato": "20/12/2026 05:32",
+ "generato": "20/12/2026 08:27",
  "area": "nord",
  "prima": {},
  "acqua_misurata": {
   "valore": 8.9,
   "data": "20/12",
-  "ora": "05:25",
+  "ora": "08:20",
   "stazione": "Punta Salute Canal Grande",
   "fonte": "misura CPSM (Comune di Venezia)",
   "tendenza": {
@@ -2357,18 +2354,18 @@
    "rosso": 13
   },
   "vento": {
-   "min": 5.4,
-   "max": 20.1,
-   "direzione": "167° SSE · Ostro in rotazione a 182° S · Ostro",
+   "min": 4.5,
+   "max": 19.5,
+   "direzione": "164° SSE · Ostro in rotazione a 194° SSO · Ostro",
    "incerta": [
     3.0,
-    15.9
+    18.6
    ],
    "ripiego": []
   },
   "raffica": {
-   "kn": 33.3,
-   "ora": "12:00"
+   "kn": 35.1,
+   "ora": "13:00"
   },
   "marea": {
    "verdetto": [
