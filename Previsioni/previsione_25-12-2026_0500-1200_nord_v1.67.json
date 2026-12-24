@@ -92,7 +92,7 @@
     "raff": 4.9,
     "marea": "↑",
     "cm_h": 7.9,
-    "corr": 1.0,
+    "corr": 1.01,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -103,8 +103,8 @@
     "stima": 3.2,
     "raff": 4.9,
     "marea": "↓",
-    "cm_h": -1.9,
-    "corr": 0.39,
+    "cm_h": -2.4,
+    "corr": 0.38,
     "verso": "entra",
     "incerta": false,
     "forbice": null
@@ -115,8 +115,8 @@
     "stima": 3.2,
     "raff": 4.5,
     "marea": "↓",
-    "cm_h": -10.3,
-    "corr": 0.32,
+    "cm_h": -11.0,
+    "corr": 0.37,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -876,20 +876,20 @@
    {
     "tipo": "min",
     "ora": "25/12 17:50",
-    "cm": -25,
+    "cm": -30,
     "astro_ora": "17:50",
     "astro_cm": -27,
-    "diff_cm": 2,
+    "diff_cm": -3,
     "diff_min": 0,
     "min_curva": 1070
    },
    {
     "tipo": "max",
     "ora": "26/12 00:45",
-    "cm": 65,
+    "cm": 70,
     "astro_ora": "00:45",
     "astro_cm": 68,
-    "diff_cm": -3,
+    "diff_cm": 2,
     "diff_min": 0,
     "min_curva": 1485
    },
@@ -904,10 +904,10 @@
     "min_curva": 1800
    }
   ],
-  "cpsm_emessa": "24/12 08:30",
+  "cpsm_emessa": "24/12 11:00",
   "fonte_fase": "previsione CPSM",
   "cpsm_vecchia": false,
-  "cpsm_eta_h": 28,
+  "cpsm_eta_h": 25,
   "ferma": false,
   "vel_max": 14.9,
   "sequenza": [
@@ -1397,79 +1397,79 @@
    ],
    [
     660,
-    80.0
+    79.8
    ],
    [
     670,
-    79.9
+    79.7
    ],
    [
     680,
-    78.9
+    78.5
    ],
    [
     690,
-    77.8
+    77.3
    ],
    [
     700,
-    76.8
+    76.2
    ],
    [
     710,
-    75.7
+    75.0
    ],
    [
     720,
-    73.7
+    72.8
    ],
    [
     730,
-    71.6
+    70.7
    ],
    [
     740,
-    69.6
+    68.5
    ],
    [
     750,
-    67.5
+    66.3
    ],
    [
     760,
-    64.5
+    63.2
    ],
    [
     770,
-    61.4
+    60.0
    ],
    [
     780,
-    58.4
+    56.8
    ],
    [
     790,
-    55.3
+    53.7
    ],
    [
     800,
-    52.3
+    50.5
    ],
    [
     810,
-    48.2
+    46.3
    ],
    [
     820,
-    45.2
+    43.2
    ],
    [
     830,
-    41.1
+    39.0
    ],
    [
     840,
-    37.1
+    34.8
    ]
   ],
   "fonte_livello": "previsione CPSM",
@@ -1504,11 +1504,11 @@
    },
    {
     "ora": "11:00",
-    "cm_h": -1.9
+    "cm_h": -2.4
    },
    {
     "ora": "12:00",
-    "cm_h": -10.3
+    "cm_h": -11.0
    }
   ],
   "zona": {
@@ -1708,27 +1708,27 @@
     ],
     [
      730,
-     74.0
+     73.9
     ],
     [
      740,
-     74.0
+     73.8
     ],
     [
      750,
-     73.5
+     73.3
     ],
     [
      760,
-     72.7
+     72.3
     ],
     [
      770,
-     71.8
+     71.4
     ],
     [
      780,
-     71.0
+     70.5
     ]
    ],
    "estremi": [
@@ -1754,7 +1754,7 @@
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
   },
-  "aggiornata": "24/12/2026 08:46"
+  "aggiornata": "24/12/2026 11:01"
  },
  "correnti": {
   "ore": [
@@ -1792,15 +1792,15 @@
       "verso": "entra"
      },
      {
-      "ms": 1.0,
+      "ms": 1.01,
       "verso": "entra"
      },
      {
-      "ms": 0.39,
+      "ms": 0.38,
       "verso": "entra"
      },
      {
-      "ms": 0.32,
+      "ms": 0.37,
       "verso": "esce"
      }
     ]
@@ -1833,11 +1833,11 @@
       "verso": "entra"
      },
      {
-      "ms": 0.49,
+      "ms": 0.5,
       "verso": "entra"
      },
      {
-      "ms": 0.08,
+      "ms": 0.11,
       "verso": "esce"
      }
     ]
@@ -1874,7 +1874,7 @@
       "verso": "entra"
      },
      {
-      "ms": 0.22,
+      "ms": 0.26,
       "verso": "esce"
      }
     ]
@@ -1907,11 +1907,11 @@
       "verso": "entra"
      },
      {
-      "ms": 0.27,
+      "ms": 0.28,
       "verso": "entra"
      },
      {
-      "ms": 0.06,
+      "ms": 0.08,
       "verso": "esce"
      }
     ]
@@ -1940,15 +1940,15 @@
       "verso": "entra"
      },
      {
-      "ms": 0.92,
+      "ms": 0.93,
       "verso": "entra"
      },
      {
-      "ms": 0.59,
+      "ms": 0.6,
       "verso": "entra"
      },
      {
-      "ms": 0.09,
+      "ms": 0.07,
       "verso": "entra"
      }
     ]
@@ -2239,13 +2239,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "24/12 08:40",
-    "valore": "4,1"
+    "ora": "24/12 10:55",
+    "valore": "4,0"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "24/12 08:40",
-    "valore": "3,2"
+    "ora": "24/12 10:55",
+    "valore": "3,8"
    }
   ],
   "aria_acqua": [
@@ -2652,7 +2652,7 @@
     {
      "tipo": "min",
      "ora": "25/12 17:50",
-     "cm": -25,
+     "cm": -30,
      "dentro": false
     }
    ],
