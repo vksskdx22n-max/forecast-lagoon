@@ -6,16 +6,36 @@
  "zone": "Laguna Sud · bacino di Chioggia",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 337° NNO · Maestrale in rotazione a 0° N · Tramontana. Media delle 4 zone di pesca: 3,8–5,8 nodi, raffiche medie fino a 7,5. Marea crescente dalle 17:15 alla massima delle 00:05. (Orari marea: previsione CPSM.)",
+  "testo": "Andamento: verde 18 → giallo dalle 19 → verde dalle 20 → giallo dalle 21 → verde dalle 22. Vento da 299° ONO · Maestrale in rotazione a 320° NO · Maestrale. Media delle 4 zone di pesca: 4,0–6,9 nodi, raffiche medie fino a 8,4. Marea crescente dalle 17:15 alla massima delle 00:05. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "verde",
     "da": "18",
+    "a": "18"
+   },
+   {
+    "colore": "giallo",
+    "da": "19",
+    "a": "19"
+   },
+   {
+    "colore": "verde",
+    "da": "20",
+    "a": "20"
+   },
+   {
+    "colore": "giallo",
+    "da": "21",
+    "a": "21"
+   },
+   {
+    "colore": "verde",
+    "da": "22",
     "a": "23"
    }
   ],
-  "andamento_txt": "",
-  "nota": "Semaforo = media delle zone Pellestrina interno, Chioggia · Canale Lombardo, Sud ovest · verso Fogolana, Millecampi (non la zona peggiore)."
+  "andamento_txt": "verde 18 → giallo dalle 19 → verde dalle 20 → giallo dalle 21 → verde dalle 22",
+  "nota": "Semaforo = media delle zone Pellestrina interno, Chioggia · Canale Lombardo, Sud ovest · verso Fogolana, Millecampi (non la zona peggiore). Ore con semaforo peggiore: 19, 21."
  },
  "striscia": {
   "zone": [
@@ -28,8 +48,8 @@
    {
     "ora": "18",
     "sem": "verde",
-    "stima": 3.8,
-    "raff": 5.1,
+    "stima": 5.6,
+    "raff": 6.5,
     "marea": "↑",
     "cm_h": 8.9,
     "corr": 0.17,
@@ -39,9 +59,9 @@
    },
    {
     "ora": "19",
-    "sem": "verde",
-    "stima": 4.7,
-    "raff": 5.2,
+    "sem": "giallo",
+    "stima": 6.9,
+    "raff": 8.4,
     "marea": "↑",
     "cm_h": 17.9,
     "corr": 0.56,
@@ -52,8 +72,8 @@
    {
     "ora": "20",
     "sem": "verde",
-    "stima": 5.3,
-    "raff": 6.3,
+    "stima": 6.2,
+    "raff": 8.3,
     "marea": "↑",
     "cm_h": 21.9,
     "corr": 0.84,
@@ -63,9 +83,9 @@
    },
    {
     "ora": "21",
-    "sem": "verde",
-    "stima": 5.8,
-    "raff": 6.9,
+    "sem": "giallo",
+    "stima": 6.5,
+    "raff": 7.8,
     "marea": "↑",
     "cm_h": 21.9,
     "corr": 0.94,
@@ -76,8 +96,8 @@
    {
     "ora": "22",
     "sem": "verde",
-    "stima": 5.4,
-    "raff": 7.5,
+    "stima": 4.9,
+    "raff": 8.3,
     "marea": "↑",
     "cm_h": 17.9,
     "corr": 0.84,
@@ -88,8 +108,8 @@
    {
     "ora": "23",
     "sem": "verde",
-    "stima": 4.7,
-    "raff": 6.0,
+    "stima": 4.0,
+    "raff": 5.7,
     "marea": "↑",
     "cm_h": 9.9,
     "corr": 0.56,
@@ -108,513 +128,513 @@
   "Pellestrina interno": [
    {
     "ora": "18:00",
-    "dir": "337° NNO",
+    "dir": "299° ONO",
     "nome": "Maestrale",
-    "dir_g": 337,
-    "stima": 4.3,
-    "corr": 1.3,
-    "sem": "verde",
-    "d2": 3.0,
-    "i2": 6.2,
-    "raff": 4.9,
-    "raff_d2": 4.9,
-    "ec": 2.2,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.2,
-    "prudenza": false,
-    "ar": 4.2,
-    "raff_ar": 7.2,
-    "dir_ar": 292
-   },
-   {
-    "ora": "19:00",
-    "dir": "342° NNO",
-    "nome": "Tramontana",
-    "dir_g": 342,
-    "stima": 5.4,
+    "dir_g": 299,
+    "stima": 6.4,
     "corr": 1.5,
-    "sem": "verde",
-    "d2": 3.9,
-    "i2": 5.6,
-    "raff": 5.4,
-    "raff_d2": 5.1,
-    "ec": 3.0,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.1,
-    "prudenza": false,
-    "ar": 2.5,
-    "raff_ar": 6.4,
-    "dir_ar": 321
-   },
-   {
-    "ora": "20:00",
-    "dir": "333° NNO",
-    "nome": "Maestrale",
-    "dir_g": 333,
-    "stima": 5.8,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 4.3,
-    "i2": 5.8,
-    "raff": 6.0,
-    "raff_d2": 6.0,
-    "ec": 3.5,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.6,
-    "prudenza": false,
-    "ar": 1.8,
-    "raff_ar": 4.7,
-    "dir_ar": 32
-   },
-   {
-    "ora": "21:00",
-    "dir": "331° NNO",
-    "nome": "Maestrale",
-    "dir_g": 331,
-    "stima": 6.3,
-    "corr": 1.4,
     "sem": "verde",
     "d2": 4.9,
-    "i2": 4.1,
-    "raff": 6.3,
-    "raff_d2": 6.2,
-    "ec": 3.7,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.8,
-    "prudenza": false,
-    "ar": 10.1,
-    "raff_ar": 12.8,
-    "dir_ar": 250
-   },
-   {
-    "ora": "22:00",
-    "dir": "344° NNO",
-    "nome": "Tramontana",
-    "dir_g": 344,
-    "stima": 5.7,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 4.2,
-    "i2": 5.6,
-    "raff": 6.6,
-    "raff_d2": 6.6,
-    "ec": 3.7,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.8,
-    "prudenza": false,
-    "ar": 6.1,
-    "raff_ar": 12.8,
-    "dir_ar": 253
-   },
-   {
-    "ora": "23:00",
-    "dir": "0° N",
-    "nome": "Tramontana",
-    "dir_g": 360,
-    "stima": 5.0,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 3.5,
-    "i2": 2.9,
-    "raff": 5.4,
-    "raff_d2": 5.4,
-    "ec": 3.3,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.4,
-    "prudenza": false,
-    "ar": 7.8,
-    "raff_ar": 10.5,
-    "dir_ar": 276
-   }
-  ],
-  "Chioggia · Canale Lombardo": [
-   {
-    "ora": "18:00",
-    "dir": "295° ONO",
-    "nome": "Maestrale",
-    "dir_g": 295,
-    "stima": 4.1,
-    "corr": 1.3,
-    "sem": "verde",
-    "d2": 2.8,
-    "i2": 6.4,
-    "raff": 7.0,
-    "raff_d2": 7.0,
-    "ec": 2.9,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.9,
-    "prudenza": false,
-    "ar": 4.6,
-    "raff_ar": 7.6,
-    "dir_ar": 282
-   },
-   {
-    "ora": "19:00",
-    "dir": "307° NO",
-    "nome": "Maestrale",
-    "dir_g": 307,
-    "stima": 4.4,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 2.9,
-    "i2": 6.0,
-    "raff": 6.0,
+    "i2": 4.9,
+    "raff": 6.4,
     "raff_d2": 6.0,
-    "ec": 3.5,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.6,
-    "prudenza": false,
-    "ar": 2.6,
-    "raff_ar": 7.0,
-    "dir_ar": 297
-   },
-   {
-    "ora": "20:00",
-    "dir": "317° NO",
-    "nome": "Maestrale",
-    "dir_g": 317,
-    "stima": 5.2,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 3.7,
-    "i2": 5.4,
-    "raff": 7.2,
-    "raff_d2": 7.2,
-    "ec": 3.9,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 8.0,
-    "prudenza": false,
-    "ar": 1.6,
-    "raff_ar": 4.9,
-    "dir_ar": 270
-   },
-   {
-    "ora": "21:00",
-    "dir": "329° NNO",
-    "nome": "Maestrale",
-    "dir_g": 329,
-    "stima": 5.6,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 4.1,
-    "i2": 3.9,
-    "raff": 7.6,
-    "raff_d2": 7.6,
-    "ec": 4.2,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 8.3,
-    "prudenza": false,
-    "ar": 9.7,
-    "raff_ar": 12.6,
-    "dir_ar": 251
-   },
-   {
-    "ora": "22:00",
-    "dir": "342° NNO",
-    "nome": "Tramontana",
-    "dir_g": 342,
-    "stima": 5.4,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 3.9,
-    "i2": 5.2,
-    "raff": 8.2,
-    "raff_d2": 8.2,
-    "ec": 4.2,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 8.3,
-    "prudenza": false,
-    "ar": 5.4,
-    "raff_ar": 12.1,
-    "dir_ar": 257
-   },
-   {
-    "ora": "23:00",
-    "dir": "4° N",
-    "nome": "Tramontana",
-    "dir_g": 4,
-    "stima": 4.6,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 3.1,
-    "i2": 2.9,
-    "raff": 7.2,
-    "raff_d2": 7.2,
-    "ec": 3.6,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.7,
-    "prudenza": false,
-    "ar": 8.1,
-    "raff_ar": 10.5,
-    "dir_ar": 278
-   }
-  ],
-  "Sud ovest · verso Fogolana": [
-   {
-    "ora": "18:00",
-    "dir": "319° NO",
-    "nome": "Maestrale",
-    "dir_g": 319,
-    "stima": 3.4,
-    "corr": 1.3,
-    "sem": "verde",
-    "d2": 2.1,
-    "i2": 5.2,
-    "raff": 4.3,
-    "raff_d2": 4.3,
-    "ec": 2.2,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.2,
-    "prudenza": false,
-    "ar": 3.9,
-    "raff_ar": 6.8,
-    "dir_ar": 279
-   },
-   {
-    "ora": "19:00",
-    "dir": "333° NNO",
-    "nome": "Maestrale",
-    "dir_g": 333,
-    "stima": 4.5,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 3.0,
-    "i2": 5.2,
-    "raff": 4.7,
-    "raff_d2": 4.7,
-    "ec": 3.0,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.1,
-    "prudenza": false,
-    "ar": 2.4,
-    "raff_ar": 6.0,
-    "dir_ar": 346
-   },
-   {
-    "ora": "20:00",
-    "dir": "335° NNO",
-    "nome": "Maestrale",
-    "dir_g": 335,
-    "stima": 5.2,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 3.7,
-    "i2": 5.4,
-    "raff": 6.0,
-    "raff_d2": 6.0,
-    "ec": 3.5,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.6,
-    "prudenza": false,
-    "ar": 1.7,
-    "raff_ar": 4.9,
-    "dir_ar": 360
-   },
-   {
-    "ora": "21:00",
-    "dir": "329° NNO",
-    "nome": "Maestrale",
-    "dir_g": 329,
-    "stima": 5.6,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 4.1,
-    "i2": 4.3,
-    "raff": 6.8,
-    "raff_d2": 6.8,
-    "ec": 3.7,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.8,
-    "prudenza": false,
-    "ar": 8.6,
-    "raff_ar": 11.9,
-    "dir_ar": 256
-   },
-   {
-    "ora": "22:00",
-    "dir": "342° NNO",
-    "nome": "Tramontana",
-    "dir_g": 342,
-    "stima": 5.2,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 3.7,
-    "i2": 5.1,
-    "raff": 7.6,
-    "raff_d2": 7.6,
-    "ec": 3.7,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.8,
-    "prudenza": false,
-    "ar": 5.7,
-    "raff_ar": 10.9,
-    "dir_ar": 252
-   },
-   {
-    "ora": "23:00",
-    "dir": "7° N",
-    "nome": "Tramontana",
-    "dir_g": 7,
-    "stima": 4.6,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 3.1,
-    "i2": 2.7,
-    "raff": 5.6,
-    "raff_d2": 5.6,
-    "ec": 3.3,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.4,
-    "prudenza": false,
-    "ar": 7.6,
-    "raff_ar": 9.9,
-    "dir_ar": 274
-   }
-  ],
-  "Millecampi": [
-   {
-    "ora": "18:00",
-    "dir": "319° NO",
-    "nome": "Maestrale",
-    "dir_g": 319,
-    "stima": 3.4,
-    "corr": 1.3,
-    "sem": "verde",
-    "d2": 2.1,
-    "i2": 3.3,
-    "raff": 4.3,
-    "raff_d2": 4.3,
     "ec": 2.0,
     "riparo": false,
     "ripiego": null,
     "ec_c": 6.0,
     "prudenza": false,
-    "ar": 3.3,
-    "raff_ar": 5.4,
-    "dir_ar": 287
+    "ar": 3.8,
+    "raff_ar": 6.4,
+    "dir_ar": 291
    },
    {
     "ora": "19:00",
-    "dir": "333° NNO",
+    "dir": "294° ONO",
     "nome": "Maestrale",
-    "dir_g": 333,
+    "dir_g": 294,
+    "stima": 7.7,
+    "corr": 1.1,
+    "sem": "giallo",
+    "d2": 6.6,
+    "i2": 5.1,
+    "raff": 8.0,
+    "raff_d2": 8.0,
+    "ec": 2.5,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.6,
+    "prudenza": false,
+    "ar": 2.6,
+    "raff_ar": 6.0,
+    "dir_ar": 333
+   },
+   {
+    "ora": "20:00",
+    "dir": "314° NO",
+    "nome": "Maestrale",
+    "dir_g": 314,
+    "stima": 7.1,
+    "corr": 1.2,
+    "sem": "giallo",
+    "d2": 5.9,
+    "i2": 4.7,
+    "raff": 8.6,
+    "raff_d2": 8.6,
+    "ec": 2.5,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.6,
+    "prudenza": false,
+    "ar": 1.1,
+    "raff_ar": 5.2,
+    "dir_ar": 31
+   },
+   {
+    "ora": "21:00",
+    "dir": "307° NO",
+    "nome": "Maestrale",
+    "dir_g": 307,
+    "stima": 7.0,
+    "corr": 1.2,
+    "sem": "giallo",
+    "d2": 5.8,
+    "i2": 3.3,
+    "raff": 7.0,
+    "raff_d2": 7.0,
+    "ec": 2.3,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.4,
+    "prudenza": false,
+    "ar": 7.7,
+    "raff_ar": 10.3,
+    "dir_ar": 243
+   },
+   {
+    "ora": "22:00",
+    "dir": "317° NO",
+    "nome": "Maestrale",
+    "dir_g": 317,
+    "stima": 5.9,
+    "corr": 1.4,
+    "sem": "verde",
+    "d2": 4.5,
+    "i2": 4.5,
+    "raff": 7.8,
+    "raff_d2": 7.8,
+    "ec": 2.3,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.4,
+    "prudenza": false,
+    "ar": 7.8,
+    "raff_ar": 10.9,
+    "dir_ar": 248
+   },
+   {
+    "ora": "23:00",
+    "dir": "320° NO",
+    "nome": "Maestrale",
+    "dir_g": 320,
     "stima": 4.5,
     "corr": 1.5,
     "sem": "verde",
     "d2": 3.0,
-    "i2": 3.7,
-    "raff": 4.7,
-    "raff_d2": 4.7,
-    "ec": 2.6,
+    "i2": 4.5,
+    "raff": 5.6,
+    "raff_d2": 5.6,
+    "ec": 2.5,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.7,
+    "ec_c": 6.6,
     "prudenza": false,
-    "ar": 2.3,
-    "raff_ar": 5.4,
-    "dir_ar": 340
+    "ar": 5.3,
+    "raff_ar": 11.7,
+    "dir_ar": 264
+   }
+  ],
+  "Chioggia · Canale Lombardo": [
+   {
+    "ora": "18:00",
+    "dir": "282° ONO",
+    "nome": "Ponente",
+    "dir_g": 282,
+    "stima": 6.1,
+    "corr": 1.5,
+    "sem": "verde",
+    "d2": 4.6,
+    "i2": 5.4,
+    "raff": 8.4,
+    "raff_d2": 8.4,
+    "ec": 2.9,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.9,
+    "prudenza": false,
+    "ar": 3.6,
+    "raff_ar": 6.6,
+    "dir_ar": 286
+   },
+   {
+    "ora": "19:00",
+    "dir": "287° ONO",
+    "nome": "Ponente",
+    "dir_g": 287,
+    "stima": 6.8,
+    "corr": 1.3,
+    "sem": "giallo",
+    "d2": 5.5,
+    "i2": 5.6,
+    "raff": 9.9,
+    "raff_d2": 9.9,
+    "ec": 3.3,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.4,
+    "prudenza": false,
+    "ar": 2.8,
+    "raff_ar": 6.0,
+    "dir_ar": 295
    },
    {
     "ora": "20:00",
-    "dir": "335° NNO",
+    "dir": "308° NO",
     "nome": "Maestrale",
-    "dir_g": 335,
-    "stima": 5.2,
-    "corr": 1.5,
+    "dir_g": 308,
+    "stima": 6.1,
+    "corr": 1.4,
     "sem": "verde",
-    "d2": 3.7,
-    "i2": 3.7,
-    "raff": 6.0,
-    "raff_d2": 6.0,
-    "ec": 2.8,
+    "d2": 4.7,
+    "i2": 4.5,
+    "raff": 9.9,
+    "raff_d2": 9.9,
+    "ec": 3.3,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.9,
+    "ec_c": 7.4,
     "prudenza": false,
-    "ar": 1.0,
-    "raff_ar": 5.1,
-    "dir_ar": 349
-   },
-   {
-    "ora": "21:00",
-    "dir": "329° NNO",
-    "nome": "Maestrale",
-    "dir_g": 329,
-    "stima": 5.6,
-    "corr": 1.5,
-    "sem": "verde",
-    "d2": 4.1,
-    "i2": 3.5,
-    "raff": 6.8,
-    "raff_d2": 6.8,
-    "ec": 2.8,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.9,
-    "prudenza": false,
-    "ar": 6.7,
-    "raff_ar": 11.3,
+    "ar": 1.4,
+    "raff_ar": 5.6,
     "dir_ar": 262
    },
    {
-    "ora": "22:00",
-    "dir": "342° NNO",
-    "nome": "Tramontana",
-    "dir_g": 342,
-    "stima": 5.2,
-    "corr": 1.5,
+    "ora": "21:00",
+    "dir": "302° ONO",
+    "nome": "Maestrale",
+    "dir_g": 302,
+    "stima": 6.2,
+    "corr": 1.4,
     "sem": "verde",
-    "d2": 3.7,
-    "i2": 2.7,
-    "raff": 7.6,
-    "raff_d2": 7.6,
-    "ec": 2.6,
+    "d2": 4.8,
+    "i2": 3.3,
+    "raff": 8.6,
+    "raff_d2": 8.6,
+    "ec": 3.4,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.7,
+    "ec_c": 7.5,
     "prudenza": false,
-    "ar": 4.6,
-    "raff_ar": 8.6,
-    "dir_ar": 258
+    "ar": 7.9,
+    "raff_ar": 10.7,
+    "dir_ar": 234
+   },
+   {
+    "ora": "22:00",
+    "dir": "310° NO",
+    "nome": "Maestrale",
+    "dir_g": 310,
+    "stima": 4.8,
+    "corr": 1.5,
+    "sem": "verde",
+    "d2": 3.3,
+    "i2": 4.5,
+    "raff": 9.3,
+    "raff_d2": 9.3,
+    "ec": 3.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.5,
+    "prudenza": false,
+    "ar": 7.7,
+    "raff_ar": 10.7,
+    "dir_ar": 245
    },
    {
     "ora": "23:00",
-    "dir": "7° N",
-    "nome": "Tramontana",
-    "dir_g": 7,
-    "stima": 4.6,
+    "dir": "312° NO",
+    "nome": "Maestrale",
+    "dir_g": 312,
+    "stima": 4.4,
     "corr": 1.5,
     "sem": "verde",
-    "d2": 3.1,
-    "i2": 1.9,
+    "d2": 2.9,
+    "i2": 4.3,
+    "raff": 6.6,
+    "raff_d2": 6.6,
+    "ec": 3.6,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.7,
+    "prudenza": false,
+    "ar": 4.9,
+    "raff_ar": 11.9,
+    "dir_ar": 275
+   }
+  ],
+  "Sud ovest · verso Fogolana": [
+   {
+    "ora": "18:00",
+    "dir": "279° O",
+    "nome": "Ponente",
+    "dir_g": 279,
+    "stima": 4.9,
+    "corr": 1.4,
+    "sem": "verde",
+    "d2": 3.5,
+    "i2": 4.1,
     "raff": 5.6,
     "raff_d2": 5.6,
-    "ec": 1.9,
+    "ec": 2.0,
     "riparo": false,
     "ripiego": null,
     "ec_c": 6.0,
     "prudenza": false,
-    "ar": 5.4,
-    "raff_ar": 8.4,
-    "dir_ar": 270
+    "ar": 2.9,
+    "raff_ar": 6.0,
+    "dir_ar": 290
+   },
+   {
+    "ora": "19:00",
+    "dir": "292° ONO",
+    "nome": "Ponente",
+    "dir_g": 292,
+    "stima": 6.5,
+    "corr": 1.3,
+    "sem": "giallo",
+    "d2": 5.2,
+    "i2": 4.9,
+    "raff": 7.8,
+    "raff_d2": 7.8,
+    "ec": 2.5,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.6,
+    "prudenza": false,
+    "ar": 2.5,
+    "raff_ar": 4.9,
+    "dir_ar": 360
+   },
+   {
+    "ora": "20:00",
+    "dir": "313° NO",
+    "nome": "Maestrale",
+    "dir_g": 313,
+    "stima": 5.8,
+    "corr": 1.5,
+    "sem": "verde",
+    "d2": 4.3,
+    "i2": 4.7,
+    "raff": 7.4,
+    "raff_d2": 7.4,
+    "ec": 2.5,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.6,
+    "prudenza": false,
+    "ar": 2.0,
+    "raff_ar": 6.4,
+    "dir_ar": 11
+   },
+   {
+    "ora": "21:00",
+    "dir": "298° ONO",
+    "nome": "Maestrale",
+    "dir_g": 298,
+    "stima": 6.4,
+    "corr": 1.4,
+    "sem": "verde",
+    "d2": 5.0,
+    "i2": 3.5,
+    "raff": 7.8,
+    "raff_d2": 7.8,
+    "ec": 2.3,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.4,
+    "prudenza": false,
+    "ar": 7.4,
+    "raff_ar": 10.5,
+    "dir_ar": 240
+   },
+   {
+    "ora": "22:00",
+    "dir": "310° NO",
+    "nome": "Maestrale",
+    "dir_g": 310,
+    "stima": 4.5,
+    "corr": 1.5,
+    "sem": "verde",
+    "d2": 3.0,
+    "i2": 4.7,
+    "raff": 8.0,
+    "raff_d2": 8.0,
+    "ec": 2.3,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.4,
+    "prudenza": false,
+    "ar": 7.2,
+    "raff_ar": 9.7,
+    "dir_ar": 246
+   },
+   {
+    "ora": "23:00",
+    "dir": "311° NO",
+    "nome": "Maestrale",
+    "dir_g": 311,
+    "stima": 3.6,
+    "corr": 1.5,
+    "sem": "verde",
+    "d2": 2.1,
+    "i2": 3.9,
+    "raff": 5.2,
+    "raff_d2": 5.2,
+    "ec": 2.5,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.6,
+    "prudenza": false,
+    "ar": 4.8,
+    "raff_ar": 11.3,
+    "dir_ar": 258
+   }
+  ],
+  "Millecampi": [
+   {
+    "ora": "18:00",
+    "dir": "279° O",
+    "nome": "Ponente",
+    "dir_g": 279,
+    "stima": 4.9,
+    "corr": 1.4,
+    "sem": "verde",
+    "d2": 3.5,
+    "i2": 2.9,
+    "raff": 5.6,
+    "raff_d2": 5.6,
+    "ec": 2.0,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.0,
+    "prudenza": false,
+    "ar": 1.9,
+    "raff_ar": 5.4,
+    "dir_ar": 323
+   },
+   {
+    "ora": "19:00",
+    "dir": "292° ONO",
+    "nome": "Ponente",
+    "dir_g": 292,
+    "stima": 6.5,
+    "corr": 1.3,
+    "sem": "giallo",
+    "d2": 5.2,
+    "i2": 3.5,
+    "raff": 7.8,
+    "raff_d2": 7.8,
+    "ec": 2.6,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.7,
+    "prudenza": false,
+    "ar": 3.1,
+    "raff_ar": 5.4,
+    "dir_ar": 342
+   },
+   {
+    "ora": "20:00",
+    "dir": "313° NO",
+    "nome": "Maestrale",
+    "dir_g": 313,
+    "stima": 5.8,
+    "corr": 1.5,
+    "sem": "verde",
+    "d2": 4.3,
+    "i2": 3.3,
+    "raff": 7.4,
+    "raff_d2": 7.4,
+    "ec": 2.7,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.8,
+    "prudenza": false,
+    "ar": 1.4,
+    "raff_ar": 6.6,
+    "dir_ar": 344
+   },
+   {
+    "ora": "21:00",
+    "dir": "298° ONO",
+    "nome": "Maestrale",
+    "dir_g": 298,
+    "stima": 6.4,
+    "corr": 1.4,
+    "sem": "verde",
+    "d2": 5.0,
+    "i2": 3.1,
+    "raff": 7.8,
+    "raff_d2": 7.8,
+    "ec": 2.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.5,
+    "prudenza": false,
+    "ar": 5.0,
+    "raff_ar": 7.8,
+    "dir_ar": 283
+   },
+   {
+    "ora": "22:00",
+    "dir": "310° NO",
+    "nome": "Maestrale",
+    "dir_g": 310,
+    "stima": 4.5,
+    "corr": 1.5,
+    "sem": "verde",
+    "d2": 3.0,
+    "i2": 3.5,
+    "raff": 8.0,
+    "raff_d2": 8.0,
+    "ec": 2.3,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.4,
+    "prudenza": false,
+    "ar": 8.4,
+    "raff_ar": 11.3,
+    "dir_ar": 262
+   },
+   {
+    "ora": "23:00",
+    "dir": "311° NO",
+    "nome": "Maestrale",
+    "dir_g": 311,
+    "stima": 3.6,
+    "corr": 1.5,
+    "sem": "verde",
+    "d2": 2.1,
+    "i2": 1.9,
+    "raff": 5.2,
+    "raff_d2": 5.2,
+    "ec": 1.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 5.9,
+    "prudenza": false,
+    "ar": 4.9,
+    "raff_ar": 11.7,
+    "dir_ar": 272
    }
   ]
  },
@@ -626,7 +646,7 @@
  ],
  "testo_riparo": "zona riparata dalla bora: Forecast Lagoon = ICON-D2 senza correzione",
  "ore_ripiego": [],
- "vento_nota": "Nodi. D2 = ICON-D2, 2i = ICON-2i, Raff. = raffiche ICON-D2 corrette (raffiche ICON-D2 senza correzione), EC = ECMWF. Forecast Lagoon = ICON-D2 + correzione — +1,3 nodi: Laguna Sud: misurata (pomeriggio), ICON-D2 sotto 6 nodi, 113 ore verificate; +1,5 nodi: Laguna Sud: misurata (sera), ICON-D2 sotto 6 nodi, 92 ore verificate; +1,4 / +1,5 nodi: Laguna Sud: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata (sera), ICON-D2 sotto 6 nodi, 92 ore verificate. Correzione misurata con Chioggia Porto (interna, 45,2325 N 12,2806 E) (media dei punti di calcolo confrontata con la stazione; raffiche non corrette). Colori sul vento medio arrotondato all'intero: verde fino a 6 nodi, giallo da 7 a 12, rosso da 13 (le raffiche non cambiano il colore).",
+ "vento_nota": "Nodi. D2 = ICON-D2, 2i = ICON-2i, Raff. = raffiche ICON-D2 corrette (raffiche ICON-D2 senza correzione), EC = ECMWF. Forecast Lagoon = ICON-D2 + correzione — +1,5 nodi: Laguna Sud: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata (pomeriggio), ICON-D2 sotto 6 nodi, 113 ore verificate; +1,1 nodi: Laguna Sud: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 fissa sera (analisi F0 23/11/2026: ICON-D2 del giorno prima, ore 19–24, 23/08–22/11/2026, misure CPSM); ICON-D2 6–12 nodi: 26 ore verificate su 40 richieste; da +1,2 a +1,5 nodi: Laguna Sud: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata (sera), ICON-D2 sotto 6 nodi, 92 ore verificate; +1,5 nodi: Laguna Sud: misurata (sera), ICON-D2 sotto 6 nodi, 92 ore verificate; +1,5 nodi: Laguna Sud: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata (pomeriggio), ICON-D2 sotto 6 nodi con vento Libeccio–Ponente, 48 ore verificate; +1,3 nodi: Laguna Sud: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata (sera), ICON-D2 sotto 6 nodi con vento Libeccio–Ponente, 47 ore verificate; +1,4 nodi: Laguna Sud: misurata (pomeriggio), ICON-D2 sotto 6 nodi con vento Libeccio–Ponente, 48 ore verificate. Correzione misurata con Chioggia Porto (interna, 45,2325 N 12,2806 E) (media dei punti di calcolo confrontata con la stazione; raffiche non corrette). Colori sul vento medio arrotondato all'intero: verde fino a 6 nodi, giallo da 7 a 12, rosso da 13 (le raffiche non cambiano il colore).",
  "marea": {
   "estremali": [
    {
@@ -707,10 +727,10 @@
     "min_curva": 1755
    }
   ],
-  "cpsm_emessa": "24/12 13:30",
+  "cpsm_emessa": "24/12 16:30",
   "fonte_fase": "previsione CPSM",
   "cpsm_vecchia": false,
-  "cpsm_eta_h": 10,
+  "cpsm_eta_h": 7,
   "ferma": false,
   "vel_max": 21.9,
   "sequenza": [
@@ -1341,8 +1361,7 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  },
-  "aggiornata": "24/12/2026 13:41"
+  }
  },
  "correnti": {
   "ore": [
@@ -1505,14 +1524,14 @@
  },
  "meteo": {
   "pressione": [
-   "1019,8",
+   "1020,2",
    "1020,1",
    "stabile"
   ],
   "pressione_ore": [
    {
     "ora": "18:00",
-    "hpa": 1019.8
+    "hpa": 1020.2
    },
    {
     "ora": "19:00",
@@ -1520,15 +1539,15 @@
    },
    {
     "ora": "20:00",
-    "hpa": 1019.6
-   },
-   {
-    "ora": "21:00",
     "hpa": 1019.8
    },
    {
+    "ora": "21:00",
+    "hpa": 1019.6
+   },
+   {
     "ora": "22:00",
-    "hpa": 1020.3
+    "hpa": 1020.1
    },
    {
     "ora": "23:00",
@@ -1598,11 +1617,11 @@
   "nebbia": {
    "livello": 1,
    "testo": "possibile",
-   "dalle": "23:00",
+   "dalle": "22:00",
    "alle": "24:00",
    "regola": "probabile: umidità ≥ 97 % e vento ≤ 5 kn, o codice meteo nebbia; possibile: umidità ≥ 94 % e vento ≤ 8 kn, o nubi basse ≥ 90 %",
    "nota": "probabilità dai modelli, non ancora verificata con le misure",
-   "prob_max": 24,
+   "prob_max": 48,
    "segnala": true,
    "soglia_alta": 50,
    "soglia_min": 20,
@@ -1613,9 +1632,9 @@
    {
     "ora": "18:00",
     "livello": 1,
-    "umidita": 86,
-    "nubi_basse": 90,
-    "vento": 3.0,
+    "umidita": 89,
+    "nubi_basse": 97,
+    "vento": 4.9,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80,
@@ -1624,9 +1643,9 @@
    {
     "ora": "19:00",
     "livello": 0,
-    "umidita": 87,
+    "umidita": 86,
     "nubi_basse": 81,
-    "vento": 3.9,
+    "vento": 6.6,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80,
@@ -1634,10 +1653,10 @@
    },
    {
     "ora": "20:00",
-    "livello": 0,
-    "umidita": 87,
-    "nubi_basse": 85,
-    "vento": 4.3,
+    "livello": 1,
+    "umidita": 90,
+    "nubi_basse": 92,
+    "vento": 5.9,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80,
@@ -1646,95 +1665,95 @@
    {
     "ora": "21:00",
     "livello": 0,
-    "umidita": 89,
-    "nubi_basse": 74,
-    "vento": 4.9,
+    "umidita": 90,
+    "nubi_basse": 89,
+    "vento": 5.8,
     "codice_nebbia": [],
-    "prob": 5,
+    "prob": 8,
     "scenari": 80,
     "banchi": false
    },
    {
     "ora": "22:00",
     "livello": 0,
-    "umidita": 89,
-    "nubi_basse": 83,
-    "vento": 4.2,
+    "umidita": 92,
+    "nubi_basse": 89,
+    "vento": 4.5,
     "codice_nebbia": [],
-    "prob": 14,
+    "prob": 38,
     "scenari": 80,
     "banchi": false
    },
    {
     "ora": "23:00",
-    "livello": 0,
-    "umidita": 90,
-    "nubi_basse": 77,
-    "vento": 3.5,
+    "livello": 1,
+    "umidita": 92,
+    "nubi_basse": 91,
+    "vento": 3.0,
     "codice_nebbia": [],
-    "prob": 24,
+    "prob": 48,
     "scenari": 80,
     "banchi": false
    }
   ],
   "aria": [
-   "3,7",
-   "4,8"
+   "3,4",
+   "4,5"
   ],
   "aria_punto": "Mestre",
   "aria_ore": [
    {
     "ora": "18:00",
-    "mestre": 4.8,
-    "acqua": 6.4,
-    "mare": 6.5
+    "mestre": 4.5,
+    "acqua": 6.0,
+    "mare": 5.9
    },
    {
     "ora": "19:00",
-    "mestre": 4.7,
-    "acqua": 6.3,
-    "mare": 6.2
+    "mestre": 4.4,
+    "acqua": 6.0,
+    "mare": 5.8
    },
    {
     "ora": "20:00",
-    "mestre": 4.7,
-    "acqua": 6.0,
-    "mare": 6.4
+    "mestre": 4.2,
+    "acqua": 5.6,
+    "mare": 5.8
    },
    {
     "ora": "21:00",
-    "mestre": 4.5,
-    "acqua": 6.0,
-    "mare": 6.4
+    "mestre": 4.1,
+    "acqua": 5.7,
+    "mare": 5.9
    },
    {
     "ora": "22:00",
-    "mestre": 4.1,
-    "acqua": 5.9,
-    "mare": 6.5
+    "mestre": 3.9,
+    "acqua": 5.5,
+    "mare": 5.9
    },
    {
     "ora": "23:00",
-    "mestre": 3.7,
-    "acqua": 5.9,
-    "mare": 6.4
+    "mestre": 3.4,
+    "acqua": 5.3,
+    "mare": 6.0
    }
   ],
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "24/12 13:35",
+    "ora": "24/12 16:20",
     "valore": "4,4"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "24/12 13:35",
-    "valore": "4,4"
+    "ora": "24/12 16:25",
+    "valore": "5,4"
    }
   ],
   "aria_acqua": [
-   "5,9",
-   "6,4"
+   "5,3",
+   "6,0"
   ],
   "acqua": null,
   "acqua_tendenza": null,
@@ -1749,7 +1768,7 @@
  "riflessioni": [
   {
    "tipo": "dato",
-   "testo": "Ora con meno vento: 18:00 (3,8 nodi). Corrente più forte verso le 21:00. Zona meno ventosa: Sud ovest · verso Fogolana."
+   "testo": "Ora con meno vento: 23:00 (4,0 nodi). Corrente più forte verso le 21:00. Zona meno ventosa: Sud ovest · verso Fogolana."
   }
  ],
  "mare": {
@@ -1757,14 +1776,14 @@
    {
     "ora": "18:00",
     "h": 0.06,
-    "dir": "157° SSE",
-    "dir_g": 157,
-    "per": 3.7,
-    "vento": 3.5,
-    "raff_v": 4.9,
-    "dir_v": "351° N",
+    "dir": "179° S",
+    "dir_g": 179,
+    "per": 3.05,
+    "vento": 4.6,
+    "raff_v": 6.2,
+    "dir_v": "303° ONO",
     "mod_v": "ICON-D2",
-    "nome_v": "Tramontana",
+    "nome_v": "Maestrale",
     "h_corr": 0.15,
     "rapp_h": 2.55,
     "h_corr_min": 0.06,
@@ -1773,12 +1792,12 @@
    {
     "ora": "19:00",
     "h": 0.04,
-    "dir": "146° SE",
-    "dir_g": 146,
-    "per": 4.05,
-    "vento": 3.4,
-    "raff_v": 5.4,
-    "dir_v": "336° NNO",
+    "dir": "170° S",
+    "dir_g": 170,
+    "per": 3.35,
+    "vento": 7.0,
+    "raff_v": 8.4,
+    "dir_v": "300° ONO",
     "mod_v": "ICON-D2",
     "nome_v": "Maestrale",
     "h_corr": 0.1,
@@ -1789,12 +1808,12 @@
    {
     "ora": "20:00",
     "h": 0.04,
-    "dir": "142° SE",
-    "dir_g": 142,
-    "per": 4.35,
-    "vento": 4.7,
-    "raff_v": 6.4,
-    "dir_v": "336° NNO",
+    "dir": "163° SSE",
+    "dir_g": 163,
+    "per": 3.55,
+    "vento": 5.7,
+    "raff_v": 8.9,
+    "dir_v": "329° NNO",
     "mod_v": "ICON-D2",
     "nome_v": "Maestrale",
     "h_corr": 0.1,
@@ -1805,14 +1824,14 @@
    {
     "ora": "21:00",
     "h": 0.04,
-    "dir": "138° SE",
-    "dir_g": 138,
-    "per": 4.6,
-    "vento": 4.5,
-    "raff_v": 6.4,
-    "dir_v": "353° N",
+    "dir": "157° SSE",
+    "dir_g": 157,
+    "per": 3.7,
+    "vento": 4.4,
+    "raff_v": 7.0,
+    "dir_v": "337° NNO",
     "mod_v": "ICON-D2",
-    "nome_v": "Tramontana",
+    "nome_v": "Maestrale",
     "h_corr": 0.1,
     "rapp_h": 2.55,
     "h_corr_min": 0.04,
@@ -1821,12 +1840,12 @@
    {
     "ora": "22:00",
     "h": 0.04,
-    "dir": "134° SE",
-    "dir_g": 134,
-    "per": 4.75,
-    "vento": 5.1,
-    "raff_v": 6.6,
-    "dir_v": "337° NNO",
+    "dir": "150° SSE",
+    "dir_g": 150,
+    "per": 3.85,
+    "vento": 4.7,
+    "raff_v": 6.4,
+    "dir_v": "318° NO",
     "mod_v": "ICON-D2",
     "nome_v": "Maestrale",
     "h_corr": 0.1,
@@ -1837,12 +1856,12 @@
    {
     "ora": "23:00",
     "h": 0.04,
-    "dir": "132° SE",
-    "dir_g": 132,
-    "per": 4.8,
-    "vento": 4.4,
-    "raff_v": 6.4,
-    "dir_v": "347° NNO",
+    "dir": "145° SE",
+    "dir_g": 145,
+    "per": 4.0,
+    "vento": 3.6,
+    "raff_v": 6.0,
+    "dir_v": "338° NNO",
     "mod_v": "ICON-D2",
     "nome_v": "Tramontana",
     "h_corr": 0.1,
@@ -1866,20 +1885,20 @@
     "ora": "18:00",
     "v": {
      "Pellestrina interno": [
-      0.09,
-      0.15
+      0.11,
+      0.19
      ],
      "Chioggia · Canale Lombardo": [
-      0.05,
-      0.09
+      0.08,
+      0.15
      ],
      "Sud ovest · verso Fogolana": [
-      0.03,
-      0.06
+      0.04,
+      0.07
      ],
      "Millecampi": [
       0.04,
-      0.06
+      0.08
      ]
     }
    },
@@ -1887,20 +1906,20 @@
     "ora": "19:00",
     "v": {
      "Pellestrina interno": [
-      0.12,
-      0.21
+      0.13,
+      0.23
      ],
      "Chioggia · Canale Lombardo": [
-      0.07,
-      0.12
+      0.09,
+      0.16
      ],
      "Sud ovest · verso Fogolana": [
-      0.06,
-      0.11
-     ],
-     "Millecampi": [
       0.05,
       0.09
+     ],
+     "Millecampi": [
+      0.06,
+      0.12
      ]
     }
    },
@@ -1908,16 +1927,16 @@
     "ora": "20:00",
     "v": {
      "Pellestrina interno": [
-      0.12,
-      0.22
+      0.14,
+      0.25
      ],
      "Chioggia · Canale Lombardo": [
-      0.09,
-      0.16
+      0.1,
+      0.17
      ],
      "Sud ovest · verso Fogolana": [
-      0.07,
-      0.13
+      0.05,
+      0.1
      ],
      "Millecampi": [
       0.06,
@@ -1933,12 +1952,12 @@
       0.25
      ],
      "Chioggia · Canale Lombardo": [
-      0.11,
-      0.2
+      0.1,
+      0.18
      ],
      "Sud ovest · verso Fogolana": [
-      0.08,
-      0.14
+      0.05,
+      0.1
      ],
      "Millecampi": [
       0.07,
@@ -1950,20 +1969,20 @@
     "ora": "22:00",
     "v": {
      "Pellestrina interno": [
-      0.14,
-      0.25
-     ],
-     "Chioggia · Canale Lombardo": [
       0.13,
       0.23
      ],
+     "Chioggia · Canale Lombardo": [
+      0.09,
+      0.17
+     ],
      "Sud ovest · verso Fogolana": [
-      0.1,
-      0.19
+      0.04,
+      0.08
      ],
      "Millecampi": [
-      0.07,
-      0.12
+      0.05,
+      0.09
      ]
     }
    },
@@ -1971,20 +1990,20 @@
     "ora": "23:00",
     "v": {
      "Pellestrina interno": [
-      0.13,
-      0.23
+      0.09,
+      0.17
      ],
      "Chioggia · Canale Lombardo": [
-      0.11,
-      0.2
+      0.09,
+      0.16
      ],
      "Sud ovest · verso Fogolana": [
-      0.1,
-      0.18
+      0.04,
+      0.07
      ],
      "Millecampi": [
-      0.07,
-      0.13
+      0.04,
+      0.07
      ]
     }
    }
@@ -1992,18 +2011,18 @@
   "nota": "Metri: onda significativa (in grassetto) – onda massima. STIMA calcolata, non misura: vento stimato della zona (C. Petroli · Fusina usa quello di Malamocco · Valgrande), direzione ICON-D2, livello di marea previsto, acqua libera controvento e fondali da batimetria_laguna.bin; formula Young & Verhagen (1996) per acque basse, massima = 1,8 × significativa. Non considera corrente contro vento, scie delle navi e barene che spezzano l'onda. Bocca · Alberoni esclusa: lì conta l'onda dal mare. Da tarare con le osservazioni in barca."
  },
  "fonti": "Fonti: dati meteo e mare aperto Open-Meteo.com, CC BY 4.0 (ICON-D2 e ensemble ICON-D2-EPS DWD, ICON-2i ItaliaMeteo-ARPAE, ECMWF IFS, AROME HD Météo-France in prova, Open-Meteo Marine) · marea astronomica, previsione di marea e misure: CPSM, Comune di Venezia (dati.venezia.it, CC BY) · correnti: modello Laguna Viva · storico: diario 2026 · fd_previsione v1.67",
- "generato": "24/12/2026 11:18",
+ "generato": "24/12/2026 16:29",
  "area": "sud",
  "prima": {},
  "acqua_misurata": {
-  "valore": 10.1,
+  "valore": 9.2,
   "data": "24/12",
-  "ora": "11:10",
+  "ora": "16:20",
   "stazione": "Punta Salute Canal Grande",
   "fonte": "misura CPSM (Comune di Venezia)",
   "tendenza": {
    "giorni": 5,
-   "diff": 1.7,
+   "diff": 0.7,
    "verso": "in aumento"
   }
  },
@@ -2013,15 +2032,15 @@
    "rosso": 13
   },
   "vento": {
-   "min": 3.8,
-   "max": 5.8,
-   "direzione": "337° NNO · Maestrale in rotazione a 0° N · Tramontana",
+   "min": 4.0,
+   "max": 6.9,
+   "direzione": "299° ONO · Maestrale in rotazione a 320° NO · Maestrale",
    "incerta": null,
    "ripiego": []
   },
   "raffica": {
-   "kn": 7.5,
-   "ora": "22:00"
+   "kn": 8.4,
+   "ora": "19:00"
   },
   "marea": {
    "verdetto": [
