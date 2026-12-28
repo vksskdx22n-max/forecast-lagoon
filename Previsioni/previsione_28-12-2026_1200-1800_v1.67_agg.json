@@ -6,25 +6,15 @@
  "zone": "Malamocco · Valgrande · San Leonardo · Fisolo · Alberoni",
  "verdetto": {
   "colore": "giallo",
-  "testo": "Andamento: giallo 12–16 → verde dalle 17 → giallo dalle 18. Vento da 234° SO · Libeccio in rotazione a 248° OSO · Ponente. Media delle 4 zone di pesca: 6,3–11,5 nodi, raffiche medie fino a 17,1. Marea crescente dalle 07:45 alla massima delle 12:55. Marea calante dalle 12:55 alla minima delle 19:40. (Orari marea: previsione CPSM.)",
+  "testo": "Vento da 228° SO · Libeccio. Media delle 4 zone di pesca: 6,9–9,2 nodi, raffiche medie fino a 15,1. Marea crescente dalle 07:45 alla massima delle 12:55. Marea calante dalle 12:55 alla minima delle 19:40. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "giallo",
     "da": "12",
-    "a": "16"
-   },
-   {
-    "colore": "verde",
-    "da": "17",
-    "a": "17"
-   },
-   {
-    "colore": "giallo",
-    "da": "18",
     "a": "18"
    }
   ],
-  "andamento_txt": "giallo 12–16 → verde dalle 17 → giallo dalle 18",
+  "andamento_txt": "",
   "nota": "Semaforo = media delle zone Malamocco · Valgrande, San Leonardo · Melison, Fisolo, Bocca · Alberoni (non la zona peggiore)."
  },
  "striscia": {
@@ -38,8 +28,8 @@
    {
     "ora": "12",
     "sem": "giallo",
-    "stima": 11.5,
-    "raff": 16.5,
+    "stima": 8.8,
+    "raff": 14.4,
     "marea": "↑",
     "cm_h": 8.3,
     "corr": 0.62,
@@ -50,8 +40,8 @@
    {
     "ora": "13",
     "sem": "giallo",
-    "stima": 11.1,
-    "raff": 17.1,
+    "stima": 9.2,
+    "raff": 14.8,
     "marea": "≈",
     "cm_h": -0.9,
     "corr": 0.23,
@@ -62,8 +52,8 @@
    {
     "ora": "14",
     "sem": "giallo",
-    "stima": 9.4,
-    "raff": 16.3,
+    "stima": 9.1,
+    "raff": 15.1,
     "marea": "↓",
     "cm_h": -8.4,
     "corr": 0.32,
@@ -74,8 +64,8 @@
    {
     "ora": "15",
     "sem": "giallo",
-    "stima": 7.8,
-    "raff": 14.3,
+    "stima": 7.9,
+    "raff": 14.0,
     "marea": "↓",
     "cm_h": -13.9,
     "corr": 0.71,
@@ -87,7 +77,7 @@
     "ora": "16",
     "sem": "giallo",
     "stima": 6.9,
-    "raff": 12.2,
+    "raff": 12.4,
     "marea": "↓",
     "cm_h": -17.4,
     "corr": 0.98,
@@ -97,9 +87,9 @@
    },
    {
     "ora": "17",
-    "sem": "verde",
-    "stima": 6.3,
-    "raff": 10.1,
+    "sem": "giallo",
+    "stima": 7.2,
+    "raff": 10.9,
     "marea": "↓",
     "cm_h": -17.4,
     "corr": 1.08,
@@ -110,8 +100,8 @@
    {
     "ora": "18",
     "sem": "giallo",
-    "stima": 6.7,
-    "raff": 9.7,
+    "stima": 7.3,
+    "raff": 12.5,
     "marea": "↓",
     "cm_h": -12.9,
     "corr": 0.89,
@@ -130,87 +120,87 @@
   "Malamocco · Valgrande": [
    {
     "ora": "12:00",
-    "dir": "234° SO",
+    "dir": "228° SO",
     "nome": "Libeccio",
-    "dir_g": 234,
-    "stima": 11.8,
-    "corr": 0.7,
+    "dir_g": 228,
+    "stima": 8.9,
+    "corr": 0.5,
     "sem": "giallo",
-    "d2": 11.1,
+    "d2": 8.4,
     "i2": 9.5,
-    "raff": 16.6,
-    "raff_d2": 14.2,
-    "ec": 4.6,
+    "raff": 14.5,
+    "raff_d2": 12.1,
+    "ec": 4.4,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 9.9,
+    "ec_c": 9.7,
     "prudenza": false,
-    "ar": 11.8,
-    "raff_ar": 14.6,
-    "dir_ar": 226
+    "ar": 12.0,
+    "raff_ar": 14.8,
+    "dir_ar": 227
    },
    {
     "ora": "13:00",
-    "dir": "234° SO",
+    "dir": "232° SO",
     "nome": "Libeccio",
-    "dir_g": 234,
-    "stima": 11.3,
+    "dir_g": 232,
+    "stima": 9.4,
     "corr": 0.0,
     "sem": "giallo",
-    "d2": 11.3,
-    "i2": 10.9,
-    "raff": 17.2,
-    "raff_d2": 15.2,
-    "ec": 5.0,
+    "d2": 9.4,
+    "i2": 11.3,
+    "raff": 14.8,
+    "raff_d2": 12.8,
+    "ec": 4.8,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 9.1,
+    "ec_c": 8.9,
     "prudenza": false,
-    "ar": 12.8,
-    "raff_ar": 15.9,
+    "ar": 12.5,
+    "raff_ar": 15.6,
     "dir_ar": 227
    },
    {
     "ora": "14:00",
-    "dir": "231° SO",
+    "dir": "223° SO",
     "nome": "Libeccio",
-    "dir_g": 231,
-    "stima": 9.5,
+    "dir_g": 223,
+    "stima": 9.1,
     "corr": 0.0,
     "sem": "giallo",
-    "d2": 9.5,
-    "i2": 11.3,
-    "raff": 16.4,
-    "raff_d2": 14.4,
-    "ec": 4.5,
+    "d2": 9.1,
+    "i2": 11.5,
+    "raff": 15.0,
+    "raff_d2": 13.0,
+    "ec": 4.3,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 8.6,
+    "ec_c": 8.4,
     "prudenza": false,
-    "ar": 12.7,
-    "raff_ar": 16.1,
-    "dir_ar": 227
+    "ar": 11.4,
+    "raff_ar": 15.7,
+    "dir_ar": 224
    },
    {
     "ora": "15:00",
-    "dir": "230° SO",
+    "dir": "222° SO",
     "nome": "Libeccio",
-    "dir_g": 230,
+    "dir_g": 222,
     "stima": 7.9,
-    "corr": 0.0,
+    "corr": 0.1,
     "sem": "giallo",
-    "d2": 7.9,
-    "i2": 10.1,
-    "raff": 14.4,
-    "raff_d2": 12.4,
+    "d2": 7.8,
+    "i2": 9.9,
+    "raff": 14.1,
+    "raff_d2": 12.1,
     "ec": 3.4,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.5,
     "prudenza": false,
-    "ar": 10.6,
-    "raff_ar": 15.6,
-    "dir_ar": 223
+    "ar": 10.5,
+    "raff_ar": 14.2,
+    "dir_ar": 219
    },
    {
     "ora": "16:00",
@@ -221,28 +211,326 @@
     "corr": 0.7,
     "sem": "giallo",
     "d2": 6.3,
-    "i2": 8.7,
-    "raff": 12.3,
-    "raff_d2": 10.3,
-    "ec": 2.6,
+    "i2": 9.1,
+    "raff": 12.5,
+    "raff_d2": 10.5,
+    "ec": 2.8,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.7,
+    "ec_c": 6.9,
     "prudenza": false,
-    "ar": 9.1,
+    "ar": 9.0,
+    "raff_ar": 13.2,
+    "dir_ar": 221
+   },
+   {
+    "ora": "17:00",
+    "dir": "237° OSO",
+    "nome": "Libeccio",
+    "dir_g": 237,
+    "stima": 7.3,
+    "corr": 0.6,
+    "sem": "giallo",
+    "d2": 6.7,
+    "i2": 8.9,
+    "raff": 10.9,
+    "raff_d2": 8.9,
+    "ec": 2.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.9,
+    "prudenza": false,
+    "ar": 8.3,
+    "raff_ar": 11.5,
+    "dir_ar": 223
+   },
+   {
+    "ora": "18:00",
+    "dir": "233° SO",
+    "nome": "Libeccio",
+    "dir_g": 233,
+    "stima": 7.3,
+    "corr": 0.5,
+    "sem": "giallo",
+    "d2": 6.8,
+    "i2": 8.9,
+    "raff": 12.5,
+    "raff_d2": 10.5,
+    "ec": 2.9,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.0,
+    "prudenza": false,
+    "ar": 8.4,
+    "raff_ar": 10.9,
+    "dir_ar": 222
+   }
+  ],
+  "San Leonardo · Melison": [
+   {
+    "ora": "12:00",
+    "dir": "227° SO",
+    "nome": "Libeccio",
+    "dir_g": 227,
+    "stima": 9.0,
+    "corr": 0.5,
+    "sem": "giallo",
+    "d2": 8.5,
+    "i2": 9.9,
+    "raff": 14.1,
+    "raff_d2": 11.7,
+    "ec": 4.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 9.7,
+    "prudenza": false,
+    "ar": 11.8,
+    "raff_ar": 14.8,
+    "dir_ar": 226
+   },
+   {
+    "ora": "13:00",
+    "dir": "231° SO",
+    "nome": "Libeccio",
+    "dir_g": 231,
+    "stima": 9.5,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 9.5,
+    "i2": 11.9,
+    "raff": 14.6,
+    "raff_d2": 12.6,
+    "ec": 4.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 8.9,
+    "prudenza": false,
+    "ar": 12.8,
+    "raff_ar": 15.9,
+    "dir_ar": 227
+   },
+   {
+    "ora": "14:00",
+    "dir": "223° SO",
+    "nome": "Libeccio",
+    "dir_g": 223,
+    "stima": 9.5,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 9.5,
+    "i2": 11.9,
+    "raff": 14.8,
+    "raff_d2": 12.8,
+    "ec": 4.3,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 8.4,
+    "prudenza": false,
+    "ar": 11.5,
+    "raff_ar": 15.9,
+    "dir_ar": 224
+   },
+   {
+    "ora": "15:00",
+    "dir": "223° SO",
+    "nome": "Libeccio",
+    "dir_g": 223,
+    "stima": 8.3,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 8.3,
+    "i2": 9.9,
+    "raff": 13.9,
+    "raff_d2": 11.9,
+    "ec": 3.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.5,
+    "prudenza": false,
+    "ar": 10.6,
+    "raff_ar": 14.4,
+    "dir_ar": 220
+   },
+   {
+    "ora": "16:00",
+    "dir": "235° SO",
+    "nome": "Libeccio",
+    "dir_g": 235,
+    "stima": 6.9,
+    "corr": 0.8,
+    "sem": "giallo",
+    "d2": 6.1,
+    "i2": 9.3,
+    "raff": 12.5,
+    "raff_d2": 10.5,
+    "ec": 2.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.9,
+    "prudenza": false,
+    "ar": 9.2,
     "raff_ar": 13.4,
     "dir_ar": 222
    },
    {
     "ora": "17:00",
-    "dir": "250° OSO",
-    "nome": "Ponente",
-    "dir_g": 250,
-    "stima": 6.4,
-    "corr": 1.2,
-    "sem": "verde",
-    "d2": 5.2,
-    "i2": 8.4,
+    "dir": "236° SO",
+    "nome": "Libeccio",
+    "dir_g": 236,
+    "stima": 7.4,
+    "corr": 0.4,
+    "sem": "giallo",
+    "d2": 7.0,
+    "i2": 8.9,
+    "raff": 10.9,
+    "raff_d2": 8.9,
+    "ec": 2.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.9,
+    "prudenza": false,
+    "ar": 8.0,
+    "raff_ar": 11.7,
+    "dir_ar": 227
+   },
+   {
+    "ora": "18:00",
+    "dir": "234° SO",
+    "nome": "Libeccio",
+    "dir_g": 234,
+    "stima": 7.5,
+    "corr": 0.3,
+    "sem": "giallo",
+    "d2": 7.2,
+    "i2": 8.9,
+    "raff": 12.7,
+    "raff_d2": 10.7,
+    "ec": 2.9,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.0,
+    "prudenza": false,
+    "ar": 8.1,
+    "raff_ar": 10.7,
+    "dir_ar": 222
+   }
+  ],
+  "Fisolo": [
+   {
+    "ora": "12:00",
+    "dir": "223° SO",
+    "nome": "Libeccio",
+    "dir_g": 223,
+    "stima": 8.5,
+    "corr": 0.5,
+    "sem": "giallo",
+    "d2": 8.0,
+    "i2": 9.3,
+    "raff": 13.3,
+    "raff_d2": 10.9,
+    "ec": 4.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 9.7,
+    "prudenza": false,
+    "ar": 11.8,
+    "raff_ar": 14.4,
+    "dir_ar": 225
+   },
+   {
+    "ora": "13:00",
+    "dir": "226° SO",
+    "nome": "Libeccio",
+    "dir_g": 226,
+    "stima": 8.9,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 8.9,
+    "i2": 11.1,
+    "raff": 13.9,
+    "raff_d2": 11.9,
+    "ec": 4.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 8.9,
+    "prudenza": false,
+    "ar": 12.5,
+    "raff_ar": 15.6,
+    "dir_ar": 226
+   },
+   {
+    "ora": "14:00",
+    "dir": "221° SO",
+    "nome": "Libeccio",
+    "dir_g": 221,
+    "stima": 9.0,
+    "corr": 0.0,
+    "sem": "giallo",
+    "d2": 9.0,
+    "i2": 11.3,
+    "raff": 14.4,
+    "raff_d2": 12.4,
+    "ec": 4.3,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 8.4,
+    "prudenza": false,
+    "ar": 11.7,
+    "raff_ar": 15.6,
+    "dir_ar": 223
+   },
+   {
+    "ora": "15:00",
+    "dir": "223° SO",
+    "nome": "Libeccio",
+    "dir_g": 223,
+    "stima": 7.5,
+    "corr": 0.3,
+    "sem": "giallo",
+    "d2": 7.2,
+    "i2": 9.7,
+    "raff": 13.1,
+    "raff_d2": 11.1,
+    "ec": 3.4,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 7.5,
+    "prudenza": false,
+    "ar": 10.5,
+    "raff_ar": 14.4,
+    "dir_ar": 218
+   },
+   {
+    "ora": "16:00",
+    "dir": "234° SO",
+    "nome": "Libeccio",
+    "dir_g": 234,
+    "stima": 6.8,
+    "corr": 0.8,
+    "sem": "giallo",
+    "d2": 6.0,
+    "i2": 8.7,
+    "raff": 11.1,
+    "raff_d2": 9.1,
+    "ec": 2.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.9,
+    "prudenza": false,
+    "ar": 8.7,
+    "raff_ar": 13.0,
+    "dir_ar": 222
+   },
+   {
+    "ora": "17:00",
+    "dir": "236° SO",
+    "nome": "Libeccio",
+    "dir_g": 236,
+    "stima": 7.0,
+    "corr": 0.7,
+    "sem": "giallo",
+    "d2": 6.3,
+    "i2": 8.7,
     "raff": 10.2,
     "raff_d2": 8.2,
     "ec": 2.8,
@@ -250,477 +538,179 @@
     "ripiego": null,
     "ec_c": 6.9,
     "prudenza": false,
-    "ar": 7.7,
-    "raff_ar": 11.7,
-    "dir_ar": 227
+    "ar": 8.1,
+    "raff_ar": 10.9,
+    "dir_ar": 226
    },
    {
     "ora": "18:00",
-    "dir": "248° OSO",
-    "nome": "Ponente",
-    "dir_g": 248,
-    "stima": 6.9,
-    "corr": 0.8,
+    "dir": "233° SO",
+    "nome": "Libeccio",
+    "dir_g": 233,
+    "stima": 7.1,
+    "corr": 0.6,
     "sem": "giallo",
-    "d2": 6.1,
+    "d2": 6.5,
     "i2": 8.7,
-    "raff": 10.0,
-    "raff_d2": 8.0,
-    "ec": 3.0,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.1,
-    "prudenza": false,
-    "ar": 7.7,
-    "raff_ar": 10.3,
-    "dir_ar": 229
-   }
-  ],
-  "San Leonardo · Melison": [
-   {
-    "ora": "12:00",
-    "dir": "233° SO",
-    "nome": "Libeccio",
-    "dir_g": 233,
-    "stima": 12.2,
-    "corr": 0.8,
-    "sem": "giallo",
-    "d2": 11.4,
-    "i2": 9.9,
-    "raff": 16.4,
-    "raff_d2": 14.0,
-    "ec": 4.6,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 9.9,
-    "prudenza": false,
-    "ar": 12.0,
-    "raff_ar": 14.8,
-    "dir_ar": 226
-   },
-   {
-    "ora": "13:00",
-    "dir": "233° SO",
-    "nome": "Libeccio",
-    "dir_g": 233,
-    "stima": 11.4,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 11.4,
-    "i2": 11.7,
-    "raff": 17.2,
-    "raff_d2": 15.2,
-    "ec": 5.0,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 9.1,
-    "prudenza": false,
-    "ar": 12.9,
-    "raff_ar": 16.1,
-    "dir_ar": 226
-   },
-   {
-    "ora": "14:00",
-    "dir": "229° SO",
-    "nome": "Libeccio",
-    "dir_g": 229,
-    "stima": 9.8,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 9.8,
-    "i2": 11.5,
-    "raff": 16.0,
-    "raff_d2": 14.0,
-    "ec": 4.5,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 8.6,
-    "prudenza": false,
-    "ar": 12.5,
-    "raff_ar": 16.3,
-    "dir_ar": 227
-   },
-   {
-    "ora": "15:00",
-    "dir": "228° SO",
-    "nome": "Libeccio",
-    "dir_g": 228,
-    "stima": 7.9,
-    "corr": 0.1,
-    "sem": "giallo",
-    "d2": 7.8,
-    "i2": 10.3,
-    "raff": 14.2,
-    "raff_d2": 12.2,
-    "ec": 3.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.5,
-    "prudenza": false,
-    "ar": 10.7,
-    "raff_ar": 15.6,
-    "dir_ar": 224
-   },
-   {
-    "ora": "16:00",
-    "dir": "233° SO",
-    "nome": "Libeccio",
-    "dir_g": 233,
-    "stima": 6.9,
-    "corr": 0.8,
-    "sem": "giallo",
-    "d2": 6.1,
-    "i2": 8.9,
     "raff": 11.7,
     "raff_d2": 9.7,
-    "ec": 2.6,
+    "ec": 2.9,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 6.7,
+    "ec_c": 7.0,
     "prudenza": false,
-    "ar": 9.2,
-    "raff_ar": 13.8,
-    "dir_ar": 222
-   },
-   {
-    "ora": "17:00",
-    "dir": "249° OSO",
-    "nome": "Ponente",
-    "dir_g": 249,
-    "stima": 6.2,
-    "corr": 1.4,
-    "sem": "verde",
-    "d2": 4.8,
-    "i2": 8.7,
-    "raff": 9.8,
-    "raff_d2": 7.8,
-    "ec": 2.8,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.9,
-    "prudenza": false,
-    "ar": 7.8,
-    "raff_ar": 11.9,
-    "dir_ar": 228
-   },
-   {
-    "ora": "18:00",
-    "dir": "250° OSO",
-    "nome": "Ponente",
-    "dir_g": 250,
-    "stima": 6.7,
-    "corr": 0.9,
-    "sem": "giallo",
-    "d2": 5.8,
-    "i2": 8.9,
-    "raff": 9.2,
-    "raff_d2": 7.2,
-    "ec": 3.0,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.1,
-    "prudenza": false,
-    "ar": 7.6,
-    "raff_ar": 10.1,
-    "dir_ar": 230
-   }
-  ],
-  "Fisolo": [
-   {
-    "ora": "12:00",
-    "dir": "230° SO",
-    "nome": "Libeccio",
-    "dir_g": 230,
-    "stima": 11.1,
-    "corr": 0.5,
-    "sem": "giallo",
-    "d2": 10.6,
-    "i2": 9.3,
-    "raff": 15.4,
-    "raff_d2": 13.0,
-    "ec": 4.6,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 9.9,
-    "prudenza": false,
-    "ar": 11.5,
-    "raff_ar": 14.0,
-    "dir_ar": 225
-   },
-   {
-    "ora": "13:00",
-    "dir": "231° SO",
-    "nome": "Libeccio",
-    "dir_g": 231,
-    "stima": 10.9,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 10.9,
-    "i2": 10.7,
-    "raff": 16.0,
-    "raff_d2": 14.0,
-    "ec": 5.0,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 9.1,
-    "prudenza": false,
-    "ar": 12.9,
-    "raff_ar": 15.7,
-    "dir_ar": 225
-   },
-   {
-    "ora": "14:00",
-    "dir": "229° SO",
-    "nome": "Libeccio",
-    "dir_g": 229,
-    "stima": 9.0,
-    "corr": 0.0,
-    "sem": "giallo",
-    "d2": 9.0,
-    "i2": 11.1,
-    "raff": 15.4,
-    "raff_d2": 13.4,
-    "ec": 4.5,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 8.6,
-    "prudenza": false,
-    "ar": 12.6,
-    "raff_ar": 16.1,
-    "dir_ar": 226
-   },
-   {
-    "ora": "15:00",
-    "dir": "232° SO",
-    "nome": "Libeccio",
-    "dir_g": 232,
-    "stima": 7.5,
-    "corr": 0.3,
-    "sem": "giallo",
-    "d2": 7.2,
-    "i2": 10.1,
-    "raff": 13.3,
-    "raff_d2": 11.3,
-    "ec": 3.4,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.5,
-    "prudenza": false,
-    "ar": 10.7,
-    "raff_ar": 15.7,
-    "dir_ar": 222
-   },
-   {
-    "ora": "16:00",
-    "dir": "236° SO",
-    "nome": "Libeccio",
-    "dir_g": 236,
-    "stima": 6.6,
-    "corr": 1.0,
-    "sem": "giallo",
-    "d2": 5.6,
-    "i2": 8.6,
-    "raff": 11.1,
-    "raff_d2": 9.1,
-    "ec": 2.6,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.7,
-    "prudenza": false,
-    "ar": 8.9,
-    "raff_ar": 13.4,
-    "dir_ar": 222
-   },
-   {
-    "ora": "17:00",
-    "dir": "251° OSO",
-    "nome": "Ponente",
-    "dir_g": 251,
-    "stima": 6.1,
-    "corr": 1.4,
-    "sem": "verde",
-    "d2": 4.7,
-    "i2": 8.2,
-    "raff": 9.2,
-    "raff_d2": 7.2,
-    "ec": 2.8,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.9,
-    "prudenza": false,
-    "ar": 7.5,
-    "raff_ar": 11.3,
-    "dir_ar": 231
-   },
-   {
-    "ora": "18:00",
-    "dir": "247° OSO",
-    "nome": "Libeccio",
-    "dir_g": 247,
-    "stima": 6.6,
-    "corr": 1.1,
-    "sem": "giallo",
-    "d2": 5.5,
-    "i2": 8.7,
-    "raff": 9.0,
-    "raff_d2": 7.0,
-    "ec": 3.0,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 7.1,
-    "prudenza": false,
-    "ar": 7.8,
-    "raff_ar": 10.1,
-    "dir_ar": 235
+    "ar": 8.4,
+    "raff_ar": 10.9,
+    "dir_ar": 224
    }
   ],
   "Bocca · Alberoni": [
    {
     "ora": "12:00",
-    "dir": "235° SO",
+    "dir": "229° SO",
     "nome": "Libeccio",
-    "dir_g": 235,
-    "stima": 11.0,
+    "dir_g": 229,
+    "stima": 8.8,
     "corr": 0.5,
     "sem": "giallo",
-    "d2": 10.5,
+    "d2": 8.3,
     "i2": 9.1,
-    "raff": 17.6,
-    "raff_d2": 15.2,
-    "ec": 4.6,
+    "raff": 15.6,
+    "raff_d2": 13.2,
+    "ec": 4.4,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 9.9,
+    "ec_c": 9.7,
     "prudenza": false,
-    "ar": 11.8,
-    "raff_ar": 14.6,
+    "ar": 12.1,
+    "raff_ar": 14.8,
     "dir_ar": 229
    },
    {
     "ora": "13:00",
-    "dir": "236° SO",
+    "dir": "235° SO",
     "nome": "Libeccio",
-    "dir_g": 236,
-    "stima": 10.8,
+    "dir_g": 235,
+    "stima": 9.1,
     "corr": 0.0,
     "sem": "giallo",
-    "d2": 10.8,
-    "i2": 10.1,
-    "raff": 18.1,
-    "raff_d2": 16.1,
-    "ec": 5.0,
+    "d2": 9.1,
+    "i2": 10.5,
+    "raff": 16.0,
+    "raff_d2": 14.0,
+    "ec": 4.8,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 9.1,
+    "ec_c": 8.9,
     "prudenza": false,
-    "ar": 12.8,
-    "raff_ar": 15.7,
+    "ar": 12.3,
+    "raff_ar": 15.4,
     "dir_ar": 228
    },
    {
     "ora": "14:00",
-    "dir": "232° SO",
+    "dir": "223° SO",
     "nome": "Libeccio",
-    "dir_g": 232,
-    "stima": 9.4,
+    "dir_g": 223,
+    "stima": 8.8,
     "corr": 0.0,
     "sem": "giallo",
-    "d2": 9.4,
-    "i2": 10.5,
-    "raff": 17.4,
-    "raff_d2": 15.4,
-    "ec": 4.5,
+    "d2": 8.8,
+    "i2": 10.7,
+    "raff": 16.0,
+    "raff_d2": 14.0,
+    "ec": 4.3,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 8.6,
+    "ec_c": 8.4,
     "prudenza": false,
-    "ar": 12.7,
-    "raff_ar": 16.1,
-    "dir_ar": 229
+    "ar": 11.3,
+    "raff_ar": 15.4,
+    "dir_ar": 226
    },
    {
     "ora": "15:00",
-    "dir": "230° SO",
+    "dir": "221° SO",
     "nome": "Libeccio",
-    "dir_g": 230,
-    "stima": 8.1,
-    "corr": 0.0,
+    "dir_g": 221,
+    "stima": 7.8,
+    "corr": 0.1,
     "sem": "giallo",
-    "d2": 8.1,
-    "i2": 9.5,
-    "raff": 15.4,
-    "raff_d2": 13.4,
+    "d2": 7.7,
+    "i2": 9.3,
+    "raff": 15.0,
+    "raff_d2": 13.0,
     "ec": 3.4,
     "riparo": false,
     "ripiego": null,
     "ec_c": 7.5,
     "prudenza": false,
-    "ar": 10.7,
-    "raff_ar": 15.6,
-    "dir_ar": 224
+    "ar": 10.5,
+    "raff_ar": 14.0,
+    "dir_ar": 219
    },
    {
     "ora": "16:00",
-    "dir": "237° OSO",
+    "dir": "236° SO",
     "nome": "Libeccio",
-    "dir_g": 237,
-    "stima": 7.1,
-    "corr": 0.6,
+    "dir_g": 236,
+    "stima": 7.0,
+    "corr": 0.7,
     "sem": "giallo",
-    "d2": 6.5,
-    "i2": 8.2,
-    "raff": 13.7,
-    "raff_d2": 11.7,
-    "ec": 2.6,
-    "riparo": false,
-    "ripiego": null,
-    "ec_c": 6.7,
-    "prudenza": false,
-    "ar": 9.1,
-    "raff_ar": 13.4,
-    "dir_ar": 223
-   },
-   {
-    "ora": "17:00",
-    "dir": "249° OSO",
-    "nome": "Ponente",
-    "dir_g": 249,
-    "stima": 6.5,
-    "corr": 1.1,
-    "sem": "giallo",
-    "d2": 5.4,
-    "i2": 7.8,
-    "raff": 11.1,
-    "raff_d2": 9.1,
+    "d2": 6.3,
+    "i2": 8.4,
+    "raff": 13.5,
+    "raff_d2": 11.5,
     "ec": 2.8,
     "riparo": false,
     "ripiego": null,
     "ec_c": 6.9,
     "prudenza": false,
-    "ar": 7.9,
+    "ar": 8.8,
+    "raff_ar": 13.0,
+    "dir_ar": 220
+   },
+   {
+    "ora": "17:00",
+    "dir": "238° OSO",
+    "nome": "Libeccio",
+    "dir_g": 238,
+    "stima": 7.2,
+    "corr": 0.6,
+    "sem": "giallo",
+    "d2": 6.6,
+    "i2": 8.2,
+    "raff": 11.7,
+    "raff_d2": 9.7,
+    "ec": 2.8,
+    "riparo": false,
+    "ripiego": null,
+    "ec_c": 6.9,
+    "prudenza": false,
+    "ar": 8.2,
     "raff_ar": 11.5,
-    "dir_ar": 230
+    "dir_ar": 225
    },
    {
     "ora": "18:00",
-    "dir": "249° OSO",
-    "nome": "Ponente",
-    "dir_g": 249,
-    "stima": 6.7,
-    "corr": 0.9,
+    "dir": "232° SO",
+    "nome": "Libeccio",
+    "dir_g": 232,
+    "stima": 7.2,
+    "corr": 0.6,
     "sem": "giallo",
-    "d2": 5.8,
-    "i2": 8.2,
-    "raff": 10.6,
-    "raff_d2": 8.6,
-    "ec": 3.0,
+    "d2": 6.6,
+    "i2": 8.4,
+    "raff": 13.1,
+    "raff_d2": 11.1,
+    "ec": 2.9,
     "riparo": false,
     "ripiego": null,
-    "ec_c": 7.1,
+    "ec_c": 7.0,
     "prudenza": false,
-    "ar": 8.0,
-    "raff_ar": 10.5,
-    "dir_ar": 231
+    "ar": 8.7,
+    "raff_ar": 11.3,
+    "dir_ar": 224
    }
   ]
  },
@@ -732,7 +722,7 @@
  ],
  "testo_riparo": "zona riparata dalla bora: Forecast Lagoon = ICON-D2 senza correzione",
  "ore_ripiego": [],
- "vento_nota": "Nodi. D2 = ICON-D2, 2i = ICON-2i, Raff. = raffiche ICON-D2 corrette (raffiche misurate a Malamocco Porto con vento Libeccio–Ponente: ICON-D2 +2,0 nodi, 78 ore verificate; raffiche misurate a Malamocco Porto con vento Libeccio–Ponente: ICON-D2 +2,4 nodi, 89 ore verificate), EC = ECMWF. Forecast Lagoon = ICON-D2 + correzione — da +0,5 a +0,8 nodi: Malamocco · Valgrande: graduale tra fascia 6–12 e fascia da 12 nodi; fascia di ICON-D2 misurata, ICON-D2 6–12 nodi con vento Libeccio–Ponente, 24 ore verificate; +0,0 nodi: Malamocco · Valgrande: fissa pomeriggio (analisi F0 23/11/2026: ICON-D2 del giorno prima nel pomeriggio quasi senza errore (+0,3 / +0,3 / +0,9 nodi), nessuna correzione); ICON-D2 6–12 nodi: 34 ore verificate su 40 richieste; da +0,0 a +0,8 nodi: Malamocco · Valgrande: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 fissa pomeriggio (analisi F0 23/11/2026: ICON-D2 del giorno prima nel pomeriggio quasi senza errore (+0,3 / +0,3 / +0,9 nodi), nessuna correzione); ICON-D2 6–12 nodi: 34 ore verificate su 40 richieste; da +0,9 a +1,4 nodi: Malamocco · Valgrande: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 misurata (pomeriggio), ICON-D2 sotto 6 nodi con vento Libeccio–Ponente, 69 ore verificate. Misure di verifica: Malamocco · Valgrande = Malamocco Porto (interna, ~3 km dalla bocca, ~1 km dal Canale Valgrande); San Leonardo · Melison, Fisolo, Bocca · Alberoni: nessuna stazione di verifica valida, usano la correzione di Malamocco Porto. Colori sul vento medio arrotondato all'intero: verde fino a 6 nodi, giallo da 7 a 12, rosso da 13 (le raffiche non cambiano il colore).",
+ "vento_nota": "Nodi. D2 = ICON-D2, 2i = ICON-2i, Raff. = raffiche ICON-D2 corrette (raffiche misurate a Malamocco Porto con vento Libeccio–Ponente: ICON-D2 +2,0 nodi, 78 ore verificate; raffiche misurate a Malamocco Porto con vento Libeccio–Ponente: ICON-D2 +2,4 nodi, 93 ore verificate), EC = ECMWF. Forecast Lagoon = ICON-D2 + correzione — +0,5 nodi: Malamocco · Valgrande: misurata, ICON-D2 6–12 nodi con vento Libeccio–Ponente, 26 ore verificate; +0,0 nodi: Malamocco · Valgrande: fissa pomeriggio (analisi F0 23/11/2026: ICON-D2 del giorno prima nel pomeriggio quasi senza errore (+0,3 / +0,3 / +0,9 nodi), nessuna correzione); ICON-D2 6–12 nodi: 34 ore verificate su 40 richieste; da +0,1 a +0,8 nodi: Malamocco · Valgrande: graduale tra fascia sotto 6 e fascia 6–12 nodi; fascia di ICON-D2 fissa pomeriggio (analisi F0 23/11/2026: ICON-D2 del giorno prima nel pomeriggio quasi senza errore (+0,3 / +0,3 / +0,9 nodi), nessuna correzione); ICON-D2 6–12 nodi: 34 ore verificate su 40 richieste. Misure di verifica: Malamocco · Valgrande = Malamocco Porto (interna, ~3 km dalla bocca, ~1 km dal Canale Valgrande); San Leonardo · Melison, Fisolo, Bocca · Alberoni: nessuna stazione di verifica valida, usano la correzione di Malamocco Porto. Colori sul vento medio arrotondato all'intero: verde fino a 6 nodi, giallo da 7 a 12, rosso da 13 (le raffiche non cambiano il colore).",
  "marea": {
   "estremali": [
    {
@@ -1593,8 +1583,7 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  },
-  "aggiornata": "28/12/2026 13:31"
+  }
  },
  "correnti": {
   "ore": [
@@ -1778,18 +1767,18 @@
  },
  "meteo": {
   "pressione": [
-   "1017,3",
-   "1016,8",
+   "1017,1",
+   "1016,1",
    "in calo"
   ],
   "pressione_ore": [
    {
     "ora": "12:00",
-    "hpa": 1017.3
+    "hpa": 1017.1
    },
    {
     "ora": "13:00",
-    "hpa": 1016.5
+    "hpa": 1016.6
    },
    {
     "ora": "14:00",
@@ -1797,22 +1786,22 @@
    },
    {
     "ora": "15:00",
-    "hpa": 1015.9
+    "hpa": 1015.5
    },
    {
     "ora": "16:00",
-    "hpa": 1016.2
+    "hpa": 1015.7
    },
    {
     "ora": "17:00",
-    "hpa": 1016.6
+    "hpa": 1016.1
    },
    {
     "ora": "18:00",
-    "hpa": 1016.8
+    "hpa": 1016.1
    }
   ],
-  "nuvolosita": 4,
+  "nuvolosita": 7,
   "pioggia": "0,0",
   "fonte_meteo": "ICON-D2",
   "pioggia_prob": 0,
@@ -1899,9 +1888,9 @@
    {
     "ora": "12:00",
     "livello": 0,
-    "umidita": 88,
+    "umidita": 85,
     "nubi_basse": 0,
-    "vento": 11.1,
+    "vento": 8.4,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80,
@@ -1910,9 +1899,9 @@
    {
     "ora": "13:00",
     "livello": 0,
-    "umidita": 85,
+    "umidita": 80,
     "nubi_basse": 0,
-    "vento": 11.3,
+    "vento": 9.4,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80,
@@ -1921,9 +1910,9 @@
    {
     "ora": "14:00",
     "livello": 0,
-    "umidita": 81,
+    "umidita": 78,
     "nubi_basse": 0,
-    "vento": 9.5,
+    "vento": 9.1,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80,
@@ -1932,9 +1921,9 @@
    {
     "ora": "15:00",
     "livello": 0,
-    "umidita": 82,
+    "umidita": 79,
     "nubi_basse": 0,
-    "vento": 7.9,
+    "vento": 7.8,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80,
@@ -1943,7 +1932,7 @@
    {
     "ora": "16:00",
     "livello": 0,
-    "umidita": 85,
+    "umidita": 83,
     "nubi_basse": 0,
     "vento": 6.3,
     "codice_nebbia": [],
@@ -1954,9 +1943,9 @@
    {
     "ora": "17:00",
     "livello": 0,
-    "umidita": 88,
+    "umidita": 86,
     "nubi_basse": 0,
-    "vento": 5.2,
+    "vento": 6.7,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80,
@@ -1965,9 +1954,9 @@
    {
     "ora": "18:00",
     "livello": 0,
-    "umidita": 89,
+    "umidita": 87,
     "nubi_basse": 0,
-    "vento": 6.1,
+    "vento": 6.8,
     "codice_nebbia": [],
     "prob": 0,
     "scenari": 80,
@@ -1975,69 +1964,69 @@
    }
   ],
   "aria": [
-   "7,9",
-   "10,6"
+   "8,4",
+   "12,1"
   ],
   "aria_punto": "Mestre",
   "aria_ore": [
    {
     "ora": "12:00",
-    "mestre": 9.1,
-    "acqua": 7.7,
-    "mare": 7.9
+    "mestre": 9.6,
+    "acqua": 8.4,
+    "mare": 8.5
    },
    {
     "ora": "13:00",
-    "mestre": 10.1,
-    "acqua": 8.2,
-    "mare": 8.4
+    "mestre": 11.5,
+    "acqua": 9.3,
+    "mare": 9.4
    },
    {
     "ora": "14:00",
-    "mestre": 10.5,
-    "acqua": 9.0,
-    "mare": 9.0
+    "mestre": 12.1,
+    "acqua": 9.8,
+    "mare": 9.9
    },
    {
     "ora": "15:00",
-    "mestre": 10.6,
-    "acqua": 9.3,
-    "mare": 9.6
+    "mestre": 12.0,
+    "acqua": 9.8,
+    "mare": 10.1
    },
    {
     "ora": "16:00",
-    "mestre": 10.1,
-    "acqua": 9.0,
-    "mare": 9.7
+    "mestre": 11.1,
+    "acqua": 9.4,
+    "mare": 10.1
    },
    {
     "ora": "17:00",
-    "mestre": 9.1,
-    "acqua": 8.6,
-    "mare": 9.5
+    "mestre": 9.7,
+    "acqua": 9.0,
+    "mare": 10.0
    },
    {
     "ora": "18:00",
-    "mestre": 7.9,
-    "acqua": 8.2,
-    "mare": 9.2
+    "mestre": 8.4,
+    "acqua": 8.5,
+    "mare": 9.5
    }
   ],
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "28/12 13:25",
-    "valore": "8,8"
+    "ora": "28/12 16:20",
+    "valore": "9,6"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "28/12 13:25",
-    "valore": "9,8"
+    "ora": "28/12 16:25",
+    "valore": "9,7"
    }
   ],
   "aria_acqua": [
-   "7,7",
-   "9,3"
+   "8,4",
+   "9,8"
   ],
   "acqua": null,
   "acqua_tendenza": null,
@@ -2052,126 +2041,126 @@
  "riflessioni": [
   {
    "tipo": "dato",
-   "testo": "Ora con meno vento: 17:00 (6,3 nodi). Corrente più forte verso le 17:00. Zona meno ventosa: Fisolo."
+   "testo": "Ora con meno vento: 16:00 (6,9 nodi). Corrente più forte verso le 17:00. Zona meno ventosa: Fisolo."
   }
  ],
  "mare": {
   "righe": [
    {
     "ora": "12:00",
-    "h": 0.1,
-    "dir": "88° E",
-    "dir_g": 88,
-    "per": 2.75,
-    "vento": 10.6,
-    "raff_v": 12.8,
-    "dir_v": "235° SO",
+    "h": 0.08,
+    "dir": "67° ENE",
+    "dir_g": 67,
+    "per": 2.65,
+    "vento": 8.6,
+    "raff_v": 11.5,
+    "dir_v": "232° SO",
     "mod_v": "ICON-D2",
     "nome_v": "Libeccio",
-    "h_corr": 0.25,
-    "rapp_h": 2.53,
-    "h_corr_min": 0.09,
-    "h_corr_max": 0.43
+    "h_corr": 0.2,
+    "rapp_h": 2.52,
+    "h_corr_min": 0.08,
+    "h_corr_max": 0.35
    },
    {
     "ora": "13:00",
+    "h": 0.08,
+    "dir": "69° ENE",
+    "dir_g": 69,
+    "per": 2.6,
+    "vento": 9.7,
+    "raff_v": 12.6,
+    "dir_v": "237° OSO",
+    "mod_v": "ICON-D2",
+    "nome_v": "Libeccio",
+    "h_corr": 0.2,
+    "rapp_h": 2.52,
+    "h_corr_min": 0.08,
+    "h_corr_max": 0.35
+   },
+   {
+    "ora": "14:00",
+    "h": 0.08,
+    "dir": "78° ENE",
+    "dir_g": 78,
+    "per": 2.45,
+    "vento": 9.8,
+    "raff_v": 12.6,
+    "dir_v": "223° SO",
+    "mod_v": "ICON-D2",
+    "nome_v": "Libeccio",
+    "h_corr": 0.2,
+    "rapp_h": 2.52,
+    "h_corr_min": 0.08,
+    "h_corr_max": 0.35
+   },
+   {
+    "ora": "15:00",
     "h": 0.1,
-    "dir": "90° E",
-    "dir_g": 90,
-    "per": 2.65,
-    "vento": 11.3,
-    "raff_v": 14.0,
-    "dir_v": "238° OSO",
+    "dir": "87° E",
+    "dir_g": 87,
+    "per": 2.25,
+    "vento": 9.2,
+    "raff_v": 12.2,
+    "dir_v": "216° SO",
     "mod_v": "ICON-D2",
     "nome_v": "Libeccio",
     "h_corr": 0.25,
-    "rapp_h": 2.53,
+    "rapp_h": 2.52,
     "h_corr_min": 0.09,
     "h_corr_max": 0.43
    },
    {
-    "ora": "14:00",
+    "ora": "16:00",
+    "h": 0.1,
+    "dir": "96° E",
+    "dir_g": 96,
+    "per": 2.1,
+    "vento": 8.3,
+    "raff_v": 11.7,
+    "dir_v": "233° SO",
+    "mod_v": "ICON-D2",
+    "nome_v": "Libeccio",
+    "h_corr": 0.25,
+    "rapp_h": 2.52,
+    "h_corr_min": 0.09,
+    "h_corr_max": 0.43
+   },
+   {
+    "ora": "17:00",
     "h": 0.12,
-    "dir": "115° ESE",
-    "dir_g": 115,
-    "per": 2.45,
-    "vento": 10.7,
-    "raff_v": 14.0,
-    "dir_v": "237° OSO",
+    "dir": "118° ESE",
+    "dir_g": 118,
+    "per": 2.05,
+    "vento": 8.1,
+    "raff_v": 10.3,
+    "dir_v": "240° OSO",
     "mod_v": "ICON-D2",
     "nome_v": "Libeccio",
     "h_corr": 0.3,
-    "rapp_h": 2.53,
+    "rapp_h": 2.52,
     "h_corr_min": 0.11,
     "h_corr_max": 0.52
    },
    {
-    "ora": "15:00",
-    "h": 0.14,
+    "ora": "18:00",
+    "h": 0.12,
     "dir": "139° SE",
     "dir_g": 139,
-    "per": 2.25,
-    "vento": 9.8,
-    "raff_v": 13.0,
+    "per": 2.1,
+    "vento": 8.3,
+    "raff_v": 10.9,
     "dir_v": "231° SO",
     "mod_v": "ICON-D2",
     "nome_v": "Libeccio",
-    "h_corr": 0.35,
-    "rapp_h": 2.53,
-    "h_corr_min": 0.13,
-    "h_corr_max": 0.6
-   },
-   {
-    "ora": "16:00",
-    "h": 0.16,
-    "dir": "164° SSE",
-    "dir_g": 164,
-    "per": 2.1,
-    "vento": 8.0,
-    "raff_v": 12.1,
-    "dir_v": "241° OSO",
-    "mod_v": "ICON-D2",
-    "nome_v": "Libeccio",
-    "h_corr": 0.4,
-    "rapp_h": 2.53,
-    "h_corr_min": 0.15,
-    "h_corr_max": 0.69
-   },
-   {
-    "ora": "17:00",
-    "h": 0.14,
-    "dir": "170° S",
-    "dir_g": 170,
-    "per": 2.1,
-    "vento": 6.6,
-    "raff_v": 9.9,
-    "dir_v": "249° OSO",
-    "mod_v": "ICON-D2",
-    "nome_v": "Ponente",
-    "h_corr": 0.35,
-    "rapp_h": 2.53,
-    "h_corr_min": 0.13,
-    "h_corr_max": 0.6
-   },
-   {
-    "ora": "18:00",
-    "h": 0.14,
-    "dir": "176° S",
-    "dir_g": 176,
-    "per": 2.15,
-    "vento": 6.7,
-    "raff_v": 8.6,
-    "dir_v": "248° OSO",
-    "mod_v": "ICON-D2",
-    "nome_v": "Ponente",
-    "h_corr": 0.35,
-    "rapp_h": 2.53,
-    "h_corr_min": 0.13,
-    "h_corr_max": 0.6
+    "h_corr": 0.3,
+    "rapp_h": 2.52,
+    "h_corr_min": 0.11,
+    "h_corr_max": 0.52
    }
   ],
   "cella": "45,333 N 12,333 E",
-  "fonte_corr": "onda corretta con vento Libeccio–Ponente: misurata alla Piattaforma CNR = modello × 2,53 in media, 151 ore verificate"
+  "fonte_corr": "onda corretta con vento Libeccio–Ponente: misurata alla Piattaforma CNR = modello × 2,52 in media, 155 ore verificate"
  },
  "onda_laguna": {
   "punti": [
@@ -2185,58 +2174,16 @@
     "ora": "12:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.24,
-      0.42
+      0.19,
+      0.34
      ],
      "San Leonardo · Melison": [
-      0.13,
-      0.23
+      0.09,
+      0.17
      ],
      "Fisolo": [
-      0.22,
-      0.4
-     ],
-     "C. Petroli · Fusina": [
-      0.07,
-      0.13
-     ]
-    }
-   },
-   {
-    "ora": "13:00",
-    "v": {
-     "Malamocco · Valgrande": [
-      0.23,
-      0.41
-     ],
-     "San Leonardo · Melison": [
-      0.13,
-      0.24
-     ],
-     "Fisolo": [
-      0.21,
-      0.39
-     ],
-     "C. Petroli · Fusina": [
-      0.07,
-      0.13
-     ]
-    }
-   },
-   {
-    "ora": "14:00",
-    "v": {
-     "Malamocco · Valgrande": [
-      0.2,
-      0.35
-     ],
-     "San Leonardo · Melison": [
-      0.1,
-      0.19
-     ],
-     "Fisolo": [
-      0.18,
-      0.33
+      0.19,
+      0.34
      ],
      "C. Petroli · Fusina": [
       0.06,
@@ -2245,23 +2192,65 @@
     }
    },
    {
+    "ora": "13:00",
+    "v": {
+     "Malamocco · Valgrande": [
+      0.19,
+      0.35
+     ],
+     "San Leonardo · Melison": [
+      0.11,
+      0.2
+     ],
+     "Fisolo": [
+      0.19,
+      0.35
+     ],
+     "C. Petroli · Fusina": [
+      0.06,
+      0.11
+     ]
+    }
+   },
+   {
+    "ora": "14:00",
+    "v": {
+     "Malamocco · Valgrande": [
+      0.2,
+      0.36
+     ],
+     "San Leonardo · Melison": [
+      0.1,
+      0.19
+     ],
+     "Fisolo": [
+      0.2,
+      0.36
+     ],
+     "C. Petroli · Fusina": [
+      0.07,
+      0.13
+     ]
+    }
+   },
+   {
     "ora": "15:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.16,
-      0.29
+      0.17,
+      0.31
      ],
      "San Leonardo · Melison": [
-      0.08,
-      0.15
+      0.09,
+      0.16
      ],
      "Fisolo": [
-      0.14,
-      0.26
+      0.16,
+      0.3
      ],
      "C. Petroli · Fusina": [
-      0.05,
-      0.1
+      0.06,
+      0.11
      ]
     }
    },
@@ -2277,8 +2266,8 @@
       0.13
      ],
      "Fisolo": [
-      0.11,
-      0.2
+      0.12,
+      0.22
      ],
      "C. Petroli · Fusina": [
       0.04,
@@ -2290,20 +2279,20 @@
     "ora": "17:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.11,
-      0.2
+      0.14,
+      0.25
      ],
      "San Leonardo · Melison": [
-      0.07,
-      0.12
+      0.08,
+      0.14
      ],
      "Fisolo": [
-      0.06,
-      0.11
+      0.12,
+      0.21
      ],
      "C. Petroli · Fusina": [
-      0.03,
-      0.05
+      0.04,
+      0.08
      ]
     }
    },
@@ -2311,20 +2300,20 @@
     "ora": "18:00",
     "v": {
      "Malamocco · Valgrande": [
-      0.12,
-      0.21
+      0.14,
+      0.26
      ],
      "San Leonardo · Melison": [
-      0.07,
-      0.13
+      0.08,
+      0.14
      ],
      "Fisolo": [
-      0.06,
-      0.11
+      0.13,
+      0.23
      ],
      "C. Petroli · Fusina": [
-      0.03,
-      0.05
+      0.05,
+      0.08
      ]
     }
    }
@@ -2332,21 +2321,24 @@
   "nota": "Metri: onda significativa (in grassetto) – onda massima. STIMA calcolata, non misura: vento stimato della zona (C. Petroli · Fusina usa quello di Malamocco · Valgrande), direzione ICON-D2, livello di marea previsto, acqua libera controvento e fondali da batimetria_laguna.bin; formula Young & Verhagen (1996) per acque basse, massima = 1,8 × significativa. Non considera corrente contro vento, scie delle navi e barene che spezzano l'onda. Bocca · Alberoni esclusa: lì conta l'onda dal mare. Da tarare con le osservazioni in barca."
  },
  "fonti": "Fonti: dati meteo e mare aperto Open-Meteo.com, CC BY 4.0 (ICON-D2 e ensemble ICON-D2-EPS DWD, ICON-2i ItaliaMeteo-ARPAE, ECMWF IFS, AROME HD Météo-France in prova, Open-Meteo Marine) · marea astronomica, previsione di marea e misure: CPSM, Comune di Venezia (dati.venezia.it, CC BY) · correnti: modello Laguna Viva · storico: diario 2026 · fd_previsione v1.67",
- "generato": "28/12/2026 11:17",
+ "generato": "28/12/2026 16:27",
  "area": "centro",
  "prima": {
   "12": 11.5,
-  "13": 11.1
+  "13": 11.1,
+  "14": 9.4,
+  "15": 7.8,
+  "16": 6.9
  },
  "acqua_misurata": {
-  "valore": 9.6,
+  "valore": 9.4,
   "data": "28/12",
-  "ora": "11:10",
+  "ora": "16:20",
   "stazione": "Punta Salute Canal Grande",
   "fonte": "misura CPSM (Comune di Venezia)",
   "tendenza": {
    "giorni": 5,
-   "diff": -0.4,
+   "diff": 0.1,
    "verso": "stabile"
   }
  },
@@ -2356,15 +2348,15 @@
    "rosso": 13
   },
   "vento": {
-   "min": 6.3,
-   "max": 11.5,
-   "direzione": "234° SO · Libeccio in rotazione a 248° OSO · Ponente",
+   "min": 6.9,
+   "max": 9.2,
+   "direzione": "228° SO · Libeccio",
    "incerta": null,
    "ripiego": []
   },
   "raffica": {
-   "kn": 17.1,
-   "ora": "13:00"
+   "kn": 15.1,
+   "ora": "14:00"
   },
   "marea": {
    "verdetto": [
