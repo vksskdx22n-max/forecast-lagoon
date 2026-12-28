@@ -6,7 +6,7 @@
  "zone": "Laguna Nord · bacino di Lido",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 22° NNE · Tramontana in rotazione a 201° SSO · Ostro. Media delle 4 zone di pesca: 2,2–4,7 nodi, raffiche medie fino a 5,6. Marea calante dalle 02:45 alla minima delle 08:45. Marea crescente dalle 08:45 alla massima delle 13:40. (Orari marea: previsione CPSM; previsione CPSM emessa 26/12 13:30, 70 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Vento da 22° NNE · Tramontana in rotazione a 201° SSO · Ostro. Media delle 4 zone di pesca: 2,2–4,7 nodi, raffiche medie fino a 5,6. Marea calante dalle 02:45 alla minima delle 08:45. Marea crescente dalle 08:45 alla massima delle 13:40. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "verde",
@@ -31,8 +31,8 @@
     "stima": 3.9,
     "raff": 5.2,
     "marea": "↓",
-    "cm_h": -10.9,
-    "corr": 0.78,
+    "cm_h": -12.6,
+    "corr": 0.91,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -43,8 +43,8 @@
     "stima": 4.2,
     "raff": 4.9,
     "marea": "↓",
-    "cm_h": -10.7,
-    "corr": 0.87,
+    "cm_h": -12.4,
+    "corr": 1.0,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -55,8 +55,8 @@
     "stima": 4.7,
     "raff": 5.6,
     "marea": "↓",
-    "cm_h": -8.7,
-    "corr": 0.88,
+    "cm_h": -10.4,
+    "corr": 1.01,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -67,8 +67,8 @@
     "stima": 4.3,
     "raff": 5.6,
     "marea": "↓",
-    "cm_h": -4.3,
-    "corr": 0.63,
+    "cm_h": -5.9,
+    "corr": 0.79,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -79,8 +79,8 @@
     "stima": 4.2,
     "raff": 5.1,
     "marea": "↑",
-    "cm_h": 2.2,
-    "corr": 0.14,
+    "cm_h": 1.8,
+    "corr": 0.24,
     "verso": "esce",
     "incerta": false,
     "forbice": null
@@ -856,10 +856,10 @@
    {
     "tipo": "max",
     "ora": "29/12 02:45",
-    "cm": 65,
+    "cm": 75,
     "astro_ora": "02:45",
     "astro_cm": 68,
-    "diff_cm": -3,
+    "diff_cm": 7,
     "diff_min": 0,
     "min_curva": 165
    },
@@ -896,20 +896,20 @@
    {
     "tipo": "max",
     "ora": "30/12 03:30",
-    "cm": 65,
+    "cm": 70,
     "astro_ora": "03:30",
     "astro_cm": 67,
-    "diff_cm": -2,
+    "diff_cm": 3,
     "diff_min": 0,
     "min_curva": 1650
    }
   ],
-  "cpsm_emessa": "26/12 13:30",
+  "cpsm_emessa": "28/12 10:30",
   "fonte_fase": "previsione CPSM",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 70,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 26,
   "ferma": false,
-  "vel_max": 10.9,
+  "vel_max": 12.6,
   "sequenza": [
    {
     "da": "28/12 19:37",
@@ -1210,143 +1210,143 @@
   "curva_cpsm": [
    [
     180,
-    64.8
+    74.4
    ],
    [
     190,
-    64.7
+    74.0
    ],
    [
     200,
-    63.6
+    72.6
    ],
    [
     210,
-    62.5
+    71.2
    ],
    [
     220,
-    62.3
+    70.8
    ],
    [
     230,
-    61.2
+    69.4
    ],
    [
     240,
-    59.2
+    67.1
    ],
    [
     250,
-    57.9
+    65.6
    ],
    [
     260,
-    56.8
+    64.2
    ],
    [
     270,
-    54.8
+    61.9
    ],
    [
     280,
-    53.6
+    60.4
    ],
    [
     290,
-    51.4
+    58.0
    ],
    [
     300,
-    49.5
+    55.8
    ],
    [
     310,
-    48.2
+    54.2
    ],
    [
     320,
-    46.1
+    51.8
    ],
    [
     330,
-    43.9
+    49.4
    ],
    [
     340,
-    41.8
+    47.0
    ],
    [
     350,
-    40.7
+    45.5
    ],
    [
     360,
-    38.6
+    43.1
    ],
    [
     370,
-    36.4
+    40.7
    ],
    [
     380,
-    34.3
+    38.3
    ],
    [
     390,
-    33.2
+    36.9
    ],
    [
     400,
-    31.1
+    34.5
    ],
    [
     410,
-    29.9
+    33.1
    ],
    [
     420,
-    28.2
+    31.1
    ],
    [
     430,
-    26.7
+    29.3
    ],
    [
     440,
-    25.6
+    27.9
    ],
    [
     450,
-    24.4
+    26.5
    ],
    [
     460,
-    23.3
+    25.1
    ],
    [
     470,
-    22.6
+    24.1
    ],
    [
     480,
-    21.5
+    22.8
    ],
    [
     490,
-    20.9
+    21.9
    ],
    [
     500,
-    20.3
+    21.0
    ],
    [
     510,
-    20.2
+    20.6
    ],
    [
     520,
-    20.1
+    20.2
    ],
    [
     530,
@@ -1485,23 +1485,23 @@
   "velocita": [
    {
     "ora": "05:00",
-    "cm_h": -10.9
+    "cm_h": -12.6
    },
    {
     "ora": "06:00",
-    "cm_h": -10.7
+    "cm_h": -12.4
    },
    {
     "ora": "07:00",
-    "cm_h": -8.7
+    "cm_h": -10.4
    },
    {
     "ora": "08:00",
-    "cm_h": -4.3
+    "cm_h": -5.9
    },
    {
     "ora": "09:00",
-    "cm_h": 2.2
+    "cm_h": 1.8
    },
    {
     "ora": "10:00",
@@ -1521,226 +1521,226 @@
    "curva": [
     [
      270,
-     55.8
+     64.2
     ],
     [
      280,
-     55.1
+     63.5
     ],
     [
      290,
-     54.2
+     62.4
     ],
     [
      300,
-     54.0
+     61.8
     ],
     [
      310,
-     53.1
+     60.9
     ],
     [
      320,
-     51.6
+     59.3
     ],
     [
      330,
-     50.6
+     58.1
     ],
     [
      340,
-     49.6
+     57.0
     ],
     [
      350,
-     48.3
+     55.3
     ],
     [
      360,
-     47.1
+     54.0
     ],
     [
      370,
-     45.4
+     52.2
     ],
     [
      380,
-     44.2
+     50.6
     ],
     [
      390,
-     42.9
+     49.2
     ],
     [
      400,
-     41.2
+     47.4
     ],
     [
      410,
-     39.5
+     45.5
     ],
     [
      420,
-     38.4
+     44.0
     ],
     [
      430,
-     37.0
+     42.5
     ],
     [
      440,
-     35.3
+     40.7
     ],
     [
      450,
-     33.7
+     38.8
     ],
     [
      460,
-     32.8
+     37.5
     ],
     [
      470,
-     31.2
+     35.8
     ],
     [
      480,
-     30.2
+     34.7
     ],
     [
      490,
-     28.9
+     33.2
     ],
     [
      500,
-     27.8
+     31.8
     ],
     [
      510,
-     26.9
+     30.7
     ],
     [
      520,
-     26.0
+     29.7
     ],
     [
      530,
-     25.3
+     28.6
     ],
     [
      540,
-     24.6
+     27.8
     ],
     [
      550,
-     23.9
+     26.9
     ],
     [
      560,
-     23.5
+     26.2
     ],
     [
      570,
-     23.2
+     25.7
     ],
     [
      580,
-     23.1
+     25.4
     ],
     [
      590,
-     23.2
-    ],
-    [
-     600,
-     23.4
-    ],
-    [
-     610,
-     23.6
-    ],
-    [
-     620,
-     24.0
-    ],
-    [
-     630,
-     24.7
-    ],
-    [
-     640,
      25.3
     ],
     [
+     600,
+     25.4
+    ],
+    [
+     610,
+     25.6
+    ],
+    [
+     620,
+     26.0
+    ],
+    [
+     630,
+     26.6
+    ],
+    [
+     640,
+     27.2
+    ],
+    [
      650,
-     25.9
+     27.8
     ],
     [
      660,
-     26.8
+     28.6
     ],
     [
      670,
-     27.9
+     29.5
     ],
     [
      680,
-     28.9
+     30.4
     ],
     [
      690,
-     29.9
+     31.4
     ],
     [
      700,
-     30.9
+     32.3
     ],
     [
      710,
-     31.9
+     33.2
     ],
     [
      720,
-     32.9
+     34.1
     ],
     [
      730,
-     34.0
-    ],
-    [
-     740,
      35.1
     ],
     [
-     750,
-     36.2
+     740,
+     36.1
     ],
     [
-     760,
+     750,
      37.2
     ],
     [
+     760,
+     38.1
+    ],
+    [
      770,
-     38.2
+     39.0
     ],
     [
      780,
-     39.2
+     39.9
     ]
    ],
    "estremi": [
     {
      "tipo": "alta",
-     "min": 248,
-     "ora": "04:08",
-     "cm": 56,
+     "min": 251,
+     "ora": "04:11",
+     "cm": 65,
      "incertezza_min": 14
     },
     {
      "tipo": "bassa",
-     "min": 588,
-     "ora": "09:48",
-     "cm": 23,
+     "min": 589,
+     "ora": "09:49",
+     "cm": 25,
      "incertezza_min": 15
     }
    ],
@@ -1750,7 +1750,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "28/12/2026 10:51"
  },
  "correnti": {
   "ore": [
@@ -1768,23 +1769,23 @@
     "canale": "Bocca di Lido",
     "valori": [
      {
-      "ms": 0.78,
+      "ms": 0.91,
       "verso": "esce"
      },
      {
-      "ms": 0.87,
+      "ms": 1.0,
       "verso": "esce"
      },
      {
-      "ms": 0.88,
+      "ms": 1.01,
       "verso": "esce"
      },
      {
-      "ms": 0.63,
+      "ms": 0.79,
       "verso": "esce"
      },
      {
-      "ms": 0.14,
+      "ms": 0.24,
       "verso": "esce"
      },
      {
@@ -1805,11 +1806,7 @@
     "canale": "C. Treporti",
     "valori": [
      {
-      "ms": 0.51,
-      "verso": "esce"
-     },
-     {
-      "ms": 0.61,
+      "ms": 0.59,
       "verso": "esce"
      },
      {
@@ -1817,11 +1814,15 @@
       "verso": "esce"
      },
      {
-      "ms": 0.56,
+      "ms": 0.78,
       "verso": "esce"
      },
      {
-      "ms": 0.23,
+      "ms": 0.67,
+      "verso": "esce"
+     },
+     {
+      "ms": 0.33,
       "verso": "esce"
      },
      {
@@ -1842,23 +1843,23 @@
     "canale": "C. Sant'Erasmo",
     "valori": [
      {
-      "ms": 0.55,
+      "ms": 0.64,
       "verso": "esce"
      },
      {
-      "ms": 0.61,
+      "ms": 0.71,
       "verso": "esce"
      },
      {
-      "ms": 0.63,
+      "ms": 0.72,
       "verso": "esce"
      },
      {
-      "ms": 0.46,
+      "ms": 0.56,
       "verso": "esce"
      },
      {
-      "ms": 0.12,
+      "ms": 0.18,
       "verso": "esce"
      },
      {
@@ -1879,23 +1880,23 @@
     "canale": "C. Burano",
     "valori": [
      {
-      "ms": 0.31,
-      "verso": "esce"
-     },
-     {
       "ms": 0.36,
       "verso": "esce"
      },
      {
-      "ms": 0.4,
+      "ms": 0.41,
       "verso": "esce"
      },
      {
-      "ms": 0.32,
+      "ms": 0.45,
       "verso": "esce"
      },
      {
-      "ms": 0.13,
+      "ms": 0.39,
+      "verso": "esce"
+     },
+     {
+      "ms": 0.18,
       "verso": "esce"
      },
      {
@@ -1916,23 +1917,23 @@
     "canale": "C. San Felice",
     "valori": [
      {
-      "ms": 0.5,
+      "ms": 0.59,
       "verso": "esce"
      },
      {
-      "ms": 0.62,
+      "ms": 0.71,
       "verso": "esce"
      },
      {
-      "ms": 0.73,
+      "ms": 0.82,
       "verso": "esce"
      },
      {
-      "ms": 0.62,
+      "ms": 0.74,
       "verso": "esce"
      },
      {
-      "ms": 0.29,
+      "ms": 0.39,
       "verso": "esce"
      },
      {
@@ -2247,13 +2248,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "28/12 08:20",
-    "valore": "8,7"
+    "ora": "28/12 10:45",
+    "valore": "9,0"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "28/12 08:20",
-    "valore": "7,8"
+    "ora": "28/12 10:45",
+    "valore": "9,2"
    }
   ],
   "aria_acqua": [
@@ -2431,7 +2432,7 @@
      ],
      "Sant'Erasmo nord": [
       0.05,
-      0.09
+      0.1
      ],
      "Murano nord": [
       0.05,
@@ -2451,7 +2452,7 @@
       0.06
      ],
      "Sant'Erasmo nord": [
-      0.03,
+      0.04,
       0.06
      ],
      "Murano nord": [
@@ -2472,12 +2473,12 @@
       0.06
      ],
      "Sant'Erasmo nord": [
-      0.03,
+      0.04,
       0.06
      ],
      "Murano nord": [
       0.05,
-      0.08
+      0.09
      ]
     }
    },
@@ -2634,7 +2635,7 @@
     {
      "tipo": "max",
      "ora": "29/12 02:45",
-     "cm": 65,
+     "cm": 75,
      "dentro": false
     },
     {
@@ -2651,7 +2652,7 @@
     }
    ],
    "ferma": false,
-   "vecchia_h": 70,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": true

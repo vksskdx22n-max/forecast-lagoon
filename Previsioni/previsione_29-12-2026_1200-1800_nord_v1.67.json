@@ -6,7 +6,7 @@
  "zone": "Laguna Nord · bacino di Lido",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 201° SSO · Ostro in rotazione a 176° S · Ostro. Media delle 4 zone di pesca: 2,3–3,1 nodi, raffiche medie fino a 4,2. Marea crescente dalle 08:45 alla massima delle 13:40. Marea calante dalle 13:40 alla minima delle 20:15. (Orari marea: previsione CPSM; previsione CPSM emessa 26/12 13:30, 76 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Vento da 201° SSO · Ostro in rotazione a 176° S · Ostro. Media delle 4 zone di pesca: 2,3–3,1 nodi, raffiche medie fino a 4,2. Marea crescente dalle 08:45 alla massima delle 13:40. Marea calante dalle 13:40 alla minima delle 20:15. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "verde",
@@ -760,10 +760,10 @@
    {
     "tipo": "max",
     "ora": "29/12 02:45",
-    "cm": 65,
+    "cm": 75,
     "astro_ora": "02:45",
     "astro_cm": 68,
-    "diff_cm": -3,
+    "diff_cm": 7,
     "diff_min": 0,
     "min_curva": 165
    },
@@ -800,18 +800,18 @@
    {
     "tipo": "max",
     "ora": "30/12 03:30",
-    "cm": 65,
+    "cm": 70,
     "astro_ora": "03:30",
     "astro_cm": 67,
-    "diff_cm": -2,
+    "diff_cm": 3,
     "diff_min": 0,
     "min_curva": 1650
    }
   ],
-  "cpsm_emessa": "26/12 13:30",
+  "cpsm_emessa": "28/12 10:30",
   "fonte_fase": "previsione CPSM",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 76,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 32,
   "ferma": false,
   "vel_max": 12.9,
   "sequenza": [
@@ -1373,83 +1373,83 @@
    "curva": [
     [
      670,
-     27.9
+     29.5
     ],
     [
      680,
-     28.9
+     30.4
     ],
     [
      690,
-     29.9
+     31.4
     ],
     [
      700,
-     30.9
+     32.3
     ],
     [
      710,
-     31.9
+     33.2
     ],
     [
      720,
-     32.9
+     34.1
     ],
     [
      730,
-     34.0
-    ],
-    [
-     740,
      35.1
     ],
     [
-     750,
-     36.2
+     740,
+     36.1
     ],
     [
-     760,
+     750,
      37.2
     ],
     [
+     760,
+     38.1
+    ],
+    [
      770,
-     38.2
+     39.0
     ],
     [
      780,
-     39.2
+     39.9
     ],
     [
      790,
-     40.2
+     40.8
     ],
     [
      800,
-     41.3
+     41.8
     ],
     [
      810,
-     42.3
+     42.7
     ],
     [
      820,
-     43.2
+     43.5
     ],
     [
      830,
-     44.2
+     44.5
     ],
     [
      840,
-     45.1
+     45.2
     ],
     [
      850,
-     45.5
+     45.6
     ],
     [
      860,
-     46.3
+     46.4
     ],
     [
      870,
@@ -1579,7 +1579,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "28/12/2026 10:51"
  },
  "correnti": {
   "ore": [
@@ -2021,13 +2022,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "28/12 08:20",
-    "valore": "8,7"
+    "ora": "28/12 10:45",
+    "valore": "9,0"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "28/12 08:20",
-    "valore": "7,8"
+    "ora": "28/12 10:45",
+    "valore": "9,2"
    }
   ],
   "aria_acqua": [
@@ -2388,7 +2389,7 @@
     }
    ],
    "ferma": false,
-   "vecchia_h": 76,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": true

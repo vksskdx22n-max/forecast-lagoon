@@ -6,7 +6,7 @@
  "zone": "Laguna Sud · bacino di Chioggia",
  "verdetto": {
   "colore": "verde",
-  "testo": "Vento da 219° SO · Libeccio. Media delle 4 zone di pesca: 2,4–3,6 nodi, raffiche medie fino a 3,6. Marea crescente dalle 08:45 alla massima delle 13:40. Marea calante dalle 13:40 alla minima delle 20:15. (Orari marea: previsione CPSM; previsione CPSM emessa 26/12 13:30, 76 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Vento da 219° SO · Libeccio. Media delle 4 zone di pesca: 2,4–3,6 nodi, raffiche medie fino a 3,6. Marea crescente dalle 08:45 alla massima delle 13:40. Marea calante dalle 13:40 alla minima delle 20:15. (Orari marea: previsione CPSM.)",
   "andamento": [
    {
     "colore": "verde",
@@ -760,10 +760,10 @@
    {
     "tipo": "max",
     "ora": "29/12 02:45",
-    "cm": 65,
+    "cm": 75,
     "astro_ora": "02:45",
     "astro_cm": 68,
-    "diff_cm": -3,
+    "diff_cm": 7,
     "diff_min": 0,
     "min_curva": 165
    },
@@ -800,18 +800,18 @@
    {
     "tipo": "max",
     "ora": "30/12 03:30",
-    "cm": 65,
+    "cm": 70,
     "astro_ora": "03:30",
     "astro_cm": 67,
-    "diff_cm": -2,
+    "diff_cm": 3,
     "diff_min": 0,
     "min_curva": 1650
    }
   ],
-  "cpsm_emessa": "26/12 13:30",
+  "cpsm_emessa": "28/12 10:30",
   "fonte_fase": "previsione CPSM",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 76,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 32,
   "ferma": false,
   "vel_max": 12.9,
   "sequenza": [
@@ -1373,7 +1373,7 @@
    "curva": [
     [
      660,
-     36.7
+     36.8
     ],
     [
      670,
@@ -1389,7 +1389,7 @@
     ],
     [
      700,
-     41.2
+     41.3
     ],
     [
      710,
@@ -1417,11 +1417,11 @@
     ],
     [
      770,
-     48.2
+     48.3
     ],
     [
      780,
-     48.9
+     48.8
     ],
     [
      790,
@@ -1583,7 +1583,8 @@
    ],
    "fonte": "previsione CPSM Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "28/12/2026 10:51"
  },
  "correnti": {
   "ore": [
@@ -2029,13 +2030,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "28/12 08:20",
-    "valore": "8,7"
+    "ora": "28/12 10:45",
+    "valore": "9,0"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "28/12 08:20",
-    "valore": "7,8"
+    "ora": "28/12 10:45",
+    "valore": "9,2"
    }
   ],
   "aria_acqua": [
@@ -2396,7 +2397,7 @@
     }
    ],
    "ferma": false,
-   "vecchia_h": 76,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": true
