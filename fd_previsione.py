@@ -46,7 +46,7 @@ try:
 except ImportError:
     FV = None
 
-VERSIONE = "1.68"   # v1.68: nebbia "probabile" solo da 80 % degli scenari (NEBBIA_SOGLIA_ALTA 50 -> 80: verifica con i METAR di Tessera 21/11-28/12, 38 mattine, nelle ore 50-79 % nebbia osservata solo nel 34 %, nelle ore 80-100 % nel 61 %); v1.67: pressione prevista corretta di -1,3 hPa (PRESSIONE_OFFSET: la previsione leggeva in media 1,35 hPa piu' alta di Palazzo Cavalli in 21 giorni, 28/11-18/12; prova walk-forward: errore medio 1,36 -> 0,34 hPa); v1.66: bollettino CPSM fermo non segnalato nei festivi (nazionali e di Venezia); v1.65: nebbia "possibile in banchi locali" nelle ore con probabilita' sotto NEBBIA_SOGLIA_MIN ma codice meteo nebbia di un modello (campo banchi); v1.64: avviso quando il bollettino marea CPSM (opendata) resta fermo in un giorno feriale dopo le 11 (riga in FL_PROBLEMI, la sentinella lo riferisce al controllo giri); v1.63: tolte dal testo del verdetto le raffiche per punto di calcolo (avviso e "Per zona"); v1.62: raffica del verdetto = valore dell'app (massimo della media delle zone, senza nome di zona); controllo strumenti/prova_verdetto.py; v1.61: pagina Previsione con verdetto in 4 righe, spiegazioni richiudibili ("Come è calcolato"), marea con i soli estremi utili alla fascia, riga unica se asciutto, legenda del vento corretta; v1.60: salvata per le ore gia' iniziate la previsione emessa prima di quell'ora ("prima"); v1.59: riflessioni solo con dati ("Da sapere"), niente frase sul mare formato; "Forecast Lagoon" al posto di "Stima"; v1.58: segnalate le fonti essenziali mancanti (onda al largo, bollettino marea); v1.57: correnti nei canali come fasce colorate, dentro lo schermo del telefono; v1.56: salvata la pressione prevista ora per ora (per l'app e la verifica); v1.55: nella tabella dell'onda una sola altezza in cm (quella corretta), senza spiegazioni; v1.54: la forbice delle ore incerte comprende sempre la stima; v1.53: testo delle ore incerte corretto (la stima segue ICON-D2, il piu' alto dei due); v1.52: fasce 05-12, 12-18, 18-24; aggiornamento della fascia in corso (file _agg, esclusi dalla verifica); --solo-marea; storico bollettini CPSM; colmo dell'astronomica al centro del tratto piatto; v1.51: regola di prudenza con la correzione di ECMWF della fascia; v1.50: tre fasce (05-12, 13-18, 19-24), Open-Meteo una volta per giro, PDF sintetico; v1.49: } mancante nel blocco nebbia
+VERSIONE = "1.69"   # v1.69: marea astronomica unita ai file dell'anno prima e dopo (31/12: curva fino alle 24 oltre la fine del file, previsione 18-24 non riuscita); v1.68: nebbia "probabile" solo da 80 % degli scenari (NEBBIA_SOGLIA_ALTA 50 -> 80: verifica con i METAR di Tessera 21/11-28/12, 38 mattine, nelle ore 50-79 % nebbia osservata solo nel 34 %, nelle ore 80-100 % nel 61 %); v1.67: pressione prevista corretta di -1,3 hPa (PRESSIONE_OFFSET: la previsione leggeva in media 1,35 hPa piu' alta di Palazzo Cavalli in 21 giorni, 28/11-18/12; prova walk-forward: errore medio 1,36 -> 0,34 hPa); v1.66: bollettino CPSM fermo non segnalato nei festivi (nazionali e di Venezia); v1.65: nebbia "possibile in banchi locali" nelle ore con probabilita' sotto NEBBIA_SOGLIA_MIN ma codice meteo nebbia di un modello (campo banchi); v1.64: avviso quando il bollettino marea CPSM (opendata) resta fermo in un giorno feriale dopo le 11 (riga in FL_PROBLEMI, la sentinella lo riferisce al controllo giri); v1.63: tolte dal testo del verdetto le raffiche per punto di calcolo (avviso e "Per zona"); v1.62: raffica del verdetto = valore dell'app (massimo della media delle zone, senza nome di zona); controllo strumenti/prova_verdetto.py; v1.61: pagina Previsione con verdetto in 4 righe, spiegazioni richiudibili ("Come è calcolato"), marea con i soli estremi utili alla fascia, riga unica se asciutto, legenda del vento corretta; v1.60: salvata per le ore gia' iniziate la previsione emessa prima di quell'ora ("prima"); v1.59: riflessioni solo con dati ("Da sapere"), niente frase sul mare formato; "Forecast Lagoon" al posto di "Stima"; v1.58: segnalate le fonti essenziali mancanti (onda al largo, bollettino marea); v1.57: correnti nei canali come fasce colorate, dentro lo schermo del telefono; v1.56: salvata la pressione prevista ora per ora (per l'app e la verifica); v1.55: nella tabella dell'onda una sola altezza in cm (quella corretta), senza spiegazioni; v1.54: la forbice delle ore incerte comprende sempre la stima; v1.53: testo delle ore incerte corretto (la stima segue ICON-D2, il piu' alto dei due); v1.52: fasce 05-12, 12-18, 18-24; aggiornamento della fascia in corso (file _agg, esclusi dalla verifica); --solo-marea; storico bollettini CPSM; colmo dell'astronomica al centro del tratto piatto; v1.51: regola di prudenza con la correzione di ECMWF della fascia; v1.50: tre fasce (05-12, 13-18, 19-24), Open-Meteo una volta per giro, PDF sintetico; v1.49: } mancante nel blocco nebbia
 PRESSIONE_OFFSET = 1.3   # v1.67: hPa da togliere alla pressione dei modelli (mediana prev-mis a Palazzo Cavalli, 399 ore, 21 giorni); se la pagella del lunedi' mostra errore in crescita, ricalcolare
 # v1.50: fasce della giornata (scelta di Ennio 23/11/2026). La fascia della sera finisce a mezzanotte: "24:00" = 23:59 interno.
 FINE_GIORNO = dt.time(23, 59)
@@ -615,6 +615,24 @@ class Marea:
         self.t0 = dt.datetime.fromisoformat(A["t0_utc"].replace("Z", "+00:00")).timestamp() * 1000
         self.p = A["passo_min"] * 60000
         self.cm = A["cm"]
+        # v1.69: se esistono i file dell'anno dopo e dell'anno prima, contigui (stesso passo, nessun buco), li unisce:
+        # il 31/12 la curva arrivava alle 24:00 oltre la fine del file e cm_at dava None (giro del 30/12: previsione 31/12 18-24 non riuscita)
+        m = re.search(r"^(.*marea_astronomica_)(\d{4})(\.json)$", path)
+        if m:
+            for dy in (1, -1):
+                q = f"{m.group(1)}{int(m.group(2)) + dy}{m.group(3)}"
+                try:
+                    B = json.load(open(q, encoding="utf-8"))
+                    tb = dt.datetime.fromisoformat(B["t0_utc"].replace("Z", "+00:00")).timestamp() * 1000
+                except Exception:
+                    continue
+                if B["passo_min"] * 60000 != self.p:
+                    continue
+                if dy == 1 and abs(tb - (self.t0 + len(self.cm) * self.p)) < 1:
+                    self.cm = self.cm + B["cm"]
+                elif dy == -1 and abs(tb + len(B["cm"]) * self.p - self.t0) < 1:
+                    self.cm = B["cm"] + self.cm
+                    self.t0 = tb
 
     def cm_at(self, ms):
         k = (ms - self.t0) / self.p
