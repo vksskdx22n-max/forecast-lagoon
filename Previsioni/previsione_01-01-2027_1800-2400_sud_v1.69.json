@@ -6,7 +6,7 @@
  "zone": "Laguna Sud · bacino di Chioggia",
  "verdetto": {
   "colore": "giallo",
-  "testo": "Vento da 149° SSE · Scirocco in rotazione a 14° NNE · Tramontana. Media delle 4 zone di pesca: 6,5–8,3 nodi, raffiche medie fino a 11,8. Marea crescente dalle 13:10 alla massima delle 19:30. Marea calante dalle 19:30 alla minima delle 22:32. Marea crescente dalle 22:32 alla massima delle 06:10. (Orari marea: astronomica; previsione CPSM emessa 30/12 16:00, 56 h prima della fine della finestra: oltre 48 h, tendenza meno affidabile (astronomica come riferimento).)",
+  "testo": "Vento da 149° SSE · Scirocco in rotazione a 14° NNE · Tramontana. Media delle 4 zone di pesca: 6,5–8,3 nodi, raffiche medie fino a 11,8. Marea crescente dalle 13:10 alla massima delle 19:30. Marea calante dalle 19:30 alla minima delle 22:32. Marea crescente dalle 22:32 alla massima delle 06:10. (Orari marea: astronomica.)",
   "andamento": [
    {
     "colore": "giallo",
@@ -654,10 +654,10 @@
    {
     "tipo": "min",
     "ora": "31/12 21:35",
-    "cm": 35,
+    "cm": 45,
     "astro_ora": "21:35",
     "astro_cm": 19,
-    "diff_cm": 16,
+    "diff_cm": 26,
     "diff_min": 0,
     "min_curva": -145
    },
@@ -673,39 +673,19 @@
    },
    {
     "tipo": "min",
-    "ora": "01/01 12:35",
-    "cm": 20,
+    "ora": "01/01 13:10",
+    "cm": 25,
     "astro_ora": "13:10",
     "astro_cm": 12,
-    "diff_cm": 8,
-    "diff_min": -35,
-    "min_curva": 755
-   },
-   {
-    "tipo": "max",
-    "ora": "01/01 19:30",
-    "cm": 50,
-    "astro_ora": "19:30",
-    "astro_cm": 31,
-    "diff_cm": 19,
+    "diff_cm": 13,
     "diff_min": 0,
-    "min_curva": 1170
-   },
-   {
-    "tipo": "min",
-    "ora": "01/01 21:40",
-    "cm": 45,
-    "astro_ora": "22:32",
-    "astro_cm": 28,
-    "diff_cm": 17,
-    "diff_min": -52,
-    "min_curva": 1300
+    "min_curva": 790
    }
   ],
-  "cpsm_emessa": "30/12 16:00",
+  "cpsm_emessa": "31/12 10:30",
   "fonte_fase": "astronomica",
-  "cpsm_vecchia": true,
-  "cpsm_eta_h": 56,
+  "cpsm_vecchia": false,
+  "cpsm_eta_h": 37,
   "ferma": false,
   "vel_max": 2.0,
   "sequenza": [
@@ -1119,7 +1099,8 @@
    ],
    "fonte": "marea astronomica Punta Salute",
    "config": "1.1"
-  }
+  },
+  "aggiornata": "31/12/2026 10:21"
  },
  "correnti": {
   "ore": [
@@ -1500,13 +1481,13 @@
   "aria_misure": [
    {
     "stazione": "Piattaforma CNR",
-    "ora": "31/12 08:20",
-    "valore": "8,5"
+    "ora": "31/12 10:15",
+    "valore": "10,4"
    },
    {
     "stazione": "Palazzo Cavalli",
-    "ora": "31/12 08:20",
-    "valore": "7,7"
+    "ora": "31/12 10:15",
+    "valore": "8,1"
    }
   ],
   "aria_acqua": [
@@ -1801,42 +1782,17 @@
    "ora": "22:00"
   },
   "marea": {
-   "verdetto": [
-    {
-     "tipo": "max",
-     "ora": "01/01 19:30",
-     "cm": 50,
-     "dentro": true
-    },
-    {
-     "tipo": "min",
-     "ora": "01/01 21:40",
-     "cm": 45,
-     "dentro": true
-    }
-   ],
+   "verdetto": [],
    "elenco": [
     {
      "tipo": "min",
-     "ora": "01/01 12:35",
-     "cm": 20,
+     "ora": "01/01 13:10",
+     "cm": 25,
      "dentro": false
-    },
-    {
-     "tipo": "max",
-     "ora": "01/01 19:30",
-     "cm": 50,
-     "dentro": true
-    },
-    {
-     "tipo": "min",
-     "ora": "01/01 21:40",
-     "cm": 45,
-     "dentro": true
     }
    ],
    "ferma": false,
-   "vecchia_h": 56,
+   "vecchia_h": null,
    "fonte": "CPSM"
   },
   "asciutto": false
