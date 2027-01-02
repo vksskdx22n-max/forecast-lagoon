@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""controlla_dirette.py v1.1 — sentinella dei dati in diretta e delle allerte (a ogni giro, dopo la pubblicazione).
+"""controlla_dirette.py v1.2 — sentinella dei dati in diretta e delle allerte (a ogni giro, dopo la pubblicazione).
 Legge il Worker: /adesso (vento, livello, onda, pressione), /allerta/stato e i dati aperti del vento usati dalle allerte.
 Il blocco anti-bot delle letture programmate non e' un errore: le allerte usano i dati aperti, che qui vengono controllati.
 Onda ferma alla fonte (pagina della Piattaforma aggiornata ma senza altezza significativa): solo avviso, non errore.
+v1.2: se una stazione di zona e' ferma ma /adesso usa il ripiego (campo "ripiego", Worker 2.25) e' solo un avviso;
+e' errore se il ripiego non c'e' o e' fermo anch'esso. Le allerte restano sulle sole stazioni di zona: se i dati aperti di una
+stazione di zona sono fermi, e' errore, salvo quella gia' coperta dal ripiego in /adesso (avviso: allerte senza misure).
 Esce con errore se manca qualcosa: il giro risulta fallito, il sito resta pubblicato. La visibilita' non e' controllata.
 """
 import datetime as dt, json, re, subprocess, sys, time
@@ -64,15 +67,25 @@ def onda_ferma_alla_fonte(html, adesso):
 def esamina(scarica, adesso, pagina=leggi_testo, avvisi=None):
     errori = []
     J = scarica("/adesso")
+    coperte = set()                               # stazioni di zona sostituite in /adesso dal ripiego
+    if isinstance(J, dict):
+        for z in (J.get("zone") or {}).values():
+            if (z or {}).get("ripiego", {}).get("vento") and z.get("stazione_originale"):
+                coperte.add(z["stazione_originale"])
     if not isinstance(J, dict) or "zone" not in J:
         errori.append("Dati in diretta: il Worker non risponde a /adesso")
     else:
         for k, nome in ZONE:
             z = (J["zone"] or {}).get(k) or {}
+            rip = z.get("ripiego") or {}
             if not z.get("disponibile"):
                 errori.append(f"Dati in diretta: vento {nome} non disponibile")
+            elif rip.get("vento") and avvisi is not None:
+                avvisi.append(f"Dati in diretta: vento {nome} da {rip['vento']} (stazione di zona ferma)")
             if not (z.get("livello") or {}).get("disponibile"):
                 errori.append(f"Dati in diretta: marea {nome} non disponibile")
+            elif rip.get("livello") and avvisi is not None:
+                avvisi.append(f"Dati in diretta: marea {nome} da {rip['livello']} (stazione di zona ferma)")
         for k, nome in (("onda", "onda"), ("pressione", "pressione")):
             if not (J.get(k) or {}).get("disponibile"):
                 if k == "onda" and avvisi is not None and onda_ferma_alla_fonte(pagina("/misure/Piattaforma"), adesso):
@@ -96,6 +109,12 @@ def esamina(scarica, adesso, pagina=leggi_testo, avvisi=None):
                 vecchio = True
             if vecchio:
                 ferme.append(nome)
+        coperte_ferme = [n for n in ferme if any(n in c for c in coperte)]
+        ferme = [n for n in ferme if n not in coperte_ferme]
+        if coperte_ferme and avvisi is not None:
+            avvisi.append("Allerte: dati aperti del vento fermi per " + ", ".join(coperte_ferme) + " (allerte senza misure; /adesso usa il ripiego)")
+        elif coperte_ferme:
+            ferme += coperte_ferme
         if ferme:
             errori.append("Allerte: dati aperti del vento fermi o assenti per " + ", ".join(ferme))
     return errori
