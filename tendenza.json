@@ -1,6 +1,6 @@
 {
  "versione": "1.6",
- "generato": "2027-01-02 08:28",
+ "generato": "2027-01-02 16:27",
  "base": "2027-01-03",
  "finestra": "05:00–12:00",
  "fasce": [
@@ -22,81 +22,14 @@
        "colore": "verde",
        "vento_min": 4,
        "vento_max": 5,
-       "dir": "NO",
+       "dir": "NNO",
        "pioggia": 0,
        "marea": {
         "tipo": "alta",
         "ora": "09:03",
         "cm": 64
        },
-       "modello": "ICON-2i",
-       "corretto": true
-      },
-      {
-       "finestra": "12:00–18:00",
-       "disponibile": true,
-       "colore": "verde",
-       "vento_min": 3,
-       "vento_max": 5,
-       "dir": "ONO",
-       "pioggia": 0,
-       "marea": {
-        "tipo": "bassa",
-        "ora": "16:35",
-        "cm": -1
-       },
-       "modello": "ECMWF",
-       "corretto": true
-      },
-      {
-       "finestra": "18:00–24:00",
-       "disponibile": true,
-       "colore": "verde",
-       "vento_min": 5,
-       "vento_max": 7,
-       "dir": "ONO",
-       "pioggia": 0,
-       "marea": {
-        "tipo": "alta",
-        "ora": "23:58",
-        "cm": 44
-       },
-       "modello": "ECMWF",
-       "corretto": true
-      }
-     ],
-     "disponibile": true,
-     "colore": "verde",
-     "vento_min": 4,
-     "vento_max": 5,
-     "dir": "NO",
-     "pioggia": 0,
-     "marea": {
-      "tipo": "alta",
-      "ora": "09:03",
-      "cm": 64
-     },
-     "modello": "ICON-2i",
-     "corretto": true
-    },
-    {
-     "id": "centro",
-     "nome": "Laguna Centro",
-     "fasce": [
-      {
-       "finestra": "05:00–12:00",
-       "disponibile": true,
-       "colore": "verde",
-       "vento_min": 6,
-       "vento_max": 7,
-       "dir": "NO",
-       "pioggia": 0,
-       "marea": {
-        "tipo": "alta",
-        "ora": "07:51",
-        "cm": 64
-       },
-       "modello": "ICON-2i",
+       "modello": "ICON-D2",
        "corretto": true
       },
       {
@@ -109,33 +42,100 @@
        "pioggia": 0,
        "marea": {
         "tipo": "bassa",
-        "ora": "15:19",
-        "cm": -11
+        "ora": "16:35",
+        "cm": -1
        },
-       "modello": "ECMWF",
+       "modello": "ICON-2i",
        "corretto": true
       },
       {
        "finestra": "18:00–24:00",
        "disponibile": true,
        "colore": "giallo",
-       "vento_min": 7,
+       "vento_min": 6,
+       "vento_max": 8,
+       "dir": "NO",
+       "pioggia": 0,
+       "marea": {
+        "tipo": "alta",
+        "ora": "23:58",
+        "cm": 44
+       },
+       "modello": "ICON-2i",
+       "corretto": true
+      }
+     ],
+     "disponibile": true,
+     "colore": "verde",
+     "vento_min": 4,
+     "vento_max": 5,
+     "dir": "NNO",
+     "pioggia": 0,
+     "marea": {
+      "tipo": "alta",
+      "ora": "09:03",
+      "cm": 64
+     },
+     "modello": "ICON-D2",
+     "corretto": true
+    },
+    {
+     "id": "centro",
+     "nome": "Laguna Centro",
+     "fasce": [
+      {
+       "finestra": "05:00–12:00",
+       "disponibile": true,
+       "colore": "verde",
+       "vento_min": 5,
+       "vento_max": 6,
+       "dir": "NO",
+       "pioggia": 0,
+       "marea": {
+        "tipo": "alta",
+        "ora": "07:51",
+        "cm": 64
+       },
+       "modello": "ICON-D2",
+       "corretto": true
+      },
+      {
+       "finestra": "12:00–18:00",
+       "disponibile": true,
+       "colore": "verde",
+       "vento_min": 5,
        "vento_max": 10,
        "dir": "ONO",
+       "pioggia": 0,
+       "marea": {
+        "tipo": "bassa",
+        "ora": "15:19",
+        "cm": -11
+       },
+       "modello": "ICON-2i",
+       "corretto": true
+      },
+      {
+       "finestra": "18:00–24:00",
+       "disponibile": true,
+       "colore": "giallo",
+       "vento_min": 10,
+       "vento_max": 11,
+       "dir": "NO",
        "pioggia": 0,
        "marea": {
         "tipo": "alta",
         "ora": "22:36",
         "cm": 48
        },
-       "modello": "ECMWF",
+       "modello": "ICON-2i",
        "corretto": true
       }
      ],
      "disponibile": true,
      "colore": "verde",
-     "vento_min": 6,
-     "vento_max": 7,
+     "vento_min": 5,
+     "vento_max": 6,
      "dir": "NO",
      "pioggia": 0,
      "marea": {
@@ -143,7 +143,7 @@
       "ora": "07:51",
       "cm": 64
      },
-     "modello": "ICON-2i",
+     "modello": "ICON-D2",
      "corretto": true
     },
     {
@@ -153,7 +153,7 @@
       {
        "finestra": "05:00–12:00",
        "disponibile": true,
-       "colore": "giallo",
+       "colore": "verde",
        "vento_min": 5,
        "vento_max": 7,
        "dir": "ONO",
@@ -163,31 +163,31 @@
         "ora": "07:40",
         "cm": 66
        },
-       "modello": "ICON-2i",
+       "modello": "ICON-D2",
        "corretto": true
       },
       {
        "finestra": "12:00–18:00",
        "disponibile": true,
-       "colore": "verde",
-       "vento_min": 3,
-       "vento_max": 7,
+       "colore": "giallo",
+       "vento_min": 5,
+       "vento_max": 9,
        "dir": "ONO",
-       "pioggia": 0,
+       "pioggia": 2,
        "marea": {
         "tipo": "bassa",
         "ora": "15:01",
         "cm": -9
        },
-       "modello": "ECMWF",
+       "modello": "ICON-2i",
        "corretto": true
       },
       {
        "finestra": "18:00–24:00",
        "disponibile": true,
        "colore": "giallo",
-       "vento_min": 7,
-       "vento_max": 8,
+       "vento_min": 8,
+       "vento_max": 9,
        "dir": "ONO",
        "pioggia": 0,
        "marea": {
@@ -195,12 +195,12 @@
         "ora": "22:22",
         "cm": 51
        },
-       "modello": "ECMWF",
+       "modello": "ICON-2i",
        "corretto": true
       }
      ],
      "disponibile": true,
-     "colore": "giallo",
+     "colore": "verde",
      "vento_min": 5,
      "vento_max": 7,
      "dir": "ONO",
@@ -210,7 +210,7 @@
       "ora": "07:40",
       "cm": 66
      },
-     "modello": "ICON-2i",
+     "modello": "ICON-D2",
      "corretto": true
     }
    ]
@@ -226,7 +226,7 @@
        "finestra": "05:00–12:00",
        "disponibile": true,
        "colore": "verde",
-       "vento_min": 5,
+       "vento_min": 6,
        "vento_max": 7,
        "dir": "ONO",
        "pioggia": 0,
@@ -235,15 +235,15 @@
         "ora": "09:44",
         "cm": 65
        },
-       "modello": "ECMWF",
+       "modello": "ICON-2i",
        "corretto": true
       },
       {
        "finestra": "12:00–18:00",
        "disponibile": true,
        "colore": "verde",
-       "vento_min": 4,
-       "vento_max": 5,
+       "vento_min": 3,
+       "vento_max": 6,
        "dir": "O",
        "pioggia": 0,
        "marea": {
@@ -260,7 +260,7 @@
        "colore": "verde",
        "vento_min": 3,
        "vento_max": 4,
-       "dir": "ONO",
+       "dir": "NNO",
        "pioggia": 0,
        "marea": null,
        "modello": "ECMWF",
@@ -269,7 +269,7 @@
      ],
      "disponibile": true,
      "colore": "verde",
-     "vento_min": 5,
+     "vento_min": 6,
      "vento_max": 7,
      "dir": "ONO",
      "pioggia": 0,
@@ -278,7 +278,7 @@
       "ora": "09:44",
       "cm": 65
      },
-     "modello": "ECMWF",
+     "modello": "ICON-2i",
      "corretto": true
     },
     {
@@ -289,7 +289,7 @@
        "finestra": "05:00–12:00",
        "disponibile": true,
        "colore": "giallo",
-       "vento_min": 7,
+       "vento_min": 8,
        "vento_max": 10,
        "dir": "ONO",
        "pioggia": 0,
@@ -298,15 +298,15 @@
         "ora": "08:31",
         "cm": 65
        },
-       "modello": "ECMWF",
+       "modello": "ICON-2i",
        "corretto": true
       },
       {
        "finestra": "12:00–18:00",
        "disponibile": true,
        "colore": "verde",
-       "vento_min": 5,
-       "vento_max": 7,
+       "vento_min": 4,
+       "vento_max": 9,
        "dir": "O",
        "pioggia": 0,
        "marea": {
@@ -323,7 +323,7 @@
        "colore": "verde",
        "vento_min": 5,
        "vento_max": 7,
-       "dir": "ONO",
+       "dir": "NNO",
        "pioggia": 0,
        "marea": {
         "tipo": "alta",
@@ -336,7 +336,7 @@
      ],
      "disponibile": true,
      "colore": "giallo",
-     "vento_min": 7,
+     "vento_min": 8,
      "vento_max": 10,
      "dir": "ONO",
      "pioggia": 0,
@@ -345,7 +345,7 @@
       "ora": "08:31",
       "cm": 65
      },
-     "modello": "ECMWF",
+     "modello": "ICON-2i",
      "corretto": true
     },
     {
@@ -356,7 +356,7 @@
        "finestra": "05:00–12:00",
        "disponibile": true,
        "colore": "giallo",
-       "vento_min": 8,
+       "vento_min": 9,
        "vento_max": 10,
        "dir": "O",
        "pioggia": 0,
@@ -365,15 +365,15 @@
         "ora": "08:20",
         "cm": 68
        },
-       "modello": "ECMWF",
+       "modello": "ICON-2i",
        "corretto": true
       },
       {
        "finestra": "12:00–18:00",
        "disponibile": true,
        "colore": "verde",
-       "vento_min": 6,
-       "vento_max": 8,
+       "vento_min": 5,
+       "vento_max": 9,
        "dir": "O",
        "pioggia": 0,
        "marea": {
@@ -387,10 +387,10 @@
       {
        "finestra": "18:00–24:00",
        "disponibile": true,
-       "colore": "giallo",
-       "vento_min": 6,
-       "vento_max": 7,
-       "dir": "O",
+       "colore": "verde",
+       "vento_min": 5,
+       "vento_max": 6,
+       "dir": "NO",
        "pioggia": 0,
        "marea": {
         "tipo": "alta",
@@ -403,7 +403,7 @@
      ],
      "disponibile": true,
      "colore": "giallo",
-     "vento_min": 8,
+     "vento_min": 9,
      "vento_max": 10,
      "dir": "O",
      "pioggia": 0,
@@ -412,7 +412,7 @@
       "ora": "08:20",
       "cm": 68
      },
-     "modello": "ECMWF",
+     "modello": "ICON-2i",
      "corretto": true
     }
    ]
